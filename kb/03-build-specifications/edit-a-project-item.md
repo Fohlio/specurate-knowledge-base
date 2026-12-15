@@ -27,7 +27,7 @@ faq:
 
 ## Summary
 
-Open an item in the project's **Specifications** sheet to update its details.
+Edit an existing item in **Specifications** when a project decision changes. Update the same row instead of adding a second item just to change a detail such as its description.
 
 ## Before you start
 
@@ -35,19 +35,29 @@ Open an item in the project's **Specifications** sheet to update its details.
 
 Open a project with an existing specification item. You need access to edit it.
 
+### Where to make the change
+
+The **Specifications** sheet is the list of items for the project. An item's side sheet shows its details. Use **Specs** for a detail such as the description; to change how many are needed in an area, use [**Quantity matrix**](assign-item-quantities-by-area.md) instead.
+
 ## Steps
 
-1. In **Specifications**, find the item you want to edit.
-2. Open the item's side sheet from its row.
-3. In **Specs**, update the details you need, such as the description.
+1. In **Specifications**, find the item you want to edit and confirm it's the right one.
+2. Select the item card in that row to open its side sheet.
+3. Open **Specs**.
+4. Update the detail you need, such as the description.
 
 ## Expected result
 
-Open the same item again and check that it shows the new value.
+Open the same item again and check that the field shows the new value. If you changed more than one detail, check each updated field before sharing the specification.
+
+### Example: Record a revised finish
+
+The design team approves a satin finish instead of a polished finish for the hotel lobby console. Find the console's existing row, open **Specs**, and revise the description to reflect the agreed finish. Reopen the console and make sure the description names the satin finish and no longer lists the old requirement.
 
 ## Troubleshooting
 
-If the item does not show the change, check for an error beside the field before making the edit again.
+- If the field doesn't show your change, look for an error beside it before retrying.
+- If the detail you expect to edit isn't available, check that you're in **Specs** for the right project item and have access to edit it.
 
 ## FAQ
 
@@ -75,6 +85,7 @@ Video needed
 
 - NEW. Deployed [Specifications sheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/specifications/SpecificationsSheet.tsx), [item sheet autosave](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/useItemSheetAutosave.ts), [item sheet labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/project-items.json), and [project item update controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/items/project-items.controller.ts).
 - [NEEDS VERIFICATION: Confirm the row-to-sheet gesture, choose an editable project-local field, validate save behavior and persistence, and capture the row, edit, and reopened item.]
+- Expanded editing guidance: the deployed [item card](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/grid/ProjectItemCardCell.tsx#L52-L77) connects to the [row-opening handler](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/specifications/SpecificationsSheet.tsx#L3175-L3178); the [item card test](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/ui/ag-grid/__tests__/ItemCardCell.test.tsx#L53-L64) covers activation. The item-sheet autosave and update controller linked above support checking the edited field rather than creating a second item. The finish change is an example of description text, not a separate Finish field.
 
 Last verified in production (UTC): Not yet verified.\
 Human-edited sections: None.

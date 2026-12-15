@@ -27,7 +27,7 @@ faq:
 
 ## Summary
 
-Use **Add from catalog** to add an existing Catalog item to the project's specification.
+Use **Add from catalog** when the item you want is already in your workspace's Catalog. This brings the existing selection into the project's **Specifications** sheet instead of starting with a blank item.
 
 ## Before you start
 
@@ -35,19 +35,31 @@ Use **Add from catalog** to add an existing Catalog item to the project's specif
 
 Open the project you want to specify. The workspace needs an existing Catalog item that the picker can offer.
 
+### Catalog item vs. project item
+
+Use **Catalog** to find an existing selection and **Specifications** to build the list for a particular project. Finding an item in **Catalog** doesn't add it to a project; you choose it from the project's picker.
+
 ## Steps
 
-1. In **Specifications**, open **Add** and select **Add from catalog**.
-2. Find and select the Catalog item to add.
-3. For one selected item, select **Add 1 item**.
+1. In **Specifications**, open **Add**.
+2. Select **Add from catalog**.
+3. Use **Products** or **Materials** in the picker to find the item.
+4. Select the item you want to use.
+5. Check the selection count, then select **Add 1 item** if you're adding one item. The button shows the number of selected items.
 
 ## Expected result
 
-Look for the item in the project's **Specifications** sheet.
+Look for the item in the same project's **Specifications** sheet. If you need to record where it goes, [assign its quantities by area](assign-item-quantities-by-area.md).
+
+### Example: Reuse a guestroom lamp
+
+Your team used a particular bedside lamp on an earlier hotel project, and it's already in **Catalog**. From the new project's **Specifications** sheet, open the picker and look for the lamp in **Products**. If you see similar options, compare their names with the selection your team agreed on before you add one. Then check for the lamp on the new project's sheet.
 
 ## Troubleshooting
 
-If the picker says **All catalog items are already in this project**, check the current sheet before trying to add the item again.
+- If you don't see the item you're looking for, check whether you're browsing **Products** or **Materials**. If you're not sure how it was named, [look it up in Catalog](find-products-and-materials-in-catalog.md).
+- If the picker says **All catalog items are already in this project**, check the current sheet before trying to add the item again.
+- If there isn't an existing item to reuse, [add a new project item](add-an-item-to-a-project.md) instead.
 
 ## FAQ
 
@@ -75,6 +87,7 @@ Video needed
 
 - NEW. Deployed [Add menu](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/specifications-toolbar-actions.tsx), [Catalog picker](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/add-from-catalog-picker/AddFromCatalogPicker.tsx), and [picker labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/project-items.json).
 - [NEEDS VERIFICATION: Verify with an eligible Catalog item and the shared project; capture the menu, picker selection, confirmation, and resulting sheet row. The KB workspace Catalog was empty and the test product could not be created without a taxonomy category.]
+- Expanded picker workflow: the deployed [picker scope and confirmation wiring](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/add-from-catalog-picker/AddFromCatalogPicker.tsx#L214-L261) supports Products and Materials and passes the selection count to the English confirmation label. The example assumes the lamp is already in Catalog and doesn't assert that edits sync between Catalog and the project.
 
 Last verified in production (UTC): Not yet verified.\
 Human-edited sections: None.
