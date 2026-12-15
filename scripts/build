@@ -163,10 +163,13 @@ export async function build(root, out = resolve(root, 'dist')) {
     writeFile(resolve(out, 'kb.json'), JSON.stringify({ schema_version: 1, journey, articles: records }, null, 2) + '\n'),
     writeFile(resolve(out, 'kb.jsonl'), chunks.map(chunk => JSON.stringify(chunk) + '\n').join('')),
     writeFile(resolve(out, 'llms.txt'), index),
-    ...records.map(async ({ source_path, markdown }) => {
+    ...records.map(async ({ source_path, title, markdown: body }) => {
       const dest = resolve(out, source_path);
+      const hasTitle = markdown.parse(body, {}).some(token =>
+        token.type === 'heading_open' && token.tag === 'h1' && token.level === 0
+      );
       await mkdir(dirname(dest), { recursive: true });
-      await writeFile(dest, `${markdown}\n`);
+      await writeFile(dest, hasTitle ? `${body}\n` : `# ${title}\n\n${body}\n`);
     }),
     ...[...new Set(records.flatMap(record => record.assets))].map(async asset => {
       const dest = resolve(out, asset);

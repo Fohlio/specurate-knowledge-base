@@ -23,7 +23,7 @@ async function fixture(t) {
   return root;
 }
 
-async function writeArticle(root, id, overrides = {}, steps = '1. Do this.') {
+async function writeArticle(root, id, overrides = {}, steps = '1. Do this.', { includeTitle = true } = {}) {
   const meta = {
     id, slug: id, title: 'How to begin', meta_description: 'Get started.', module: 'Onboarding',
     stage, order: 1, plans: ['Tier'], roles: ['Member'], status: 'Published',
@@ -34,8 +34,9 @@ async function writeArticle(root, id, overrides = {}, steps = '1. Do this.') {
   const text = headings.map(heading =>
     `## ${heading}\n\n${heading === 'Steps' ? steps : 'Public text.'}\n`
   ).join('\n');
+  const title = includeTitle ? `# ${meta.title}\n\n` : '';
   await writeFile(join(root, 'kb', stage, `${id}.md`),
-    `---\n${stringify(meta)}---\n# ${meta.title}\n\n${text}\n<!-- INTERNAL -->\nPrivate evidence.`);
+    `---\n${stringify(meta)}---\n${title}${text}\n<!-- INTERNAL -->\nPrivate evidence.`);
 }
 
 test('exports only published content with FAQ JSON-LD, valid journey links, and referenced assets', async t => {
@@ -65,6 +66,14 @@ test('exports only published content with FAQ JSON-LD, valid journey links, and 
   for (const result of [bundle, index, chunks, page]) {
     assert.doesNotMatch(result, /Private evidence|under-review|already-approved|<!-- INTERNAL -->/);
   }
+});
+
+test('adds the frontmatter title to standalone Markdown when the source has no H1', async t => {
+  const root = await fixture(t);
+  await writeArticle(root, 'start', {}, '```markdown\n# A code example\n```', { includeTitle: false });
+  await build(root);
+  const page = await readFile(join(root, 'dist', 'kb', stage, 'start.md'), 'utf8');
+  assert.match(page, /^# How to begin\n\n## Summary\n/);
 });
 
 test('rejects asset links that leave the assets directory after URL decoding', async t => {
