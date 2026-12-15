@@ -118,7 +118,8 @@ function shell({ title, description, depth, body, jsonld = '', current = '' }) {
 ${PREVIEW ? '<meta name="robots" content="noindex, nofollow">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="${up}brand/specurate-icon.svg">
 <link rel="stylesheet" href="${up}styles.css">
 ${jsonld}
 </head>
@@ -128,8 +129,8 @@ ${PREVIEW ? `<div class="preview-bar" role="note">Concept preview. These article
 <header class="top">
   <div class="top-inner">
     <a class="brand" href="${up}index.html" aria-label="SpeCurate Help Center home">
-      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span>SpeCurate <span class="brand-sub">Help Center</span></span>
+      <img class="brand-logo" src="${up}brand/specurate-logo-light-bg.svg" alt="SpeCurate" width="122" height="29">
+      <span class="brand-sub">Help Center</span>
     </a>
     <nav class="top-nav" aria-label="Journey">
       <a href="${up}index.html#journey-h">All topics</a>
@@ -147,11 +148,19 @@ ${body}
 <footer class="foot">
   <div class="foot-inner">
     <section class="still-stuck" aria-labelledby="stuck-h">
-      <h2 id="stuck-h">Still stuck?</h2>
-      <p>Ask Lio, the SpeCurate assistant, for a quick answer. If Lio can't solve it, chat with our support team or book a help session.</p>
-      <p class="concept-note">${PREVIEW ? 'Lio and live chat will connect here.' : ''}</p>
+      <div class="lio">
+        <span class="lio-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" fill="currentColor"/></svg></span>
+        <div>
+          <h2 id="stuck-h">Still stuck?</h2>
+          <p>Ask Lio, the SpeCurate assistant, for a quick answer. If Lio can't solve it, chat with our support team or book a help session.</p>
+          ${PREVIEW ? '<p class="concept-note">Lio and live chat will connect here.</p>' : ''}
+        </div>
+      </div>
     </section>
-    <p class="fine">© ${new Date().getUTCFullYear()} SpeCurate. Built from the SpeCurate knowledge base on GitHub.</p>
+    <div class="foot-row">
+      <img src="${up}brand/specurate-logo-light-bg.svg" alt="SpeCurate" width="100" height="24">
+      <p class="fine">© ${new Date().getUTCFullYear()} SpeCurate. Built from the SpeCurate knowledge base on GitHub.</p>
+    </div>
   </div>
 </footer>
 <div class="search-layer" data-search-layer hidden>
@@ -355,6 +364,8 @@ const index = articles.map(a => {
 await write('search-index.js', `window.KB_INDEX=${JSON.stringify(index)};\n`);
 
 for (const f of ['styles.css', 'app.js']) await copyFile(resolve(root, 'site-src', f), resolve(out, f));
+await mkdir(resolve(out, 'brand'), { recursive: true });
+for (const f of await readdir(resolve(root, 'site-src/brand'))) await copyFile(resolve(root, 'site-src/brand', f), resolve(out, 'brand', f));
 const assets = new Set();
 for (const a of articles) for (const m of a.body.matchAll(/\]\((\.\.\/\.\.\/assets\/[^)\s]+)\)/g)) assets.add(posix.normalize(posix.join('kb', a.stage, m[1])));
 for (const p of assets) { await mkdir(dirname(resolve(out, p)), { recursive: true }); await copyFile(resolve(root, p), resolve(out, p)); }
