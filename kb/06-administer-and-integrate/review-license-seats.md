@@ -21,6 +21,8 @@ faq:
     a: "Yes. Both the Account Owner and workspace Admins can open Licenses."
   - q: "Does opening Manage seats change who holds a seat?"
     a: "No. Opening the license overview doesn’t assign or remove seats."
+  - q: "Can someone hold a seat through a team?"
+    a: "Yes. A team can grant a license seat. Check the source shown on the holder’s entry."
 ---
 
 # Review license seats
@@ -29,15 +31,24 @@ faq:
 
 Open **Licenses** in **Workspace settings** to see your workspace's licenses. Select **Manage seats** on a license to review who holds seats.
 
+Use the seat roster to check whether the people staffing a hospitality specification hold the license they need. Start with the license, not with the team list or a person’s workspace role. That helps you narrow down an access question without assigning or removing anything.
+
 ## Before you start
 
 You need to be the Account Owner or a workspace Admin. Check that you’re in the workspace whose licenses you want to review.
 
-### What the seat list tells you
+### How licenses, seats, and roles differ
 
-Use **Seat holders** to see who has a seat on a specific license. Check the roster before onboarding a teammate or when you need to confirm someone’s assignment without changing it.
+- **License:** The item you select in **Licenses**, such as **Spec**. Its roster is specific to that license.
+- **Seat holder:** A person who holds a seat on the selected license. A seat can come from a grant to the person or from a team. If the roster shows the source, use it to tell whether the seat is tied to a team.
+- **Workspace role:** The person’s administrative standing. A role and a seat answer different questions: whether someone can manage the workspace, and whether they hold the selected license.
+- **Account Owner:** The Owner can hold enabled licenses by virtue of being the Owner. Don’t expect to find the Owner in the list of members eligible to be assigned a seat.
 
-For example, if a teammate needs a **Spec** seat, select **Manage seats** on the **Spec** card and look for them under **Seat holders**. If they’re not listed, follow up on their Spec seat rather than assuming they’re missing from the workspace.
+### When to review seats
+
+- **Before staffing a new restaurant or guestroom project.** Check the **Spec** roster before treating a seat as an open onboarding item.
+- **When a teammate asks how they got a seat.** Check the source shown on their entry. A team grant calls for a different follow-up than a grant to the person.
+- **Before changing a team’s staffing.** Note which teammates get a seat through that team. Don’t assume that team is their only source if the roster shows another grant.
 
 ## Steps
 
@@ -55,10 +66,26 @@ For example, if a teammate needs a **Spec** seat, select **Manage seats** on the
 
 You can see who holds seats for the license you selected. Opening **Manage seats** doesn’t assign or remove any seats.
 
+### What happens next
+
+After opening **Seat holders**, you can leave the roster without changing any assignment. Use what you find to decide who should follow up. If a teammate already holds the right license but still can’t open a project, check their project access separately instead of asking for a duplicate seat.
+
+### Tips and best practices
+
+- Start with the correct workspace and license. Being listed under one license doesn’t tell you whether a person holds another.
+- Check the source next to the holder before proposing a change. A grant through one team does not rule out another source.
+- Review seat assignments before sending an invitation or changing a team, not during a time-sensitive handoff.
+- Keep seat and project questions separate in your follow-up. State the selected license and whether the person appears on its roster.
+
+### Example: Check Spec seats before a hotel mock-up
+
+Jordan is coordinating a guestroom mock-up. Two designers will update specifications. Jordan opens **Manage seats** on **Spec**, selects **People**, and checks **Seat holders**. One designer is listed with access through the Interiors team. For the second designer, Jordan checks the workspace and license again before reporting that the person is not on that roster. Jordan hasn’t changed any seats. The project lead can now follow up on the missing seat and check the designers’ access to the mock-up project separately.
+
 ## Troubleshooting
 
 - If you see **Couldn't load licenses**, select **Retry**.
 - If you see **No licenses enabled**, ask the Account Owner to check the workspace’s plan.
+- If a teammate is missing from the list, check the workspace and the license shown in the drawer before escalating. If they are on the roster but can’t open a specific project, review project access separately.
 
 ## FAQ
 
@@ -73,6 +100,10 @@ Yes. Both the Account Owner and workspace Admins can open Licenses.
 **Does opening Manage seats change who holds a seat?**
 
 No. Opening the license overview doesn’t assign or remove seats.
+
+**Can someone hold a seat through a team?**
+
+Yes. A team can grant a license seat. Check the source shown on the holder’s entry.
 
 ## Related articles
 
@@ -93,6 +124,7 @@ Video needed
 | **Licenses**, **Manage seats**, **People**, and **Seat holders** | Production [Licenses](https://app.specurate.com/settings/licenses), [license cards](../../assets/06-administer-and-integrate/licenses.png), and [seat roster](../../assets/06-administer-and-integrate/license-detail.png). Private roster details and counts are obscured. Deployed [LicenseDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/licenses/LicenseDrawer.tsx) and [workspace licenses controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-licenses/workspace-licenses.controller.ts). |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
 | Seat holders is a roster for the selected license. The onboarding example uses the observed Spec card and does not imply a seat is assigned by opening it. | Production [license cards](../../assets/06-administer-and-integrate/licenses.png) and [seat roster](../../assets/06-administer-and-integrate/license-detail.png); deployed [LicenseDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/licenses/LicenseDrawer.tsx). |
+| The roster can show team or direct grants alongside a workspace role. The Owner is excluded from candidates for direct assignment; the roster is not a project-access list. | [Seat source rules](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/model/seat-provenance.ts), [roster and assignment candidates](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/licenses/LicenseDrawer.tsx#L383-L424), and [holder lookup](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-licenses/license-holders.service.ts). |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 
