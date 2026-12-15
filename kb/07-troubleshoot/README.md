@@ -1,6 +1,10 @@
 # Troubleshoot
 
-Get unstuck and find the right next step. This stage is a coverage plan; no articles are ready for review here yet.
+Get unstuck and find the right next step. Start with the issue you see.
+
+1. [Get a new SpeCurate sign-in link](get-a-new-sign-in-link.md) — In Review.
+2. [Reset your SpeCurate password](reset-your-password.md) — In Review.
+3. [What to do when a project won't open](open-an-unavailable-project.md) — In Review.
 
 Previous: [Administer and integrate](../06-administer-and-integrate/).
 
