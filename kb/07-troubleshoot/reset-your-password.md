@@ -31,9 +31,11 @@ If you can't remember your SpeCurate password, select **Forgot password?** on th
 
 ## Before you start
 
-Make sure you can open the inbox for the email address you use for SpeCurate.
+Make sure you can open the inbox for the email address you use for SpeCurate. A password reset link lets you choose a new password. If you only need to get into SpeCurate, a [sign-in link](get-a-new-sign-in-link.md) lets you sign in without changing your password.
 
 ## Steps
+
+### Request a reset link
 
 1. On the [SpeCurate sign-in page](https://app.specurate.com/login), enter your **Email** and select **Continue**.
 2. On the **Password** step, select **Forgot password?**. If you don't see a password field, open the [password reset request page](https://app.specurate.com/forgot-password) directly.
@@ -44,23 +46,36 @@ Make sure you can open the inbox for the email address you use for SpeCurate.
 
    ![Password reset request form with Email and Send reset link](../../assets/troubleshoot/request-password-reset.png)
 
-4. Open the reset email and follow its link.
-5. Enter a **New password** that meets the requirements shown, then repeat it in **Confirm password** and select **Reset password**.
+### Choose a new password
+
+1. Open the password reset email and follow its link. If you requested both kinds of email, use the reset email, not the sign-in email.
+2. Enter a **New password** that meets the requirements shown.
+3. Enter the same password in **Confirm password**, then select **Reset password**.
 
 ## Expected result
 
-The request screen shows **Check your email**. When you submit matching passwords that meet the requirements from a valid reset link, SpeCurate saves the new password and signs you in.
+The request screen shows **Check your email**. Your password hasn't changed at this point. When you submit matching passwords that meet the requirements from a valid reset link, SpeCurate saves the new password and signs you in. If you keep your password in a password manager, update the saved entry so it doesn't fill in the old password next time.
 
 ## Troubleshooting
 
-- **Invalid email or password. Please try again.** Check the email and password you entered. If you've forgotten the password, select **Forgot password?**.
-- **Your account has been temporarily locked. Please try again later.** Wait before trying to sign in again.
-- **This reset link is invalid or has expired. Please request a new one.** Select **Request new link**, then use **Send reset link** again.
+### You can't get past the sign-in screen
+
+- **Invalid email or password. Please try again.** Check that you're signing in with your SpeCurate address. If you don't know the password, select **Forgot password?** instead of trying more guesses.
+- **Your account has been temporarily locked. Please try again later.** Wait before trying to sign in again. If the message keeps coming back, contact support and include the exact message.
+
+### The reset email hasn't arrived
+
+Compare the address on **Check your email** with the inbox you're checking. If it's wrong, return to the [password reset request page](https://app.specurate.com/forgot-password) and use your SpeCurate address. If it's right, check your spam or junk folder, then select **Click to resend**. The confirmation screen does not establish that a reset email was delivered.
+
+### You received the email, but can't finish the reset
+
+- **This reset link is invalid or has expired. Please request a new one.** Select **Request new link**, then use **Send reset link** again. If the form was open for a while before you selected **Reset password**, the link may have expired in the meantime. Open the new reset email when you're ready to choose and save your password.
 
   ![Invalid reset link message with Request new link and Back to login](../../assets/troubleshoot/reset-link-invalid.png)
 
 - If you see **Passwords do not match**, enter the same password in **New password** and **Confirm password**.
-- If the reset email doesn't arrive, check the address on **Check your email** and use **Click to resend** if the address is correct. The confirmation screen does not establish that a reset email was delivered.
+
+If a fresh reset link still fails or the email doesn't arrive after resending, contact support. Tell them where you got stuck: waiting for the email, opening the link, or submitting the form. Don't share your password or the reset link.
 
 ## FAQ
 
@@ -96,6 +111,7 @@ Video needed
 | Sign-in refusals and exact copy | Deployed [LoginForm status mapping](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L137-L157), [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/auth.json#L19-L28), [password check](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L127-L170), and [lockout check](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L1278-L1290). |
 | **Check your email**, **Click to resend**, and delivery caveat | Deployed [request form confirmation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/ForgotPasswordForm.tsx#L32-L87), [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/auth.json#L50-L65), and [reset mail logic](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L266-L314). |
 | Invalid reset link, **Request new link**, matching passwords, and successful reset behavior | Production [/reset-password](https://app.specurate.com/reset-password) without a token; [error screenshot](../../assets/troubleshoot/reset-link-invalid.png). Deployed [reset form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/ResetPasswordForm.tsx#L50-L203), [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/auth.json#L66-L86), [password change and token issuance](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L316-L346), and [session establishment](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/api/useAuthApi.ts#L23-L30). |
+| Requesting a reset doesn't change the password; a link can expire after the form opens | Deployed [request and reset service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L266-L346) changes the password only on a successful reset. The deployed [reset form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/ResetPasswordForm.tsx#L50-L102) verifies the link on open and returns to the recovery screen if it is rejected on submit. |
 
 Last verified in prod: 2026-12-15 by Devin (password sign-in, reset request form, and missing-token recovery).
 
