@@ -1,37 +1,37 @@
 ---
 id: onboarding-start-signing-in-with-email
 slug: start-signing-in-with-email
-title: Start signing in to SpeCurate with your email
-meta_description: Enter your email to start signing in to SpeCurate. Learn what the Check your email screen means and how to correct your address.
+title: Sign in to SpeCurate with your email
+meta_description: Sign in to SpeCurate with your email and password, or learn what to do if you see Check your email instead.
 module: Onboarding & Account Setup
 stage: 01-getting-started
 order: 1
-plans: ["[NEEDS VERIFICATION: plan coverage was not assessed from a signed-in workspace]"]
+plans: ["[NEEDS VERIFICATION: sign-in across plan tiers was not assessed]"]
 roles: ["[NEEDS VERIFICATION: invited-user and vendor paths were not tested]"]
 status: In Review
 last_verified: '2026-12-15'
-related: []
+related: [onboarding-find-your-workspace]
 prev: null
-next: null
-tags: [sign-in, email, account-access]
+next: onboarding-find-your-workspace
+tags: [sign-in, email, password, account-access]
 faq:
   - q: Which email address should I enter?
     a: Enter the email address you use for SpeCurate.
   - q: Does Check your email confirm I have an account?
     a: No. The screen says the app sent a sign-in link if the address has a SpeCurate account.
   - q: Can I change the address I entered?
-    a: Yes. On Check your email, select Use a different email.
+    a: Yes. On Welcome back or Check your email, select Use a different email.
 ---
 
-# Start signing in to SpeCurate with your email
+# Sign in to SpeCurate with your email
 
 ## Summary
 
-Enter your email address on the SpeCurate sign-in page and select **Continue**. If you see **Check your email**, look for the sign-in link in the inbox for the address you entered.
+Enter your email address on the SpeCurate sign-in page and select **Continue**. If SpeCurate asks for your password, enter it; if you see **Check your email**, look for a sign-in link in your inbox.
 
 ## Before you start
 
-Have the email address you use for SpeCurate and access to its inbox.
+Have the email address you use for SpeCurate and either your password or access to the inbox for that address.
 
 ## Steps
 
@@ -41,12 +41,19 @@ Have the email address you use for SpeCurate and access to its inbox.
    ![SpeCurate sign-in page with an empty Email field and a Continue button](../../assets/onboarding/sign-in-email.png)
 
 3. Select **Continue**.
+4. Follow the screen you see:
 
-   ![Check your email screen with the entered email address redacted](../../assets/onboarding/sign-in-check-email.png)
+   - **Welcome back**: Enter your **Password**, then select **Sign in**.
+
+     ![Welcome back screen with the Password field and the email address redacted](../../assets/onboarding/sign-in-password.png)
+
+   - **Check your email**: Look for the sign-in link in your inbox and open it if it arrives.
+
+     ![Check your email screen with the entered email address redacted](../../assets/onboarding/sign-in-check-email.png)
 
 ## Expected result
 
-If you see **Check your email**, SpeCurate shows the address you entered and says it sent a sign-in link if that address has an account.
+After a successful password sign-in, SpeCurate opens the app. The **Check your email** screen is not a sign-in confirmation: it shows the address you entered and says SpeCurate sent a link if that address has an account.
 
 ## Troubleshooting
 
@@ -66,11 +73,11 @@ No. The screen says the app sent a sign-in link if the address has a SpeCurate a
 
 **Can I change the address I entered?**
 
-Yes. On **Check your email**, select **Use a different email**.
+Yes. On **Welcome back** or **Check your email**, select **Use a different email**.
 
 ## Related articles
 
-This is the first article in the journey. No previous or next article is ready for review yet.
+Next: [Find your workspace](find-your-workspace.md).
 
 ## Video
 
@@ -85,16 +92,19 @@ Video needed
 | Sign-in URL, **Email**, and **Continue** | Production [/login](https://app.specurate.com/login), [email entry screenshot](../../assets/onboarding/sign-in-email.png). Deployed [auth labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/auth.json) and [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx). |
 | **Check your email**, conditional delivery wording, and invite-only copy | Production [/login](https://app.specurate.com/login), [confirmation screenshot with account address redacted](../../assets/onboarding/sign-in-check-email.png). Deployed [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx) uses the signup status for the invite-only copy, backed by [SignupService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.service.ts) and `ONBOARDING_SELF_SERVE_ENABLED` in [OnboardingService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/onboarding/onboarding.service.ts). |
 | **Use a different email** returns to **Email**; countdown precedes **Resend link** | Observed returning to the email form and the countdown in production; enabled button text and resend behavior traced to deployed [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx) and [auth labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/auth.json). |
+| **Welcome back**, **Password**, **Sign in**, and access to the app | Production [/login](https://app.specurate.com/login) and [password screenshot](../../assets/onboarding/sign-in-password.png), with the account address redacted before capture. Password submission reached the authenticated [app root](https://app.specurate.com/). Deployed [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L116-L156) and [AuthController.signIn](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.controller.ts#L105-L109). |
 
-Last verified in prod: 2026-12-15 by Devin (email entry through the confirmation screen; also checked the return control).
+Last verified in prod: 2026-12-15 by Devin (email entry through both branch screens and successful password sign-in).
 
 Self-check: reopened production, entered the test address, dismissed the browser's autofill popup, and submitted from the email field. `POST /api/v1/auth/continue` returned HTTP 200 with `{"next":"email_sent","retryAfterSeconds":60}`. **Check your email** appeared, with no **Password** field, and **Use a different email** returned to the form. An earlier click that did not advance had no matching request in browser resource timings; the autofill popup was observed covering **Continue** on the retry, but whether it intercepted the earlier click is unverified.
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center after its location is provided.]
+Password-path self-check: entered the active production test account's email, observed HTTP 200 with `next: "password"`, entered the password once, and selected **Sign in**. The authenticated workspace and navigation loaded. Did not repeat sign-in after drafting.
 
-[NEEDS VERIFICATION: check delivery, completed sign-in, and authenticated onboarding. Use an active production test account with a configured password, or a production test inbox with a valid sign-in link or invitation. The production response is not proof of account status or email delivery.]
+Gap classification: CHANGED in this repo (added the verified password path). [NEEDS VERIFICATION: compare against the previous Help Center after its location is provided.]
+
+[NEEDS VERIFICATION: email delivery and successful sign-in through a valid production link were not tested. The email response is not proof of account status or delivery.]
 
 Routing evidence: [SignupController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.controller.ts#L38-L43) dispatches email submission to [SignupService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.service.ts#L83-L144), which returns the password step only for active accounts with a stored password hash. Several other account states return the indistinguishable email response. [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L116-L156) shows that step only for `next: "password"`; [AuthController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.controller.ts#L310-L326) verifies the single-use token from a sign-in link, not a typed one-time code.
 
