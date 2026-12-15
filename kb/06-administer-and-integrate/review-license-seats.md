@@ -33,6 +33,12 @@ Open **Licenses** in **Workspace settings** to see your workspace's licenses. Se
 
 You need to be the Account Owner or a workspace Admin. Check that you’re in the workspace whose licenses you want to review.
 
+### What the seat list tells you
+
+Use **Seat holders** to see who has a seat on a specific license. Check the roster before onboarding a teammate or when you need to confirm someone’s assignment without changing it.
+
+For example, if a teammate needs a **Spec** seat, select **Manage seats** on the **Spec** card and look for them under **Seat holders**. If they’re not listed, follow up on their Spec seat rather than assuming they’re missing from the workspace.
+
 ## Steps
 
 1. Open **Settings → Workspace settings → Licenses**.
@@ -71,6 +77,7 @@ No. Opening the license overview doesn’t assign or remove seats.
 ## Related articles
 
 - [Add a workspace location](add-a-workspace-location.md)
+- [Invite someone to your workspace](invite-a-workspace-member.md)
 - [Check AI credit usage](check-ai-credit-usage.md)
 
 ## Video
@@ -85,6 +92,7 @@ Video needed
 | --- | --- |
 | **Licenses**, **Manage seats**, **People**, and **Seat holders** | Production [Licenses](https://app.specurate.com/settings/licenses), [license cards](../../assets/06-administer-and-integrate/licenses.png), and [seat roster](../../assets/06-administer-and-integrate/license-detail.png). Private roster details and counts are obscured. Deployed [LicenseDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/licenses/LicenseDrawer.tsx) and [workspace licenses controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-licenses/workspace-licenses.controller.ts). |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
+| Seat holders is a roster for the selected license. The onboarding example uses the observed Spec card and does not imply a seat is assigned by opening it. | Production [license cards](../../assets/06-administer-and-integrate/licenses.png) and [seat roster](../../assets/06-administer-and-integrate/license-detail.png); deployed [LicenseDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/licenses/LicenseDrawer.tsx). |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 

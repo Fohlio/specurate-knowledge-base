@@ -33,6 +33,12 @@ Open **Billing** in **Workspace settings** to see your workspace’s Lio credit 
 
 You need to be the Account Owner or a workspace Admin.
 
+### What to look for
+
+Use this view to answer “How much has this workspace used in the current cycle?” The amount used and the monthly allotment answer different questions: one is what the workspace has consumed, and the other is what it was allotted. Use them together when planning how much more you expect to use Lio in this cycle.
+
+For example, before a team starts using Lio on a new project, check this view for a baseline. If it says **No AI credits used this cycle**, that’s the baseline for the active workspace and this cycle. It doesn’t tell you how much the team used in a previous cycle.
+
 ## Steps
 
 1. Open **Settings → Workspace settings → Billing**.
@@ -81,6 +87,7 @@ Video needed
 | --- | --- |
 | **Billing**, **AI credits**, and the current-cycle view | Production [Billing](https://app.specurate.com/settings/billing) and [Admin empty state](../../assets/06-administer-and-integrate/billing.png). Deployed [BillingView](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/%28dashboard%29/settings/%28people-licenses%29/billing/_components/BillingView.tsx#L54-L84), [AI usage view](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/ai-usage/ui/AiUsageView.tsx), and [current-cycle query](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/ai-usage/api/useAiUsage.ts). The [usage controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/assistant-usage/assistant-usage.controller.ts#L54-L83) requires Admin governance for the workspace summary and member breakdown. |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
+| The example uses the observed current-cycle empty state; the distinction between used and allotted credits comes from the deployed summary component, not a walkthrough with populated data. | Production [empty state](../../assets/06-administer-and-integrate/billing.png); deployed [AI usage view](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/ai-usage/ui/AiUsageView.tsx) and [usage summary](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/ai-usage/ui/UsageSummary.tsx). |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 

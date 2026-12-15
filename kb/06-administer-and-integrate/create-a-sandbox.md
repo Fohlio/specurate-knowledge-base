@@ -33,6 +33,12 @@ Create an empty sandbox from **Workspace settings → Sandboxes** to try the API
 
 You need to be the Account Owner or a workspace Admin. Start in the live workspace, not another sandbox.
 
+### When to use a sandbox
+
+Use a sandbox when you want to try the SpeCurate API with sample data instead of working on a live project. Plan to set up the sample data you need rather than relying on copies of your existing projects. A sandbox separates your test data from live work, but it isn’t private to the person who creates it: your workspace teammates keep the same access.
+
+For example, name the sandbox “API practice” if you’re setting it up to test a workflow with a fictional project. A clear name helps teammates tell the test workspace from the live one.
+
 ## Steps
 
 1. Open **Settings → Workspace settings → Sandboxes**.
@@ -84,6 +90,7 @@ Video needed
 | --- | --- |
 | Entry point and labels, access, and expected workflow | Production [screen](https://app.specurate.com/settings/sandboxes). Observed the empty list and Create sandbox form with an Admin. The screenshot replaces only the private workspace name. Deployed SandboxesView and SandboxNameDialog define the controls and outcome; the backend requires Admin governance for creation. Deployed [frontend](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/workspace-sandboxes/ui/SandboxesView.tsx) and [backend](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-sandboxes/workspace-sandboxes.controller.ts). |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
+| The sandbox is for testing the API in a separate workspace with the same people and access. The example suggests a name and fictional data, not a verified API run or workspace switch. | Production [create form](../../assets/06-administer-and-integrate/sandbox.png); deployed [sandbox UI copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/workspaceUsers.json#L1865) and [workspace sandbox service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspaces/workspace-sandboxes.service.ts). |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 

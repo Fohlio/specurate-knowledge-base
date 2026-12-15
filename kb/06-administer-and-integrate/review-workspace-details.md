@@ -33,6 +33,12 @@ Open **Settings → Workspace settings → General** to find your workspace deta
 
 [Check the active workspace](../01-getting-started/find-your-workspace.md). You need to be the Account Owner or a workspace Admin.
 
+### What to check
+
+Use **General** to confirm which company details are recorded for the active workspace. Check **Workspace name** and **Legal name** separately: the name your team uses for the workspace may differ from your company’s legal name. You can also look up **Default currency** without changing it.
+
+For example, if your company has moved, compare the address in **General** with the new address. If you’re an Admin, send the Account Owner the field name and the corrected value so they know exactly what to update.
+
 ## Steps
 
 1. Open **Settings** in the sidebar.
@@ -71,6 +77,7 @@ No. General saves changes automatically.
 ## Related articles
 
 - [Invite someone to your workspace](invite-a-workspace-member.md)
+- [Add a workspace location](add-a-workspace-location.md) if you’re setting up a site to use on projects rather than checking the workspace address.
 
 ## Video
 
@@ -84,6 +91,7 @@ Video needed
 | --- | --- |
 | Entry point and labels, access, and expected workflow | Production [screen](https://app.specurate.com/settings/general). Observed the General tab with a workspace Admin, including disabled workspace fields. Input values in the screenshot are masked to protect private data. The deployed view implements field autosave, validation, and the owner-only edit control; the workspace controller requires owner governance for updates. Deployed [frontend](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/workspace-settings/ui/WorkspaceGeneralView.tsx) and [backend](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspaces/workspaces.controller.ts). |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
+| General shows separate workspace name, legal name, default currency, and address fields; the address example uses the Admin read-only view. Project locations use a separate form. | [General view](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/workspace-settings/ui/WorkspaceGeneralView.tsx) and [location form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/ui/LocationFormSheet.tsx). |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 

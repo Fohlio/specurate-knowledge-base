@@ -33,6 +33,12 @@ Open **People** in **Workspace settings** and select **Invite**. Choose the team
 
 You need to be the Account Owner or a workspace Admin. Have your teammate’s email address and know whether they need member or admin access.
 
+### Choose a role and review access
+
+Start with what the person needs to do. Choose **Member** for a teammate who works on assigned projects. Choose **Admin** when their job includes managing workspace members, teams, or seats. The role tells you what kind of work they can do; the confirmation is where you check the specific access you’re proposing.
+
+For example, if you’re onboarding a designer to one project, start with **Member**. In the confirmation, check the email and make sure the project access shown matches the work you want them to do. Review any teams or license seats shown before you send.
+
 ## Steps
 
 1. Open **Settings → Workspace settings** and select **People**.
@@ -75,6 +81,7 @@ No. It opens a confirmation where you review the proposed access before sending.
 
 - [Review your workspace details](review-workspace-details.md)
 - [Add a workspace region](add-a-workspace-region.md)
+- [Review license seats](review-license-seats.md)
 
 ## Video
 
@@ -89,6 +96,7 @@ Video needed
 | **People**, **Invite**, role choices, and the confirmation | Production [People](https://app.specurate.com/settings/users), [invitation form](../../assets/06-administer-and-integrate/invite.png), and [confirmation](../../assets/06-administer-and-integrate/invite-review.png). The confirmation was opened with a reserved example address; workspace seat counts are redacted. |
 | Permission, send vs. review, and invitation messages | Deployed [InviteDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteDrawer.tsx), [InviteConfirmModal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteConfirmModal.tsx), [English invitation labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/workspaceUsers.json#L1357), and [InvitationsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/invitations/invitations.controller.ts#L73-L121). The controller separates the read-only quote from sending and requires Admin governance for both. |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
+| Role guidance and the example refer to choices and proposed access shown before sending, not to delivery or acceptance. | Production [invite form](../../assets/06-administer-and-integrate/invite.png) and [review screen](../../assets/06-administer-and-integrate/invite-review.png); deployed [invite drawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteDrawer.tsx) and [confirmation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteConfirmModal.tsx). |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 

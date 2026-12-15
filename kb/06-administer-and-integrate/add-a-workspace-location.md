@@ -33,6 +33,12 @@ Open **Locations** in **Regions & locations** to add an office or site. Choose a
 
 You need to be an active workspace member with **Specifications** access. Know the location name and, if applicable, the region it belongs to.
 
+### Choose a name and region
+
+Use a name you and your teammates will recognize when picking a location for a project. A location identifies the site; its region identifies the geographic grouping the project will use. The address can help SpeCurate suggest a region, but check the **Region** field before you save.
+
+For a hotel project in Oakland, you could name the location “Oakland Hotel” and choose “US West” if that’s the region your workspace uses. If you don’t have the street address yet, you can still enter the name and select the region yourself.
+
 ## Steps
 
 1. Open **Settings → Regions & locations**.
@@ -72,6 +78,7 @@ The Account Owner and workspace Admins can edit existing workspace locations.
 ## Related articles
 
 - [Add a workspace region](add-a-workspace-region.md)
+- [Add and manage locations](../02-set-up-a-project/add-a-location.md) for more on editing existing locations.
 - [Review license seats](review-license-seats.md)
 
 ## Video
@@ -86,6 +93,7 @@ Video needed
 | --- | --- |
 | Entry point and labels, access, and expected workflow | Production [screen](https://app.specurate.com/settings/regions-locations?tab=locations). Observed the Locations list and add form. The deployed form defines the optional address, region suggestion, and refusal messages; the deployed location controller allows an active member to create a location and restricts updates to Admin governance. Deployed [frontend](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/ui/LocationFormSheet.tsx) and [backend](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/locations/locations.controller.ts). |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
+| A location can be named and assigned a region without a street address; projects take their region from the chosen location. The Oakland example uses hypothetical workspace data. | [Location form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/ui/LocationFormSheet.tsx) and [project region validation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts#L405-L434). |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 

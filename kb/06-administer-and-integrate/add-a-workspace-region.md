@@ -33,6 +33,12 @@ Add a region in **Settings → Regions & locations**. If you want SpeCurate to s
 
 You need to be the Account Owner or a workspace Admin and have **Specifications** access.
 
+### Decide what the region should cover
+
+A region is a geographic grouping you can assign to locations. Its name tells your team what the grouping means; **Countries** and **States** tell SpeCurate where to suggest it when you add a location. Leave coverage blank if you prefer to choose the region manually.
+
+For example, if your team uses “US West” for sites in California and Oregon, name the region “US West,” select the United States under **Countries**, and select California and Oregon under **States**. Review the suggested **Region** the next time you add a site there, especially if more than one region could apply.
+
 ## Steps
 
 1. Open **Settings** in the sidebar.
@@ -48,6 +54,8 @@ You need to be the Account Owner or a workspace Admin and have **Specifications*
 ## Expected result
 
 The new region appears in **Regions**. Coverage suggests a region for new locations; it doesn’t move existing locations or projects.
+
+If you’re setting up a new project site, [add the location](add-a-workspace-location.md) and check its region before using it on the project.
 
 ## Troubleshooting
 
@@ -86,6 +94,7 @@ Video needed
 | --- | --- |
 | Entry point and labels, access, and expected workflow | Production [screen](https://app.specurate.com/settings/regions-locations). Observed the Regions list and Add region form. The deployed form defines its coverage controls and validation; the project classifications controller restricts creation to Admin governance. The deployed projects locale supplies the coverage and validation copy. Deployed [frontend](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-classification/ui/RegionFormModal.tsx) and [backend](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-classifications/project-classifications.controller.ts). |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
+| Optional region coverage supplies location suggestions. The US West example illustrates choosing states within one country and checking the suggested region. | [Region form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-classification/ui/RegionFormModal.tsx) and [location coverage matching](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/model/region-coverage.ts). |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 
