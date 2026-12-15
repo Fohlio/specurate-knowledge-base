@@ -1,0 +1,185 @@
+#!/usr/bin/env node
+import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { dirname, posix, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import Ajv from 'ajv';
+import MarkdownIt from 'markdown-it';
+import { parse } from 'yaml';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const markdown = new MarkdownIt();
+const headings = [
+  'Summary', 'Before you start', 'Steps', 'Expected result', 'Troubleshooting',
+  'FAQ', 'Related articles', 'Video'
+];
+
+async function readJson(path) {
+  return JSON.parse(await readFile(path, 'utf8'));
+}
+
+function requireThat(condition, message) {
+  if (!condition) throw new Error(message);
+}
+
+function splitSections(body) {
+  const lines = body.split('\n');
+  const tokens = markdown.parse(body, {});
+  const sections = tokens.flatMap((token, index) =>
+    token.type === 'heading_open' && token.tag === 'h2' && token.level === 0
+      ? [{ heading: tokens[index + 1].content, line: token.map[0] }]
+      : []
+  );
+  return sections.map(({ heading, line }, index) => ({
+    heading, markdown: lines.slice(line, sections[index + 1]?.line).join('\n').trim()
+  }));
+}
+
+function parseArticle(source, path, stage, validate) {
+  const match = source.replaceAll('\r\n', '\n').match(/^---\n([\s\S]+?)\n---\n([\s\S]*)$/);
+  requireThat(match, `${path}: missing YAML frontmatter`);
+  const meta = parse(match[1]);
+  requireThat(validate(meta), `${path}: ${JSON.stringify(validate.errors)}`);
+  requireThat(meta.stage === stage && posix.basename(path, '.md') === meta.slug,
+    `${path}: stage and slug must match its location`);
+  const parts = match[2].split(/^<!-- INTERNAL -->[ \t]*$/m);
+  requireThat(parts.length === 2 && parts[1].trim(), `${path}: expected one INTERNAL evidence section`);
+  const body = parts[0].replaceAll(/<!-- HUMAN-EDITED: [^\n]* -->/g, '').trim();
+  const sections = splitSections(body);
+  requireThat(JSON.stringify(sections.map(({ heading }) => heading)) === JSON.stringify(headings),
+    `${path}: expected article template headings in order`);
+  if (meta.last_verified !== null) {
+    const date = new Date(meta.last_verified);
+    requireThat(!Number.isNaN(+date) && date.toISOString().slice(0, 10) === meta.last_verified,
+      `${path}: invalid last_verified date`);
+  }
+  if (meta.status === 'Published') {
+    requireThat(meta.last_verified && !/\[NEEDS VERIFICATION:/i.test(body + JSON.stringify(meta)),
+      `${path}: published text must be verified`);
+  }
+  return { meta, path, body, sections };
+}
+
+function faqSchema(faq) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map(({ q, a }) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a }
+    }))
+  };
+}
+
+async function findAssets(root, { path, body }) {
+  const images = markdown.parse(body, {}).flatMap(token =>
+    (token.children ?? []).filter(child => child.type === 'image')
+  );
+  return Promise.all(images.map(async token => {
+    const src = token.attrGet('src');
+    const asset = posix.normalize(posix.join(posix.dirname(path), src));
+    requireThat(asset.startsWith('assets/') && /\.(png|jpe?g|webp)$/i.test(asset),
+      `${path}: screenshot must be a local file under assets/: ${src}`);
+    await readFile(resolve(root, asset));
+    return asset;
+  }));
+}
+
+export async function build(root, out = resolve(root, 'dist')) {
+  const validate = new Ajv({ allErrors: true }).compile(await readJson(resolve(root, 'schema/article.schema.json')));
+  const stages = await readJson(resolve(root, 'kb/journey.json'));
+  const directories = (await readdir(resolve(root, 'kb'), { withFileTypes: true }))
+    .filter(entry => entry.isDirectory()).map(entry => entry.name).sort();
+  requireThat(JSON.stringify(stages.map(stage => stage.id)) === JSON.stringify(directories),
+    'Journey stages must match the numbered folders in order');
+
+  const articles = [];
+  const ids = new Set();
+  const slugs = new Set();
+  for (const stage of stages) {
+    const dir = `kb/${stage.id}`;
+    const names = await readdir(resolve(root, dir));
+    requireThat(names.includes('README.md'), `${dir}: missing stage README`);
+    const orders = new Set();
+    for (const name of names.filter(name => name.endsWith('.md') && name !== 'README.md').sort()) {
+      const path = `${dir}/${name}`;
+      const article = parseArticle(await readFile(resolve(root, path), 'utf8'), path, stage.id, validate);
+      const { id, slug, order } = article.meta;
+      requireThat(!ids.has(id) && !slugs.has(slug) && !orders.has(order),
+        `${path}: duplicate ID, slug, or order within stage`);
+      ids.add(id);
+      slugs.add(slug);
+      orders.add(order);
+      article.assets = await findAssets(root, article);
+      articles.push(article);
+    }
+  }
+
+  const published = articles.filter(({ meta }) => meta.status === 'Published');
+  const publishedIds = new Set(published.map(({ meta }) => meta.id));
+  const journey = stages.map(stage => ({
+    ...stage,
+    articles: published.filter(({ meta }) => meta.stage === stage.id)
+      .sort((a, b) => a.meta.order - b.meta.order).map(({ meta }) => meta.id)
+  }));
+  const records = published.map(({ meta, path, body, assets }) => ({
+    ...meta, source_path: path, markdown: body, assets: [...new Set(assets)],
+    related: meta.related.filter(id => publishedIds.has(id)),
+    prev: publishedIds.has(meta.prev) ? meta.prev : null,
+    next: publishedIds.has(meta.next) ? meta.next : null,
+    faq_schema: faqSchema(meta.faq)
+  }));
+  articles.forEach(({ meta, path }) => {
+    for (const target of [...meta.related, meta.prev, meta.next].filter(Boolean)) {
+      requireThat(ids.has(target) && target !== meta.id, `${path}: invalid article reference: ${target}`);
+    }
+  });
+
+  const chunks = published.flatMap(({ meta, path, sections }) =>
+    sections.map((section, index) => ({
+      chunk_id: `${meta.id}:h2:${index + 1}`,
+      article_id: meta.id, slug: meta.slug, title: meta.title, source_path: path,
+      module: meta.module, stage: meta.stage, plans: meta.plans, roles: meta.roles,
+      tags: meta.tags, last_verified: meta.last_verified, ...section
+    }))
+  );
+  const index = [
+    '# SpeCurate Help Center', '', '> Published help articles in journey order.', '',
+    ...journey.filter(stage => stage.articles.length).flatMap(stage => [
+      `## ${stage.title}`, '',
+      ...stage.articles.map(id => {
+        const record = records.find(article => article.id === id);
+        return `- [${record.title}](${record.source_path}): ${record.meta_description}`;
+      }), ''
+    ])
+  ].join('\n');
+
+  await rm(out, { recursive: true, force: true });
+  await mkdir(out, { recursive: true });
+  await Promise.all([
+    writeFile(resolve(out, 'kb.json'), JSON.stringify({ schema_version: 1, journey, articles: records }, null, 2) + '\n'),
+    writeFile(resolve(out, 'kb.jsonl'), chunks.map(chunk => JSON.stringify(chunk) + '\n').join('')),
+    writeFile(resolve(out, 'llms.txt'), index),
+    ...records.map(async ({ source_path, title, markdown }) => {
+      const dest = resolve(out, source_path);
+      await mkdir(dirname(dest), { recursive: true });
+      await writeFile(dest, `# ${title}\n\n${markdown}\n`);
+    }),
+    ...[...new Set(records.flatMap(record => record.assets))].map(async asset => {
+      const dest = resolve(out, asset);
+      await mkdir(dirname(dest), { recursive: true });
+      await copyFile(resolve(root, asset), dest);
+    })
+  ]);
+  return { articles: articles.length, published: published.length, chunks: chunks.length };
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  try {
+    const { articles, published, chunks } = await build(root);
+    console.log(`Validated ${articles} article(s); exported ${published} Published article(s) and ${chunks} section chunk(s).`);
+  } catch (error) {
+    console.error(error.message);
+    process.exitCode = 1;
+  }
+}
