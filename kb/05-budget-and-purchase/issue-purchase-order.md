@@ -33,6 +33,15 @@ Open a draft in **Purchase orders**, review it, and select **Issue**. Download t
 
 [Create a draft purchase order](create-draft-purchase-orders.md) first. Have the supplier and delivery information ready.
 
+### Decide how you'll check invoices
+
+A draft is where you review the order. Issue it once the lines, delivery information, and payment details are ready for your supplier. Issuing and sending are separate: after issuing, download the PDF and send it through your usual supplier channel.
+
+- **3-way**: Check the supplier's bill against both the order and the quantities you accept. For example, if you're ordering furniture in several deliveries, record what you accept from each delivery so the invoice check has those quantities.
+- **2-way**: Check the invoice against the order without requiring a receipt.
+
+Agree on which check your team needs before issuing, so whoever handles deliveries knows whether to [post a goods receipt](record-goods-receipt.md).
+
 ## Steps
 
 1. In the sidebar, open **Procurement** and select **Purchase orders**.
@@ -41,14 +50,14 @@ Open a draft in **Purchase orders**, review it, and select **Issue**. Download t
 
 2. Open the draft you want to issue.
 3. Review **Lines** and the delivery and payment details under **Order**.
-4. Check **Record goods receipts** before issuing. Leave it on if invoices for goods must be matched against accepted receipts.
+4. Under **Invoice matching**, check whether **2-way** or **3-way** is selected. Choose **3-way** if invoices for goods must be matched against accepted receipts.
 5. Select **Issue** and review the confirmation.
 6. Confirm the issue.
 7. Select **PDF** to download a copy for your supplier.
 
 ## Expected result
 
-The purchase order is issued. It can be used for invoice matching, and, if **Record goods receipts** is on, for recording deliveries.
+The purchase order is issued. It can be used for invoice matching and, if it uses **3-way** matching, for recording deliveries.
 
 ## Troubleshooting
 
@@ -88,6 +97,7 @@ Video needed
 | --- | --- |
 | Workspace list and draft entry | [Production Purchase orders](https://app.specurate.com/procurement/purchase-orders), [capture](../../assets/budget-purchase/purchase-orders.png), and deployed [PurchaseOrdersPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/PurchaseOrdersPage.tsx). |
 | Order details, receipt setting, issue, PDF, and revisions | Deployed [PurchaseOrderPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/PurchaseOrderPage.tsx), [PurchaseOrderOrderTab](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/PurchaseOrderOrderTab.tsx), and [PurchaseOrdersController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/procurement/controllers/purchase-orders.controller.ts). |
+| Issuing versus sending, and choosing two-way or three-way matching before issue | Deployed [PurchaseOrderPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/PurchaseOrderPage.tsx), [PurchaseOrderOrderTab](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/PurchaseOrderOrderTab.tsx), and [purchase order lifecycle](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/procurement/services/purchase-order-lifecycle.service.ts). |
 
 Last verified in prod: 2026-12-15 by Devin (workspace list only).
 

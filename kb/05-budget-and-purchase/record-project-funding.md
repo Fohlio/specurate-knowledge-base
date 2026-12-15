@@ -33,6 +33,14 @@ Use **Funding** to record money your project already received and check the fund
 
 You need permission to record funding and access to supplier costs. Have the payment amount, date, and method ready.
 
+### Record the money received, not the amount planned
+
+Use **Funding** when money has arrived and you want to track what's available for the project. Use [Budget Planning](build-project-budget.md) to set spending allowances. A planned budget doesn't tell you how much cash you've received, and recording funding doesn't collect or send a payment.
+
+**Example:** If a client pays $10,000 of an expected $25,000, record only the $10,000 you received. Enter the date it arrived and use **Reference** to note a bank transfer ID you can look up later. Record the balance when it arrives rather than adding it to today's entry.
+
+If you record funding in error, reversing the entry leaves the original and its offset visible. That gives you a record of the correction before you enter the right amount.
+
 ## Steps
 
 1. Open the project’s **Financials** section.
@@ -82,6 +90,7 @@ Video needed
 | Claim | Source |
 | --- | --- |
 | Funding summary, form, and reversal | Deployed [ProjectFundingPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-funding/ui/ProjectFundingPage.tsx), [RecordFundingDialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-funding/ui/RecordFundingDialog.tsx), and [ProjectFundingController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-funding/project-funding.controller.ts). |
+| Actual receipts, references, and offsetting reversal entries | Deployed [RecordFundingDialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-funding/ui/RecordFundingDialog.tsx) and [project funding service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-funding/services/project-funding.service.ts). |
 
 Last verified in prod: Not yet verified.
 

@@ -33,6 +33,14 @@ Set a project-wide soft-cost allowance under **Soft cost allocation** in **Budge
 
 [Build a project budget](build-project-budget.md) first. A positive budget lets SpeCurate convert between percentages and amounts. The soft cost you want to budget for must exist in the workspace library.
 
+### Plan the allowance before you divide up the goods budget
+
+Use **Soft cost allocation** for amounts you want to set aside across the project. It doesn't set the category defaults that new items inherit. For example, if you use a soft-cost line for installation, the amount you plan here is a project allowance, not a charge added to each item.
+
+Use **% of budget** for an allowance that should scale with the client budget, before margin and contingency. Use **Draft budget** for a fixed amount. On a $100,000 client budget, 5% sets aside $5,000. If the client budget later increases to $120,000, the percentage sets aside $6,000, while an entered $5,000 stays the same.
+
+Check the revised **Goods budget** before assigning category amounts. This helps you avoid planning to spend the same money on both goods and soft costs.
+
 ## Steps
 
 1. Open **Budget Planning** and select **Budget build**.
@@ -80,6 +88,7 @@ Video needed
 | Claim | Source |
 | --- | --- |
 | Project-wide allocation, editing modes, and live figures | Deployed [SoftCostAllocationCard](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/SoftCostAllocationCard.tsx), [BudgetConfigurator](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/BudgetConfigurator.tsx), and [planning labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/planning.json). |
+| Project allowance versus item defaults, percentage basis, fixed amounts, and effect on goods | Deployed [SoftCostAllocationCard](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/SoftCostAllocationCard.tsx) and [budget derivation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/budget-derivation.ts). |
 
 Last verified in prod: Not yet verified.
 

@@ -31,7 +31,15 @@ Use **Record receipt** to record what you accepted or rejected from a delivery. 
 
 ## Before you start
 
-You need an issued purchase order with **Record goods receipts** enabled and open quantities to receive. Have the delivery note and actual counts ready.
+You need an issued purchase order that uses **3-way** invoice matching and still has quantities to receive. Have the delivery note and actual counts ready.
+
+### Record this delivery, not the full order
+
+When an order comes in more than one shipment, record only what arrived in this one. Count goods you can keep under **Accepted**. Put goods you can't accept under **Rejected** and record the reason. Goods that haven't arrived aren't rejected, so don't include them in either amount.
+
+**Example:** You ordered 20 chairs. Twelve arrive, but two are damaged and you reject them. Record 10 accepted and two rejected. Don't enter the eight chairs that haven't arrived. Only the 10 accepted chairs count toward the receipt check for invoices.
+
+Use **Save draft** if you're still confirming counts. Once they're correct, use **Post receipt** so the accepted quantities can count toward [invoice matching](match-supplier-invoice.md).
 
 ## Steps
 
@@ -86,6 +94,7 @@ Video needed
 | --- | --- |
 | Workspace list, receipt entry, and empty state | [Production Goods receipts](https://app.specurate.com/procurement/goods-receipts), [capture](../../assets/budget-purchase/goods-receipts.png), and deployed [GoodsReceiptsPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/GoodsReceiptsPage.tsx). |
 | Fields, project splits, draft, and posting | Deployed [GoodsReceiptSheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/GoodsReceiptSheet.tsx) and [GoodsReceiptsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/procurement/controllers/goods-receipts.controller.ts). |
+| Partial delivery example, accepted versus rejected quantities, and posting for rematching | Deployed [GoodsReceiptSheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/GoodsReceiptSheet.tsx) and [goods receipts service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/procurement/services/goods-receipts.service.ts). |
 
 Last verified in prod: 2026-12-15 by Devin (workspace list only).
 

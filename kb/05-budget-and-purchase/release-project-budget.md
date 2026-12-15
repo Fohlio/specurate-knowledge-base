@@ -33,6 +33,14 @@ Use **Release budget** when the working budget is ready to become an active vers
 
 Finish your edits in **Budget Planning**. You need permission to release a budget.
 
+### Decide what you're ready to use as a baseline
+
+Use the live draft to try changes while you're working. Release a version when you want a fixed record of the budget you reviewed, such as the budget you agreed to use before you start purchasing. Future changes stay in the live draft until you release another version.
+
+For example, if you increase the lighting allowance after the first release, you can compare the updated draft with the active version in **Budget history**. When you're ready to release the change, add a **Version note** such as “Increased lighting allowance for the lobby.” That gives anyone reviewing the history a reason for the change, not just a new number.
+
+Read the release warnings before you confirm. A warning can flag something worth revisiting, such as allocations that exceed the goods budget, even if it doesn't stop the release.
+
 ## Steps
 
 1. Open **Budget Planning**.
@@ -81,6 +89,7 @@ Video needed
 | Claim | Source |
 | --- | --- |
 | Draft comparison, preview, confirmation, and version history | Deployed [BudgetHistorySheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/BudgetHistorySheet.tsx), [release dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/budget-release-modal.tsx), and [ProjectBudgetVersionsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/project-budget-versions.controller.ts). |
+| When to release, nonblocking warnings, and notes for tracking changes | Deployed [BudgetHistorySheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/BudgetHistorySheet.tsx), [release dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/budget-release-modal.tsx), and [CategoryPlanningTable](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/CategoryPlanningTable.tsx). |
 
 Last verified in prod: Not yet verified.
 
