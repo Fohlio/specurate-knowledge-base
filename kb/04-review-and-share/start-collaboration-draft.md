@@ -33,22 +33,27 @@ Use **Collaborations** to start a draft. Creating the draft here does not attach
 
 Check that you're in the intended workspace. You need permission to create collaborations.
 
+### When to start with a draft
+
+Use a draft when you know the purpose of a collaboration but aren't ready to invite anyone. For example, you could name a draft “Lobby lighting coordination” while you're still deciding who needs to be involved. If you already know you want a client to accept or refuse items, go straight to [client review](send-client-review.md).
+
 ## Steps
 
 1. Open [Collaborations](https://app.specurate.com/collaborations) and select **Create collaboration**.
-2. Enter a **Name** and select **Create**.
+2. Enter a **Name** that describes the purpose of the draft.
 
    ![Create collaboration dialog with the Name field](../../assets/review-and-share/collaboration-form.png)
 
+3. Select **Create**.
 
 ## Expected result
 
-The new collaboration starts in **Draft** status. It has no projects or invitees attached.
+The new collaboration starts in **Draft** status. It has no projects or invitees attached. There's nothing for a recipient to open as a result of creating the draft.
 
 ## Troubleshooting
 
 - If the dialog says **Enter a name.**, give the draft a name before selecting **Create**.
-- If your goal is to get item decisions from a client, [prepare a client review](send-client-review.md) instead.
+- If you meant to give someone a specification report to read now, [share a report link](share-a-report-link.md) instead. Starting a collaboration draft doesn't create a report link.
 
 ## FAQ
 

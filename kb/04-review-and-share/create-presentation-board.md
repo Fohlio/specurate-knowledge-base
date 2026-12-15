@@ -33,6 +33,10 @@ Start a presentation board from a blank slide or a Fohlio template. Every board 
 
 Have a project available for the board. If you open the workspace **Presentations** page, you’ll choose the project as part of starting the board.
 
+### Decide how to start
+
+Use a board when you want to show how design choices work together. For example, you might build a board around the lighting and finishes for a hotel lobby. Choose **Blank board** when you already know how you want to lay it out. Browse **Fohlio templates** when you'd rather start from an existing layout. If the client needs to accept or refuse specification items, plan a [client review](send-client-review.md) separately.
+
 ## Steps
 
 1. Open [Presentations](https://app.specurate.com/presentations) and select **New board**.
@@ -40,18 +44,19 @@ Have a project available for the board. If you open the workspace **Presentation
 
    ![Start a new presentation dialog with Blank board and Fohlio templates](../../assets/review-and-share/board-start.png)
 
-3. In **Which project?**, choose a **Project** and select **Create board**.
+3. In **Which project?**, choose the **Project** the board is for.
+4. Select **Create board**.
 
    ![Which project dialog with the Project selector and Create board button](../../assets/review-and-share/board-project.png)
 
 ## Expected result
 
-The new board opens for the selected project. Starting a board does not send a client review.
+The new board opens for the selected project. At this point you're preparing the presentation, not sending it to a recipient. For a proposal with client decisions, [choose a client review template](find-client-review-templates.md) before you send.
 
 ## Troubleshooting
 
 - If the project picker is empty, confirm you have the right workspace and a project you can use.
-- If you’re already in a project’s **Presentations** tab, you don’t need to choose that project again.
+- If you don't see **Which project?** when you start from a project's **Presentations** tab, that's expected: the board uses that project.
 
 ## FAQ
 

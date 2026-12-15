@@ -33,17 +33,29 @@ Use **Client review** to turn selected specification items into a proposal recip
 
 You need a project with specification items, permission to edit Collaboration, and at least one recipient for an online proposal.
 
+### Decide what you want back
+
+Use a client review when you need a response, not just a way to show a document. For example, if the client needs to approve a shortlist of lamps, choose **Product review** and send just the items they need to decide on. If a contractor only needs to read the specification, [share a report link](share-a-report-link.md) instead.
+
 ## Steps
 
-1. In the project's **Specifications**, select the items in **All Items**, then choose **Client review**.
-2. Enter a **Proposal name**. Choose a **Template** and check **Content** against the **Live preview**.
-3. In **Recipients**, add the people who should receive the proposal. In **Link settings**, review **Message in email** and **Link expires**.
-4. Choose **Client portal** and select **Send proposal** when you’re ready to email the recipients.
-5. Return to **Client review** to open **Responses**. If you send a new version, explain what changed in **What changed?**.
+1. In the project's **Specifications**, select the items in **All Items**.
+2. Choose **Client review**.
+3. Enter a **Proposal name** that tells the client what they're reviewing.
+4. Choose a **Template** that matches the decision you need.
+5. Check **Content** against the **Live preview** before sending. Look for any items or sections the recipient doesn't need.
+6. In **Recipients**, add the people who should receive the proposal. Double-check their email addresses.
+7. In **Link settings**, review **Message in email** and **Link expires**. Use the message to tell the client what they need to do.
+8. Choose **Client portal** for online delivery.
+9. Select **Send proposal** when you're ready to email the recipients.
+
+### Follow up after sending
+
+Return to **Client review** and open **Responses** to see what came back. If you send a new version, use **What changed?** to point recipients to the changes, such as a replacement lamp or revised pricing.
 
 ## Expected result
 
-The app shows **Version 1 sent** after the first online send. Previously sent versions and their responses stay in history when you send a new version.
+The app shows **Version 1 sent** after the first online send. Recipients get an email with a link to the proposal. What they can do there depends on the sections you included: an item review asks for item decisions, while a proposal with signing shows signing controls. Previously sent versions and their responses stay in history when you send a new version.
 
 ## Troubleshooting
 
@@ -79,6 +91,7 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
+| Online delivery versus offline PDF, and the change note recipients see | [Delivery controls](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/client-presentations/ui/composer/ShareFooter.tsx) and [composer labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/clientPresentations.json). Recipient view: [guest review page](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/presentation-review/ui/PresentationReviewPage.tsx). |
 | Workflow, access gates, and labels | [Project Client review tab](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/%28dashboard%29/projects/%5Bid%5D/specifications/_components/ProjectClientReview.tsx), [composer share controls](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/client-presentations/ui/composer/ShareFooter.tsx), [labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/clientPresentations.json), and [send, revoke, and responses endpoints](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/client-presentations/client-presentations.controller.ts). |
 
 Last verified in prod: Not yet verified end to end.

@@ -33,16 +33,26 @@ Create a report link from **Specifications** when you want someone to open a rep
 
 You need a project and permission to create and share a PDF specification report. Check the report’s contents before copying the link.
 
+### Decide what to include
+
+Use a report link when someone needs to read a record of what you specified, not answer questions about it. For example, send a contractor a report for the areas they're pricing. Review the scope before you share: recipients can forward the link, and anyone who has it can open that report until the link expires or is revoked.
+
 ## Steps
 
-1. In **Specifications**, open **Report** and choose **Create PDF report**. Choose the report format and scope.
-2. From the PDF report, open **Share this report** and select **Create link**.
-3. Check the **Available until** date and use **Copy** to copy the link.
-4. To remove access later, open **Shared links**, find the link, and select **Revoke link**.
+1. In **Specifications**, open **Report** and choose **Create PDF report**.
+2. Choose the report format and scope.
+3. From the PDF report, open **Share this report**.
+4. Select **Create link**.
+5. Check **Available until** so you know how long the reader can use the link.
+6. Select **Copy** and send the link to the intended readers.
+
+### Stop sharing the report
+
+Open **Shared links**, find the link you sent, and select **Revoke link**. Check the report and link before confirming, especially if you have shared more than one report from the project.
 
 ## Expected result
 
-The report link appears in **Shared links**. If you revoke it, people who have that link can no longer open the report.
+The link appears in **Shared links**. The recipient opens the published report in a browser without signing in. The link shows the report you shared, not a live view of the specification. If the specification changes and the recipient needs the updated report, generate and share a new one. Once you revoke the old link, it no longer opens the report.
 
 ## Troubleshooting
 
@@ -78,6 +88,7 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
+| The link opens a published snapshot, and expiry or revocation makes it unavailable | [Public report page](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/PublicReportSharePage.tsx) and [report share service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/report-shares/report-shares.service.ts). |
 | Workflow, access gates, and labels | [Specifications report actions](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/specifications-toolbar-actions.tsx), [report drawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportGenerationDrawer.tsx), [share dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportShareModal.tsx), and [public report viewer endpoint](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/report-shares/report-share-view.controller.ts). |
 
 Last verified in prod: Not yet verified end to end.

@@ -33,20 +33,30 @@ Use **Comments** to ask a question about a specification item without starting a
 
 Open a project with an item in **Specifications**. The people you mention need access to that project.
 
+### When a comment is enough
+
+Use a comment to clarify a detail before asking for a decision. For example, on a pendant light, mention the teammate who checked the ceiling height and ask whether the drop works. If a second fixture is part of the comparison, tag it so your teammate knows which one you mean. If you need formal sign-off instead of an answer, [request internal approval](request-internal-approval.md).
+
 ## Steps
 
 1. Open the item in **Specifications** and select **Comments**.
-2. In **Discussions on this item**, enter your message in **Write a comment**. To mention a person or tag an item, use **Mention a person or tag an item**.
-3. Select **Send**. Use **Reply** to continue an existing discussion rather than starting a new one.
+2. In **Discussions on this item**, enter your question in **Write a comment**.
+3. To point a teammate to the question or reference another item, use **Mention a person or tag an item**.
+4. Select **Send**.
+
+### Keep the conversation together
+
+Use **Reply** on an existing discussion when you're answering the same question. Start a new discussion when you have a separate issue to raise. Once the question is settled, the person who started the discussion or a workspace admin can select **Resolve**.
 
 ## Expected result
 
-The comment appears in the item’s discussion. You can use **Following** to find discussions you started, replied to, or were mentioned in.
+The comment appears in the item's discussion. From the project's **Comments**, you and your teammates can use **Following** to find discussions you started, replied to, or were mentioned in. This records the conversation, not an approval decision.
 
 ## Troubleshooting
 
 - If you see **That person can't see this project, so they can't be mentioned here.**, check that the teammate has project access.
-- If a discussion was resolved while you were writing, reopen the discussion if you have permission or start a new one.
+- **Someone resolved this discussion while you were writing.** Reopen the discussion if you have permission, or start a new one if you have a separate question.
+- **That item belongs to another project.** Choose an item from the project you're discussing.
 
 ## FAQ
 

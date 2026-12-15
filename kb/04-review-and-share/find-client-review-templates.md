@@ -31,7 +31,7 @@ Open **Standards** → **Templates** → **Client review** to compare templates 
 
 ## Before you start
 
-Check that you're in the right workspace and can open **Templates** under **Standards**.
+Check that you're in the right workspace and can open **Templates** under **Standards**. Decide what the recipient needs to do: choose items, sign off on finishes, agree to pricing, or do more than one of those in the same proposal.
 
 ## Steps
 
@@ -41,11 +41,21 @@ Check that you're in the right workspace and can open **Templates** under **Stan
 
    ![Client review tab with the built-in proposal templates and their sections](../../assets/review-and-share/client-review-templates.png)
 
-4. Read the descriptions and section labels. For example, choose **Product review** as a starting point for accepting or refusing items, or consider **Client proposal** if the proposal needs to include a contract and signature.
+4. Read the card descriptions and section labels. Use them to compare what the client will see.
+
+### Match the template to the decision
+
+| If you need the client to… | Start with |
+| --- | --- |
+| Accept or refuse specific products | **Product review**. Use it to collect item decisions, for example on a shortlist of desk lamps. |
+| Review finishes or samples and sign off | **Finish and sample approval**. It uses large images to make finish details easier to compare and includes a signature section. |
+| Agree to the proposed items and prices | **Client proposal**. It includes a contract, pricing summary, and signature. |
+| Review revised prices and sign again | **Client proposal price review**. It compares the previous and new prices, so it's suited to a follow-up rather than a first proposal. |
+| Make item decisions and review the agreement and prices in one document | **Review and proposal**. Use it when both parts belong in the same review. |
 
 ## Expected result
 
-You can identify a template that fits the decision you need from the client. This library is separate from the proposal itself; opening it does not send anything.
+You can identify a template that fits the decision you need from the client. The library is for comparing starting points; opening it does not create or send a proposal. When you [prepare the proposal](send-client-review.md), choose the template there and check the **Live preview** for the content the client should see.
 
 ## Troubleshooting
 

@@ -33,16 +33,25 @@ Use **Request for approvals** to ask your project team to sign off on selected s
 
 Open a project with specification items. You need Collaboration access and permission to edit to send a request.
 
+### Plan the order of review
+
+An approval request groups the items you want checked. Its steps determine who reviews first and who reviews next. Put checks that depend on each other in separate steps. For example, ask the designer to check the selected guest-room fixtures before asking the project lead to sign off. If you're still trying to resolve a question about one item, use [Comments](discuss-specification-items.md) first.
+
 ## Steps
 
 1. In **Specifications**, select the items that need approval.
-2. Select **Request for approvals**. In **Request approval**, enter the **Approval name** and set up the review steps and approvers.
-3. Send the request when the items and approvers are correct.
-4. Open **Approvals** to follow it. Use **Approval cards** for requests or **All items** to look up individual items under approval.
+2. Select **Request for approvals**.
+3. In **Request approval**, enter an **Approval name** that identifies the scope, such as “Guest-room fixtures.”
+4. Set up the steps in review order and add an approver to each one.
+5. Check the selected items and approvers, then send the request.
+
+### Follow the request
+
+Open **Approvals** and choose **Approval cards** when you know the name of the request. Use **All items** when you're starting with a particular item and need to see where it stands.
 
 ## Expected result
 
-The request appears on **Approvals**. Reviewers complete the request in the order set by its approval steps.
+The request appears on **Approvals**. Approvers on the current step can make decisions. If a step has more than one approver, it waits for the others to sign off before it advances. Approvers on later steps see **Waiting for the previous step** until their turn.
 
 ## Troubleshooting
 
@@ -78,6 +87,7 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
+| Current-step decisions and sign-off order | [Approval review service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/approvals/approval-review.service.ts) and the approval labels below. |
 | Workflow, access gates, and labels | [Approvals project tab](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/%28dashboard%29/projects/%5Bid%5D/specifications/_components/ProjectApprovals.tsx), [approval labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/approvals.json), and [licensed approval endpoints](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/approvals/approvals.controller.ts). |
 
 Last verified in prod: Not yet verified end to end.

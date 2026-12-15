@@ -33,20 +33,25 @@ Use **Public item pages** in the project’s settings to control public access t
 
 You need access to manage settings for the specific project. Check who needs the public item pages before changing the setting.
 
+### Decide whether item pages should be public
+
+Use public item pages when someone without project access needs to look up an individual item. For example, a site team could scan the QR label for a fixture to check its specification. The item page shows item details and images when available. Since the setting applies to the whole project rather than one label, check what a signed-out reader can see before distributing labels.
+
 ## Steps
 
-1. Open the project settings and locate **Public item pages**.
-2. Check whether the setting is enabled. Turn it on only if you intend to make the project's public item pages available; turn it off if they should no longer be public.
+1. Open the project settings and select **User access**.
+2. Find **Public item pages** and turn it on or off for this project. The change saves when you toggle it.
 3. If you use item QR labels, check what an intended reader can open when signed out.
 
 ## Expected result
 
-The setting applies to public item pages for the project. It does not manage **Shared links** for PDF reports.
+With the setting on, a signed-out reader can open a valid public item link. Turning it off stops signed-out access to those pages. It does not manage **Shared links** for PDF reports or send invitations for client review.
 
 ## Troubleshooting
 
 - If the setting is unavailable, check that you can manage the project’s settings.
 - If a public item page does not open, confirm the project setting and check that the link refers to an item in the intended project.
+- If the toggle goes back to its previous setting after you change it, the change didn't save. Use **Retry** if offered.
 
 ## FAQ
 
@@ -76,6 +81,8 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
+| **User access** control, save on toggle, and retry | [Public item pages control](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/ProjectPublicItemsControl.tsx) and [project labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json). |
+| Signed-out access, item images, and filtered details | [Public item view service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/slots/project-item-public-view.service.ts) and [public item page](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/public-item/ui/PublicItemPage.tsx). |
 | Workflow, access gates, and labels | [Project user access settings](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/ProjectUserAccessSection.tsx), [project public item view API](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/slots/project-item-public-view.controller.ts), and the **Item QR labels** card observed on production [Report templates](https://app.specurate.com/standards/report-templates). |
 
 Last verified in prod: Not yet verified end to end.
