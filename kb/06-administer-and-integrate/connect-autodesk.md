@@ -82,12 +82,12 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
-| Connection entry, permission, and Autodesk return | Production [Autodesk](https://app.specurate.com/integrations/autodesk); the disconnected page showed **Connect Autodesk**. Deployed [ConnectionControl](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/autodesk-integration/ui/ConnectionControl.tsx), [Autodesk screen](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/autodesk-integration/ui/AutodeskIntegrationPage.tsx#L51-L69), [APS controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps.controller.ts#L87-L131), and [authorization callback](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps-auth-callback.controller.ts#L34-L61). The controller requires Specifications access and Admin governance for the connection. |
+| Connection entry, permission, and Autodesk return | Opened [Autodesk](https://app.specurate.com/integrations/autodesk) from **Data & API** in production. Selecting **Connect Autodesk** reached the Autodesk sign-in page. Deployed [ConnectionControl](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/autodesk-integration/ui/ConnectionControl.tsx), [Autodesk screen](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/autodesk-integration/ui/AutodeskIntegrationPage.tsx#L51-L69), [APS controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps.controller.ts#L87-L131), and [authorization callback](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps-auth-callback.controller.ts#L34-L61). The controller requires Specifications access and Admin governance for the connection. |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 
-Self-check: Opened Autodesk and checked the connection control without starting or authorizing a real account connection.
+Self-check: Opened **Data & API → Autodesk**, selected **Connect Autodesk**, and verified the redirect to `signin.autodesk.com`. No Autodesk credentials or consent were submitted.
 
 Human-edited sections: None.
 

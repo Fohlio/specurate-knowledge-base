@@ -43,6 +43,8 @@ You need to be the Account Owner or a workspace Admin. Check that you’re in th
 3. Select **Manage seats** on that card.
 4. Select **People** in the license overview to see **Seat holders**.
 
+   ![People tab showing Seat holders, with member identities and the seat count obscured](../../assets/06-administer-and-integrate/license-detail.png)
+
 ## Expected result
 
 You can see who holds seats for the license you selected. Opening **Manage seats** doesn’t assign or remove any seats.
@@ -81,15 +83,15 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
-| Entry point and labels, access, and expected workflow | Production [screen](https://app.specurate.com/settings/licenses). Observed license cards and Manage seats in production as an Admin. The deployed drawer renders the overview and seat holders; no seat changes were attempted. Deployed [frontend](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/licenses/LicenseDrawer.tsx) and [backend](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-licenses/workspace-licenses.controller.ts). |
+| **Licenses**, **Manage seats**, **People**, and **Seat holders** | Production [Licenses](https://app.specurate.com/settings/licenses), [license cards](../../assets/06-administer-and-integrate/licenses.png), and [seat roster](../../assets/06-administer-and-integrate/license-detail.png). Private roster details and counts are obscured. Deployed [LicenseDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/licenses/LicenseDrawer.tsx) and [workspace licenses controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-licenses/workspace-licenses.controller.ts). |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 
-Self-check: Opened Licenses and checked the Manage seats entry. The drawer is traced in deployed code; opening it in production is pending.
+Self-check: As an Admin, opened **Licenses**, selected **Manage seats** on **Spec**, then opened **People** and confirmed the **Seat holders** roster. No seats were assigned or removed.
 
 Human-edited sections: None.
 
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
 
-[NEEDS VERIFICATION: open the seat overview in production and compare plan and role variants.]
+[NEEDS VERIFICATION: compare the seat overview across plan and role variants.]

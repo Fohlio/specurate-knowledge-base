@@ -89,7 +89,7 @@ Video needed
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 
-Self-check: Opened the add form without adding a region or changing any existing region.
+Self-check: Opened **Settings → Regions & locations**, then checked the **Add region** dialog. Did not add a region or change any existing region.
 
 Human-edited sections: None.
 

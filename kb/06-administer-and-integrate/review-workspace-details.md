@@ -87,7 +87,7 @@ Video needed
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 
-Self-check: Opened General and checked the workspace and address fields as an Admin. Did not edit or upload anything.
+Self-check: Opened **Settings → Workspace settings → General** and checked the workspace and address fields as an Admin. Did not edit or upload anything.
 
 Human-edited sections: None.
 
