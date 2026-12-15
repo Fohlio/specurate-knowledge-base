@@ -1,0 +1,37 @@
+[
+  {
+    "id": "01-getting-started",
+    "title": "Get started",
+    "intro": "Sign in and find your way into your workspace."
+  },
+  {
+    "id": "02-set-up-a-project",
+    "title": "Set up a project",
+    "intro": "Organize the locations, teams, and standards your project needs."
+  },
+  {
+    "id": "03-build-specifications",
+    "title": "Build specifications",
+    "intro": "Find products and build a specification for the project."
+  },
+  {
+    "id": "04-review-and-share",
+    "title": "Review and share",
+    "intro": "Prepare project information for review and presentations."
+  },
+  {
+    "id": "05-budget-and-purchase",
+    "title": "Budget and purchase",
+    "intro": "Move from planned costs to orders, receipts, and invoices."
+  },
+  {
+    "id": "06-administer-and-integrate",
+    "title": "Administer and integrate",
+    "intro": "Manage workspace access, plans, and connections."
+  },
+  {
+    "id": "07-troubleshoot",
+    "title": "Troubleshoot",
+    "intro": "Get unstuck and find the right next step."
+  }
+]
