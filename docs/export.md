@@ -19,3 +19,9 @@ Use Node.js 20 or later. Run `npm ci` to install the locked dependencies, then `
 4. For Lio or another retrieval index, load `kb.jsonl` and link answers to the Article ID → public URL map. Use `chunk_id` as the key inside the current snapshot. Replace the snapshot (or delete missing IDs) on refresh so retired sections don't linger. Use plan and role labels as filters only after mapping them to the host's verified access policy; they are descriptive metadata, not authorization rules.
 
 The exporter strips internal evidence and human-edit marker comments, excludes drafts and unapproved links in structured navigation, and copies only published screenshot references. Approval is a human PR decision, not something the build can infer. Keep Markdown, inventory, and the changelog in Git; keep platform-specific publishing credentials and automation outside this repository until the destination is chosen.
+
+## Concept Help Center website
+
+`npm run site` builds a browsable Help Center into `site/` (home, one page per journey stage, one page per article, search, and screenshots). It is a preview: it includes **In Review** and **Approved** articles as well as **Published** ones, labels their review status and `NEEDS VERIFICATION` items, and blocks search engines (`noindex` and `robots.txt`). Internal evidence is never included. Set `KB_SITE_MODE=public` to drop the preview labels and allow indexing; restrict it to Published articles before using it for customers.
+
+The [Publish Help Center preview](../.github/workflows/site.yml) workflow rebuilds the site on every push to `main` and publishes it to the `gh-pages` branch, which GitHub Pages serves. Page templates live in `scripts/build-site`; styles and scripts live in `site-src/`.
