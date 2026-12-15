@@ -4,7 +4,7 @@ Follow the journey in order or jump to the stage that matches what you need. Git
 
 | Stage | What you will find |
 | --- | --- |
-| 1. [Get started](kb/01-getting-started/) | Sign in and find your way into your workspace. |
+| 1. [Get started](kb/01-getting-started/) | Sign in, find your workspace, navigate the app, and start your first project. |
 | 2. [Set up a project](kb/02-set-up-a-project/) | Organize the locations, teams, and standards your project needs. |
 | 3. [Build specifications](kb/03-build-specifications/) | Find products and build a specification for the project. |
 | 4. [Review and share](kb/04-review-and-share/) | Prepare project information for review and presentations. |
