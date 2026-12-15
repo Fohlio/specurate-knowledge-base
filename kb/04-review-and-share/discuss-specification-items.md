@@ -11,7 +11,7 @@ roles: [Project members with access to Specifications]
 status: In Review
 last_verified: null
 related: [review-request-internal-approval]
-prev: null
+prev: specifications-assign-item-quantities-by-area
 next: review-request-internal-approval
 tags: [comments, specifications, discussion]
 faq:

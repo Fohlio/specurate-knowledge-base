@@ -11,7 +11,7 @@ roles: ["Workspace members with permission to use this financial view"]
 status: In Review
 last_verified: null
 related: [budget-purchase-allocate-goods-budget]
-prev: null
+prev: review-manage-public-item-pages
 next: budget-purchase-allocate-goods-budget
 tags: [financials, build-project-budget]
 faq:

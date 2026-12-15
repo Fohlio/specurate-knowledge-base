@@ -11,7 +11,7 @@ roles: [SpeCurate account holders]
 status: In Review
 last_verified: '2026-12-15'
 related: [onboarding-start-signing-in-with-email, troubleshoot-reset-your-password]
-prev: null
+prev: admin-connect-autodesk
 next: troubleshoot-reset-your-password
 tags: [sign-in, email, magic-link]
 faq:

@@ -11,7 +11,7 @@ roles: ["[NEEDS VERIFICATION: Catalog access across workspace roles was not asse
 status: In Review
 last_verified: '2026-12-15'
 related: [specifications-create-a-collection]
-prev: null
+prev: project-setup-review-project-settings
 next: specifications-create-a-collection
 tags: [catalog, products, materials, search]
 faq:

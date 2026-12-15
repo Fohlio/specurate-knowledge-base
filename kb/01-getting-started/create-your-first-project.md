@@ -12,7 +12,7 @@ status: In Review
 last_verified: '2026-12-15'
 related: [onboarding-navigate-specurate, onboarding-take-the-workspace-tour]
 prev: onboarding-take-the-workspace-tour
-next: null
+next: project-setup-set-up-regions
 tags: [projects, blank-project, project-setup, location]
 faq:
   - q: Where do I start if the project list is empty?

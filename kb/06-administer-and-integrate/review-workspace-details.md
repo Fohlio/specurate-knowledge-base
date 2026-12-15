@@ -11,7 +11,7 @@ roles: [Account Owner or workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
 related: [admin-invite-a-workspace-member]
-prev: null
+prev: budget-purchase-match-supplier-invoice
 next: admin-invite-a-workspace-member
 tags: [workspace-settings, address, currency]
 faq:

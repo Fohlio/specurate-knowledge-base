@@ -12,7 +12,7 @@ status: In Review
 last_verified: '2026-12-15'
 related: [admin-create-a-sandbox]
 prev: admin-create-a-sandbox
-next: null
+next: troubleshoot-get-a-new-sign-in-link
 tags: [autodesk, integrations, bim]
 faq:
   - q: "Who can connect Autodesk?"
