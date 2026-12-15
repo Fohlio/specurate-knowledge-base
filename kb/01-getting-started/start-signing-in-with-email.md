@@ -88,10 +88,14 @@ Video needed
 
 Last verified in prod: 2026-12-15 by Devin (email entry through the confirmation screen; also checked the return control).
 
-Self-check: reopening the sign-in page confirmed the **Email** and **Continue** labels. [NEEDS VERIFICATION: on the repeat walk, the form did not advance after selecting Continue and no error was visible. Recheck from a fresh signed-out session before approving.]
+Self-check: reopened production, entered the test address, dismissed the browser's autofill popup, and submitted from the email field. `POST /api/v1/auth/continue` returned HTTP 200 with `{"next":"email_sent","retryAfterSeconds":60}`. **Check your email** appeared, with no **Password** field, and **Use a different email** returned to the form. An earlier click that did not advance had no matching request in browser resource timings; the autofill popup was observed covering **Continue** on the retry, but whether it intercepted the earlier click is unverified.
 
 Human-edited sections: None.
 
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center after its location is provided.]
 
-[NEEDS VERIFICATION: the production test login reached Check your email instead of a password field. A test inbox or known password-capable account is needed to check delivery, completed sign-in, and the authenticated onboarding journey. The same confirmation is used for several account states; do not infer the account state from the screen.]
+[NEEDS VERIFICATION: check delivery, completed sign-in, and authenticated onboarding. Use an active production test account with a configured password, or a production test inbox with a valid sign-in link or invitation. The production response is not proof of account status or email delivery.]
+
+Routing evidence: [SignupController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.controller.ts#L38-L43) dispatches email submission to [SignupService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.service.ts#L83-L144), which returns the password step only for active accounts with a stored password hash. Several other account states return the indistinguishable email response. [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L116-L156) shows that step only for `next: "password"`; [AuthController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.controller.ts#L310-L326) verifies the single-use token from a sign-in link, not a typed one-time code.
+
+Environment check: the [feature-video recipe](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/.agents/skills/gtm-demo-producer/references/feature-video.md#L11-L16) names test01, a [separate QA host](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/docs/test-cases/catalog-project-sync/qa-gtm-demo-guide.md#L43-L46), and provides no special sign-in steps. QA is not evidence of production access.
