@@ -31,12 +31,19 @@ faq:
 
 Locations are your offices and project sites. Every project uses a location for its address and region. Add your locations in **Regions & locations** before you create projects, or add one from the project form.
 
+### When to reuse a location
+
+Use the existing location when two projects are at the same site. For example, use *Harbor Hotel — Miami* for both the guest-room refresh and the lobby renovation if they're at the same address. Add a separate location for a different property, even if it belongs to the same region. This keeps the site name useful when people choose a location on a project or set up team access.
+
 ## Before you start
 
 - Any workspace member can add a location. You need the Owner or Admin role to edit or delete one.
 - Set up your regions first. See [Set up regions](set-up-regions.md).
+- Use a name that identifies the site on its own. If your company has several locations called *Main Office*, add the city or property name so people can tell them apart.
 
 ## Steps
+
+### Add a location
 
 1. Select **Settings** in the sidebar.
 2. Open **Regions & locations**.
@@ -51,6 +58,8 @@ Locations are your offices and project sites. Every project uses a location for 
 
 9. Select **Add location**.
 
+### Edit or delete a location
+
 To change a location, select its pencil icon. Update the fields and select **Save location**.
 
 ![Edit location form for KB Sample Location with City New York, State NY, and Region East coast](../../assets/project-setup/location-edit-form.png)
@@ -64,6 +73,8 @@ To delete a location, select its delete icon, then select **Delete location**.
 The location appears in the list with its **Name**, **Address**, and **Region**. You can choose it in **Location** when you create a project.
 
 ![Locations tab listing KB Sample Location, New York, NY, East coast](../../assets/project-setup/locations-list.png)
+
+Check **Region** in the list before using the location on a project, especially if you left **From the address** selected. If a property's address didn't change and only its name is wrong, correct the existing location rather than creating a second one.
 
 ## Troubleshooting
 
@@ -113,6 +124,7 @@ Video needed.
 | Anyone may list and add; Owners and Admins edit and delete | Deployed [LocationManagement](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/location-management/ui/LocationManagement.tsx#L153-L160) and [regions-locations page](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/settings/(people-licenses)/regions-locations/page.tsx#L127). Not checked with a member account. |
 | **Enter a name.**, **From the address**, and the region-required message | Deployed [English location form copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/common.json#L1149-L1169). |
 | Region-required and in-use refusals | Deployed [LocationsService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/locations/locations.service.ts#L175-L215) (`LOCATION_REGION_REQUIRED`, `LOCATION_IN_USE`) and [English copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L1190-L1204). Code-traced only. |
+| Reusing a saved location in the project form, and leaving region assignment to the address | [Create your first project](../01-getting-started/create-your-first-project.md) production evidence and deployed [LocationFormSheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/ui/LocationFormSheet.tsx#L98-L113). The hotel example and naming guidance are recommendations. |
 
 Last verified in prod: 2026-12-15 by Devin.
 

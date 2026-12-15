@@ -29,10 +29,24 @@ faq:
 
 Project fields are the lists your team picks from on every project: **Lifecycle**, **Sector**, and **Work type**. Tags are workspace labels you add to projects. Set them up once from **Project list** so every new project uses the same choices.
 
+### Choose a field or a tag
+
+Use a field when you want your team to answer the same question about each project. Use a tag for a label that doesn't belong in one of those fields.
+
+| Use | What it tells your team | Example |
+| --- | --- | --- |
+| **Lifecycle** | Where the work stands | *In progress* |
+| **Sector** | What kind of space or business the project serves | *Hospitality* |
+| **Work type** | What kind of work you're doing | *Renovation* |
+| A tag | What else people should know about this project | *Flagship* |
+
+For a flagship hotel renovation, use the same sector and work type as other hotel renovations. Add a tag for the flagship program rather than creating a separate work type just for that project.
+
 ## Before you start
 
 - Open **Projects** in the sidebar.
 - Agree with your team on the options and tags you want to share.
+- Review the existing choices before adding one. Pick one spelling for each concept, so your team doesn't have to choose between labels such as *Renovation* and *Reno*.
 
 ## Steps
 
@@ -66,6 +80,11 @@ Project fields are the lists your team picks from on every project: **Lifecycle*
 ## Expected result
 
 New options and tags appear in the project form and in project settings. Retired options stay on the projects that already use them.
+
+### Keep the lists easy to use
+
+- **Retire options you no longer offer.** For example, if your team replaces an old lifecycle label, retire it when you're ready to stop using it on new projects. That preserves the label on existing projects.
+- **Agree on the tag name to keep before merging duplicates.** This matters most when two teams use different names for the same program.
 
 ## Troubleshooting
 
@@ -105,6 +124,7 @@ Video needed.
 | **Manage project fields** tabs, default Lifecycle options, **Retired options stay on existing projects.**, **Add option** | Production [Manage project fields](../../assets/project-setup/project-fields-manage.png). Deployed [ProjectClassificationManagementDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-classification/ui/ProjectClassificationManagementDrawer.tsx), [ProjectClassificationOptionRow](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-classification/ui/ProjectClassificationOptionRow.tsx), and [English copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L780-L800). |
 | **Manage tags** fields, description, merge and delete messages | Production [Manage tags](../../assets/project-setup/project-tags.png). Deployed [English tag copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L699-L740). |
 | Retired options stay on existing projects | Production drawer copy only; behavior not exercised. |
+| Classification fields versus tags | Existing production field and tag drawers above; deployed [Project info settings copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L308-L350). The hotel example and proposed naming choices are illustrative. |
 
 Last verified in prod: 2026-12-15 by Devin (menus and empty drawers only, as a workspace Owner).
 
