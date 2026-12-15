@@ -77,8 +77,11 @@ async function findAssets(root, { path, body }) {
   );
   return Promise.all(images.map(async token => {
     const src = token.attrGet('src');
-    const asset = posix.normalize(posix.join(posix.dirname(path), src));
-    requireThat(asset.startsWith('assets/') && /\.(png|jpe?g|webp)$/i.test(asset),
+    const base = new URL(path, 'https://kb.invalid');
+    const url = new URL(src, base);
+    const asset = posix.normalize(decodeURIComponent(url.pathname)).slice(1);
+    requireThat(url.origin === base.origin && !src.startsWith('/') &&
+      asset.startsWith('assets/') && !asset.includes('\\') && /\.(png|jpe?g|webp)$/i.test(asset),
       `${path}: screenshot must be a local file under assets/: ${src}`);
     await readFile(resolve(root, asset));
     return asset;
@@ -160,10 +163,13 @@ export async function build(root, out = resolve(root, 'dist')) {
     writeFile(resolve(out, 'kb.json'), JSON.stringify({ schema_version: 1, journey, articles: records }, null, 2) + '\n'),
     writeFile(resolve(out, 'kb.jsonl'), chunks.map(chunk => JSON.stringify(chunk) + '\n').join('')),
     writeFile(resolve(out, 'llms.txt'), index),
-    ...records.map(async ({ source_path, title, markdown }) => {
+    ...records.map(async ({ source_path, title, markdown: body }) => {
       const dest = resolve(out, source_path);
+      const hasTitle = markdown.parse(body, {}).some(token =>
+        token.type === 'heading_open' && token.tag === 'h1' && token.level === 0
+      );
       await mkdir(dirname(dest), { recursive: true });
-      await writeFile(dest, `# ${title}\n\n${markdown}\n`);
+      await writeFile(dest, hasTitle ? `${body}\n` : `# ${title}\n\n${body}\n`);
     }),
     ...[...new Set(records.flatMap(record => record.assets))].map(async asset => {
       const dest = resolve(out, asset);
