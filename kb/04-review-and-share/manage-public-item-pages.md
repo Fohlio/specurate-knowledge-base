@@ -12,7 +12,7 @@ status: In Review
 last_verified: null
 related: [review-start-collaboration-draft]
 prev: review-start-collaboration-draft
-next: null
+next: budget-purchase-build-project-budget
 tags: [public item pages, project settings, qr labels]
 faq:
   - q: "Is this setting workspace-wide?"

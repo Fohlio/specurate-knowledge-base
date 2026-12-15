@@ -12,7 +12,7 @@ status: In Review
 last_verified: null
 related: [specifications-add-a-catalog-item-to-a-project]
 prev: specifications-add-a-catalog-item-to-a-project
-next: null
+next: review-discuss-specification-items
 tags: [specifications, quantity matrix, allocations, areas]
 faq:
   - q: Do I enter the quantity in Project total?

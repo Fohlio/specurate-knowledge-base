@@ -11,7 +11,7 @@ roles: [Workspace Owner, Workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
 related: [project-setup-add-a-location, project-setup-give-a-team-project-access]
-prev: null
+prev: onboarding-create-your-first-project
 next: project-setup-add-a-location
 tags: [regions, corporate-regions, workspace-settings, project-setup]
 faq:

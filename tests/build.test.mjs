@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
-import { copyFile, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
-import { stringify } from 'yaml';
+import { parse, stringify } from 'yaml';
 import { build } from '../scripts/build';
 
 const stage = '01-getting-started';
@@ -92,4 +92,23 @@ test('rejects unresolved verification placeholders in Published articles', async
   const root = await fixture(t);
   await writeArticle(root, 'start', {}, '[NEEDS VERIFICATION: exact UI label]');
   await assert.rejects(build(root), /published text must be verified/);
+});
+
+test('the source articles form one continuous journey in stage and article order', async () => {
+  const stages = JSON.parse(await readFile(new URL('../kb/journey.json', import.meta.url), 'utf8'));
+  const articles = [];
+  for (const { id } of stages) {
+    const folder = new URL(`../kb/${id}/`, import.meta.url);
+    const names = (await readdir(folder)).filter(name => name.endsWith('.md') && name !== 'README.md');
+    const stageArticles = await Promise.all(names.map(async name => {
+      const source = await readFile(new URL(name, folder), 'utf8');
+      return parse(source.split(/^---\r?$/m, 3)[1]);
+    }));
+    articles.push(...stageArticles.sort((a, b) => a.order - b.order));
+  }
+
+  for (const [index, article] of articles.entries()) {
+    assert.equal(article.prev, articles[index - 1]?.id ?? null, `${article.id}: prev`);
+    assert.equal(article.next, articles[index + 1]?.id ?? null, `${article.id}: next`);
+  }
 });
