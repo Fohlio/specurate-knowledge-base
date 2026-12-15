@@ -33,6 +33,14 @@ Use **Category planning** to give each category a percentage of the goods budget
 
 [Build a project budget](build-project-budget.md) first. You also need project categories to allocate the budget to.
 
+### Choose between a share and a fixed amount
+
+Use **Share %** when you want a category to keep the same proportion of the goods budget as the budget changes. Use **Allocation** when you have a specific amount in mind and want it to stay fixed. Either way, the other column shows what that choice works out to. You don't need to enter both.
+
+**Example:** With a $60,000 goods budget, a 25% share for lighting gives it $15,000. If the goods budget increases to $80,000, the same share gives lighting $20,000. If you entered a fixed $15,000 instead, it stays at $15,000.
+
+After changing the goods budget, revisit **Remaining to allocate**. A mix of percentage and fixed amounts can leave more or less room than you expected.
+
 ## Steps
 
 1. Open **Budget Planning**.
@@ -80,6 +88,7 @@ Video needed
 | Claim | Source |
 | --- | --- |
 | Editable allocation fields, summaries, and stored draft | Deployed [CategoryPlanningTable](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/CategoryPlanningTable.tsx), [planning labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/planning.json), and [ProjectBudgetsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/project-budgets.controller.ts). |
+| Percentage and fixed-amount rules, recalculation, and remaining balance | Deployed [CategoryPlanningTable](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/CategoryPlanningTable.tsx) and [budget derivation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/budget-derivation.ts). |
 
 Last verified in prod: Not yet verified.
 

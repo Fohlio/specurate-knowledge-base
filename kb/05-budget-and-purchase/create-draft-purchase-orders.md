@@ -33,6 +33,12 @@ Open **Spec approved** to find products and components that still need to be pur
 
 You need purchasing access and specification lines with a quantity left to purchase. Check that the supplier and quantities are correct before you create a draft.
 
+### Review what still needs to be ordered
+
+Start in **Spec approved** when you know what the project needs and you're ready to prepare orders. Use **To purchase** to check the remaining quantity rather than copying the full quantity from the specification. Review the unit alongside the quantity: both tell you what you're about to order.
+
+**Example:** If the rows you select include chairs from one supplier and lighting from another, review two supplier groups in the preview. After you create the drafts, open each one under **Purchase orders** to check its details before you [issue it](issue-purchase-order.md). That separation lets you prepare the orders without sending them to either supplier.
+
 ## Steps
 
 1. In the sidebar, open **Procurement** and select **Spec approved**.
@@ -85,6 +91,7 @@ Video needed
 | --- | --- |
 | Workspace entry, filters, and empty state | [Production Spec approved](https://app.specurate.com/procurement/need-to-purchase) and [capture](../../assets/budget-purchase/spec-approved.png); deployed [workspace board](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/NeedToPurchasePage.tsx) and [project board](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/ReadyToOrderPage.tsx). |
 | Selection, preview, and draft creation | Deployed [CreatePurchaseOrdersDialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/CreatePurchaseOrdersDialog.tsx) and [PurchaseOrdersController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/procurement/controllers/purchase-orders.controller.ts). |
+| Remaining quantities and supplier grouping in the preview | Deployed [NeedToPurchasePage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/NeedToPurchasePage.tsx), [draft creation dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/CreatePurchaseOrdersDialog.tsx), and [draft preview service code](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/procurement/services/purchase-order-drafts-preview.util.ts). |
 
 Last verified in prod: 2026-12-15 by Devin (workspace list only).
 
