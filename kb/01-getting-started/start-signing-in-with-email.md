@@ -33,6 +33,12 @@ Enter your email address on the SpeCurate sign-in page and select **Continue**. 
 
 Have the email address you use for SpeCurate and either your password or access to the inbox for that address.
 
+If you have both a personal and a work email address, start with the one your team used to invite you. Using the right address here also makes it easier to find the workspace you expect after signing in.
+
+### Why the next screen can differ
+
+You don't have to choose between a password and an email link up front. SpeCurate asks for your email first, then shows the next step. **Welcome back** asks for a password on the page. **Check your email** directs you back to your inbox; it does not confirm that you have an account or that an email reached you.
+
 ## Steps
 
 1. Open the [SpeCurate sign-in page](https://app.specurate.com/login).
@@ -53,13 +59,14 @@ Have the email address you use for SpeCurate and either your password or access 
 
 ## Expected result
 
-After a successful password sign-in, SpeCurate opens the app. The **Check your email** screen is not a sign-in confirmation: it shows the address you entered and says SpeCurate sent a link if that address has an account.
+After a successful password sign-in, SpeCurate opens the app. Once you're in, [check which workspace is active](find-your-workspace.md) before looking for your team's projects. If you're still on **Check your email**, you haven't signed in yet.
 
 ## Troubleshooting
 
-- If you entered the wrong address, select **Use a different email** to go back to the **Email** field.
-- If you don't see an email, check the address on the screen. You can select **Resend link** once its countdown ends.
-- If you're new to SpeCurate, the screen says SpeCurate is invite-only and asks you to contact your team for an invitation.
+- **The address on screen isn't yours.** Select **Use a different email** to go back to the **Email** field.
+- **You're still waiting for an email.** Check the address and its spam or junk folder. You can select **Resend link** once its countdown ends. See [Get a new SpeCurate sign-in link](../07-troubleshoot/get-a-new-sign-in-link.md) for more help.
+- **You reached the password screen but don't remember the password.** See [Reset your SpeCurate password](../07-troubleshoot/reset-your-password.md).
+- **You're new to SpeCurate.** If the screen says SpeCurate is invite-only, contact your team for an invitation.
 
 ## FAQ
 
@@ -77,7 +84,8 @@ Yes. On **Welcome back** or **Check your email**, select **Use a different email
 
 ## Related articles
 
-Next: [Find your workspace](find-your-workspace.md).
+- Next: [Find your workspace](find-your-workspace.md).
+- Also see: [Get a new SpeCurate sign-in link](../07-troubleshoot/get-a-new-sign-in-link.md) or [Reset your SpeCurate password](../07-troubleshoot/reset-your-password.md).
 
 ## Video
 
@@ -109,3 +117,5 @@ Gap classification: CHANGED in this repo (added the verified password path). [NE
 Routing evidence: [SignupController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.controller.ts#L38-L43) dispatches email submission to [SignupService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.service.ts#L83-L144), which returns the password step only for active accounts with a stored password hash. Several other account states return the indistinguishable email response. [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L116-L156) shows that step only for `next: "password"`; [AuthController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.controller.ts#L310-L326) verifies the single-use token from a sign-in link, not a typed one-time code.
 
 Environment check: the [feature-video recipe](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/.agents/skills/gtm-demo-producer/references/feature-video.md#L11-L16) names test01, a [separate QA host](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/docs/test-cases/catalog-project-sync/qa-gtm-demo-guide.md#L43-L46), and provides no special sign-in steps. QA is not evidence of production access.
+
+Editorial expansion: the two-screen explanation is supported by the routing evidence above. The recovery pointers link to the existing [email-link](../07-troubleshoot/get-a-new-sign-in-link.md) and [password-reset](../07-troubleshoot/reset-your-password.md) articles; checking junk mail is general inbox advice, not a delivery guarantee. No additional production flow was exercised.

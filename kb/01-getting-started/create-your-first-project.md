@@ -33,6 +33,19 @@ From **Projects**, open **New project** and start with **Blank project**. Enter 
 
 [Check the active workspace](find-your-workspace.md). You need Specifications Edit access and permission to create projects in the workspace. Have a project code and name, a sector, at least one spec discipline, a location with a region, and a target completion date.
 
+### When to start a blank project
+
+Use **Blank project** when you're setting up a new job from scratch. If your team is already working on the job in SpeCurate, look for it in **Project list** before creating another one.
+
+### What to have ready
+
+- **Project code** and **Project name** identify the job. Use the code and name your team already uses so people can recognize it in **Project list**.
+- **Project sector** and **Spec disciplines** describe the job. Choose the sector that fits the job and the disciplines your team plans to specify.
+- **Location** sets the project's region. Use an existing location when it fits the job; if it has no region, resolve that before submitting the project.
+- **Target completion** is the date you're working toward. You can leave **Planned start** blank if you don't have a start date yet.
+
+For example, say your team is furnishing a hotel lobby. You might name the project `Harbor Hotel Lobby`, use `HH-LOBBY` as the project code, and select **FF&E** under **Spec disciplines**. Choose the hotel's location and enter the date your team is aiming to complete the project.
+
 ## Steps
 
 1. Open **Projects** in the sidebar.
@@ -58,6 +71,8 @@ From **Projects**, open **New project** and start with **Blank project**. Enter 
 ## Expected result
 
 SpeCurate closes the form and opens the new project's **Specifications** page.
+
+That's where you can start building the specification. If you want to organize the project first, continue with [Set up a project](../02-set-up-a-project/).
 
 ## Troubleshooting
 
@@ -108,3 +123,5 @@ Human-edited sections: None.
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center after its location is provided.]
 
 [NEEDS VERIFICATION: verify saving a location and submitting a blank project through the Specifications destination with authorized test data. The production test workspace did not list a selectable location, and checking the read-only entry and form did not require creating a location or project. Verify role and plan variants separately.]
+
+Editorial expansion: the field guide uses the deployed form and validation evidence above. The naming advice comes from the deployed [first-project guide copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/guides.json#L47-L63), and **FF&E** is listed in the deployed [discipline labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L232-L237). The example is fictional. No production project or location was created for this expansion.

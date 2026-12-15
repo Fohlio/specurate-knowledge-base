@@ -33,6 +33,14 @@ Open the workspace switcher at the top of the sidebar to see which workspace is 
 
 [Sign in to SpeCurate](start-signing-in-with-email.md).
 
+### What a workspace is
+
+A workspace is where your team keeps its projects. Your email gets you into SpeCurate; the active workspace determines which workspace's project list you're looking at. If your team told you a workspace name, that's the name to look for in **Workspaces**.
+
+### When to check the active workspace
+
+Check when you first sign in, when a teammate tells you to look for a project in another workspace, or before you create something. For example, if you belong to both a design studio's workspace and a client's workspace, check for the client's name before opening **Projects** to look for the client's job. If the right workspace is already checked, you don't need to switch.
+
 ## Steps
 
 1. Select the workspace icon at the top of the sidebar.
@@ -46,10 +54,13 @@ Open the workspace switcher at the top of the sidebar to see which workspace is 
 
 The check mark identifies the active workspace. If you switch, reopen the menu to check that it shows the workspace you selected.
 
+From there, open **Projects** to look for your work. Confirming the workspace doesn't tell you which individual projects you can open; it tells you where you're looking.
+
 ## Troubleshooting
 
 - If you can't find the workspace you expected, check that you signed in with the email address your team invited.
 - If only one workspace appears, you can continue in that workspace without switching.
+- If the right workspace is checked but a particular project is missing, ask your team where the project lives and whether you have access to it.
 
 ## FAQ
 
@@ -92,3 +103,5 @@ Human-edited sections: None.
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center after its location is provided.]
 
 [NEEDS VERIFICATION: switch between two production workspaces and check membership and plan variants with a test account that belongs to more than one workspace. Invitation handling and workspace creation are out of scope for this article.]
+
+Editorial expansion: the studio/client scenario is hypothetical. The active-workspace explanation uses the existing switcher evidence and deployed [project list query](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/api/useProjectsApi.ts), along with the [Project list evidence](navigate-specurate.md). No additional production switch was exercised.

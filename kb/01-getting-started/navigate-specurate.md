@@ -33,6 +33,15 @@ Use the sidebar to move around SpeCurate. Select **Home** to return to your star
 
 Sign in and [check which workspace is active](find-your-workspace.md).
 
+### Where to start
+
+| What you want to do | Where to go |
+| --- | --- |
+| Get your bearings or open the workspace tour | Select **Home**. Open **Learn** when you're ready to [take the tour](take-the-workspace-tour.md). |
+| Find work you're doing with your team | Select **Projects** to open **Project list** for the active workspace. |
+| Check which workspace you're in | Open the workspace switcher at the top of the sidebar. Look for the check mark under **Workspaces**. |
+| Find your account controls | Select **Account** at the bottom of the sidebar. |
+
 ## Steps
 
 1. In the sidebar, select the house icon labeled **Home**.
@@ -44,10 +53,12 @@ Sign in and [check which workspace is active](find-your-workspace.md).
 
 **Projects** is highlighted in the sidebar, and the page heading is **Project list**.
 
+For example, if a teammate asks you to look at a project, check the workspace first and then go straight to **Projects**. If you're new and want a quick look around instead, use **Home** and open **Learn**. You don't need to create a project just to take the workspace tour.
+
 ## Troubleshooting
 
-- If you don't see the projects you expected, [check the active workspace](find-your-workspace.md).
-- If the workspace has no projects yet and you can create one, see [Create your first project](create-your-first-project.md).
+- **You're looking for an existing project.** [Check the active workspace](find-your-workspace.md) first. If you're in the right place but still can't find the project, ask your team which project you should open and whether you have access.
+- **You're starting new work.** If the workspace has no projects yet and you can create one, see [Create your first project](create-your-first-project.md).
 
 ## FAQ
 
@@ -92,3 +103,5 @@ Human-edited sections: None.
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center after its location is provided.]
 
 [NEEDS VERIFICATION: menu variants by plan and workspace permissions, as well as mobile navigation, were not tested. The screenshot illustrates one production workspace on desktop; it is not an availability list.]
+
+Editorial expansion: the destination guide combines the sidebar evidence above with the [workspace switcher](find-your-workspace.md) and [Home and Learn](take-the-workspace-tour.md) evidence. The teammate example is hypothetical; it does not assert access to any particular project or describe a new navigation path.

@@ -33,6 +33,10 @@ On **Home**, open **Learn** and choose **Around your workspace** for a guided to
 
 Sign in and open [the workspace you want to explore](find-your-workspace.md). You don't need a project for this tour.
 
+### What the tour is good for
+
+Take the tour if you've just joined a workspace or want a refresher on the sidebar. Think of it as a map, not a setup checklist: it points out where to go when you're ready to do a task. For example, the **Projects** stop points you to project work, and the **Catalog** stop introduces the library your team can reuse across projects. You may not see both stops; the tour shows steps based on what you can access.
+
 ## Steps
 
 1. Select **Home** in the sidebar.
@@ -52,10 +56,13 @@ Sign in and open [the workspace you want to explore](find-your-workspace.md). Yo
 
 The tour closes and **Learn** counts **Around your workspace** as finished.
 
+You don't have to remember each stop. If you need to find a project later, use [the sidebar guide](navigate-specurate.md). If you're setting up a new job, follow [Create your first project](create-your-first-project.md) for the details the tour doesn't cover.
+
 ## Troubleshooting
 
 - If the welcome card isn't there, use **Learn** on **Home**.
 - If you closed the tour early, select **Around your workspace** from **Learn** to start it again.
+- If your tour doesn't match someone else's, use the stops you see. For help finding a specific feature, ask your workspace admin to check what you can access.
 
 ## FAQ
 
@@ -99,3 +106,5 @@ Human-edited sections: None.
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center after its location is provided.]
 
 [NEEDS VERIFICATION: check how the tour and welcome entry vary by plan, role, and device. This session used one invited member on desktop.]
+
+Editorial expansion: the **Projects** and **Catalog** examples reflect the deployed [tour copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/guides.json#L23-L45) and the access filtering documented above. The examples are not promises that a particular stop is available to every member. No additional production tour was run.
