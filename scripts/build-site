@@ -13,6 +13,10 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const out = resolve(root, process.argv[2] ?? 'site');
 const SHOWN = new Set(['In Review', 'Approved', 'Published']);
 const PREVIEW = process.env.KB_SITE_MODE !== 'public';
+// Cache-busting version so browsers pick up new styles after each publish.
+const V = (await import('node:crypto')).createHash('sha1')
+  .update(await readFile(resolve(root, 'site-src/styles.css')))
+  .update(await readFile(resolve(root, 'site-src/app.js'))).digest('hex').slice(0, 8);
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -120,7 +124,7 @@ ${PREVIEW ? '<meta name="robots" content="noindex, nofollow">' : ''}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="${up}brand/specurate-icon.svg">
-<link rel="stylesheet" href="${up}styles.css">
+<link rel="stylesheet" href="${up}styles.css?v=${V}">
 ${jsonld}
 </head>
 <body>
@@ -174,8 +178,8 @@ ${body}
   </div>
 </div>
 <script>window.KB_BASE=${JSON.stringify(up)};</script>
-<script src="${up}search-index.js" defer></script>
-<script src="${up}app.js" defer></script>
+<script src="${up}search-index.js?v=${V}-${Date.now().toString(36)}" defer></script>
+<script src="${up}app.js?v=${V}" defer></script>
 </body>
 </html>
 `;
