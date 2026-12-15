@@ -18,7 +18,7 @@ async function fixture(t) {
     copyFile(new URL('../schema/article.schema.json', import.meta.url), join(root, 'schema/article.schema.json')),
     writeFile(join(root, 'kb/journey.json'), JSON.stringify([{ id: stage, title: 'Get started' }])),
     writeFile(join(root, 'kb', stage, 'README.md'), '# Get started'),
-    writeFile(join(root, 'assets/step.png'), 'sample asset')
+    writeFile(join(root, 'assets/step screenshot.png'), 'sample asset')
   ]);
   return root;
 }
@@ -41,7 +41,7 @@ async function writeArticle(root, id, overrides = {}, steps = '1. Do this.') {
 test('exports only published content with FAQ JSON-LD, valid journey links, and referenced assets', async t => {
   const root = await fixture(t);
   await writeArticle(root, 'start', { next: 'under-review', related: ['under-review'] },
-    '1. Do this.\n\n![A screenshot](../../assets/step.png)\n\n```markdown\n## Not a section\n```');
+    '1. Do this.\n\n![A screenshot](../../assets/step%20screenshot.png)\n\n```markdown\n## Not a section\n```');
   await writeArticle(root, 'under-review', { order: 2, status: 'In Review', prev: 'start' });
   await writeArticle(root, 'already-approved', { order: 3, status: 'Approved' });
   assert.deepEqual(await build(root), { articles: 3, published: 1, chunks: 8 });
@@ -53,16 +53,24 @@ test('exports only published content with FAQ JSON-LD, valid journey links, and 
   assert.deepEqual(record.related, []);
   assert.equal(record.faq_schema['@type'], 'FAQPage');
   assert.equal(record.faq_schema.mainEntity[0].acceptedAnswer.text, 'Answer 1.');
-  assert.deepEqual(record.assets, ['assets/step.png']);
-  assert.equal(await readFile(join(dist, 'assets/step.png'), 'utf8'), 'sample asset');
+  assert.deepEqual(record.assets, ['assets/step screenshot.png']);
+  assert.equal(await readFile(join(dist, 'assets/step screenshot.png'), 'utf8'), 'sample asset');
   const index = await readFile(join(dist, 'llms.txt'), 'utf8');
   assert.match(index, /kb\/01-getting-started\/start\.md/);
   const chunks = await readFile(join(dist, 'kb.jsonl'), 'utf8');
   assert.equal(chunks.trimEnd().split('\n').map(JSON.parse)[2].heading, 'Steps');
   const page = await readFile(join(dist, record.source_path), 'utf8');
+  assert.deepEqual(page.match(/^# .*$/gm), ['# How to begin']);
+  assert.match(page, /\.\.\/\.\.\/assets\/step%20screenshot\.png/);
   for (const result of [bundle, index, chunks, page]) {
     assert.doesNotMatch(result, /Private evidence|under-review|already-approved|<!-- INTERNAL -->/);
   }
+});
+
+test('rejects asset links that leave the assets directory after URL decoding', async t => {
+  const root = await fixture(t);
+  await writeArticle(root, 'start', {}, '![Outside](../../assets/%2e%2e%2foutside.png)');
+  await assert.rejects(build(root), /screenshot must be a local file under assets/);
 });
 
 test('rejects invalid article metadata before writing the export', async t => {
