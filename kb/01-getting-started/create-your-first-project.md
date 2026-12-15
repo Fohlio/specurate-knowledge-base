@@ -135,7 +135,7 @@ No. **Add location** saves the location to the workspace. To create the project,
 
 ### What's next
 
-This is the last article in Get started. Continue to [Set up a project](../02-set-up-a-project/) to prepare the locations, teams, and standards your project needs. If you're still learning the app, return to the [Get started checklist](README.md).
+This is the last article in Get started. Continue to [Set up regions](../02-set-up-a-project/set-up-regions.md) to learn how regions help organize your project locations.
 
 ## Video
 
