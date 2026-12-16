@@ -11,6 +11,6 @@ Manage workspace access, plans, and connections. Start with the workspace detail
 7. [Create a sandbox](create-a-sandbox.md) — In Review.
 8. [Connect Autodesk to your workspace](connect-autodesk.md) — In Review.
 
-Previous: [Budget and purchase](../05-budget-and-purchase/). Next: [Troubleshoot](../07-troubleshoot/).
+Previous: [Match a supplier invoice](../05-budget-and-purchase/match-supplier-invoice.md). Next: [Troubleshoot](../07-troubleshoot/).
 
 [Journey map](../../README.md)

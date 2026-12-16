@@ -34,6 +34,8 @@ The current types are inferred from the articles' purpose; the existing metadata
 | [Share a specification report by link](04-review-and-share/share-a-report-link.md) | How-to | How-to | Designers | Review and share | Rewrite |
 | [Manage public item pages](04-review-and-share/manage-public-item-pages.md) | How-to | How-to | Owner (leaders) | Review and share | Rewrite |
 | [Start a collaboration draft](04-review-and-share/start-collaboration-draft.md) | How-to | How-to | Designers | Review and share | Rewrite |
+| [Project Financials: what they are and when to use them](05-budget-and-purchase/project-financials-what-they-are-and-when-to-use-them.md) | — | Feature overview | Financial people | Budget and purchase | New |
+| [Check your specified costs against the budget before buying](05-budget-and-purchase/check-your-specified-costs-against-the-budget-before-buying.md) | — | Use-case guide | Financial people | Budget and purchase | New |
 | [Build a project budget](05-budget-and-purchase/build-project-budget.md) | How-to | How-to | Financial people | Budget and purchase | Rewrite |
 | [Budget for soft costs](05-budget-and-purchase/budget-for-soft-costs.md) | How-to | How-to | Financial people | Budget and purchase | Rewrite |
 | [Allocate the goods budget by category](05-budget-and-purchase/allocate-goods-budget.md) | How-to | How-to | Financial people | Budget and purchase | Rewrite |
@@ -41,10 +43,15 @@ The current types are inferred from the articles' purpose; the existing metadata
 | [Review itemized pricing](05-budget-and-purchase/review-itemized-pricing.md) | How-to | How-to | Financial people | Budget and purchase | Rewrite |
 | [Compare planned and specified costs](05-budget-and-purchase/review-budget-analysis.md) | How-to | How-to | Financial people | Budget and purchase | Rewrite |
 | [Record project funding](05-budget-and-purchase/record-project-funding.md) | How-to | How-to | Financial people | Budget and purchase | Rewrite |
+| [Project Purchasing: what it is and when to use it](05-budget-and-purchase/project-purchasing-what-it-is-and-when-to-use-it.md) | — | Feature overview | Procurement agents | Budget and purchase | New |
+| [Vendor contacts: what they are and when to use them](05-budget-and-purchase/vendor-contacts-what-they-are-and-when-to-use-them.md) | — | Feature overview | Procurement agents | Budget and purchase | New |
+| [Prepare the supplier contacts for a quote request](05-budget-and-purchase/prepare-the-supplier-contacts-for-a-quote-request.md) | — | Use-case guide | Procurement agents | Budget and purchase | New |
 | [Request quotes from suppliers](05-budget-and-purchase/request-supplier-quotes.md) | How-to | How-to | Procurement agents | Budget and purchase | Rewrite |
+| [Turn approved selections into supplier orders](05-budget-and-purchase/turn-approved-selections-into-supplier-orders.md) | — | Use-case guide | Procurement agents | Budget and purchase | New |
 | [Create draft purchase orders](05-budget-and-purchase/create-draft-purchase-orders.md) | How-to | How-to | Procurement agents | Budget and purchase | Rewrite |
 | [Issue a purchase order](05-budget-and-purchase/issue-purchase-order.md) | How-to | How-to | Procurement agents | Budget and purchase | Rewrite |
 | [Record a goods receipt](05-budget-and-purchase/record-goods-receipt.md) | How-to | How-to | Procurement agents | Budget and purchase | Rewrite |
+| [Check a supplier invoice against the order and delivery](05-budget-and-purchase/check-a-supplier-invoice-against-the-order-and-delivery.md) | — | Use-case guide | Financial people | Budget and purchase | New |
 | [Match a supplier invoice](05-budget-and-purchase/match-supplier-invoice.md) | How-to | How-to | Financial people | Budget and purchase | Rewrite |
 | [Review your workspace details](06-administer-and-integrate/review-workspace-details.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
 | [Create a sandbox](06-administer-and-integrate/create-a-sandbox.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |

@@ -10,9 +10,9 @@ plans: ["[NEEDS VERIFICATION: availability by plan]"]
 roles: [Project members with access to manage project settings]
 status: In Review
 last_verified: null
-related: [review-share-specification-without-a-decision, review-share-a-report-link, review-send-client-review, budget-purchase-build-project-budget]
+related: [review-share-specification-without-a-decision, review-share-a-report-link, review-send-client-review, budget-purchase-project-financials-overview]
 prev: review-start-collaboration-draft
-next: budget-purchase-build-project-budget
+next: budget-purchase-project-financials-overview
 tags: ["Owner (leaders)", public item pages, project settings, qr labels]
 faq:
   - q: "Is this setting workspace-wide?"
@@ -97,7 +97,7 @@ No. Public item pages don't show prices or markup.
 - Use-case guide: [Give a stakeholder a specification to read without requesting a decision](give-a-stakeholder-a-specification-to-read-without-requesting-a-decision.md) to compare reports with item pages.
 - [Share a specification report by link](share-a-report-link.md) if the reader needs a report covering several items.
 - [Prepare and send a client review](send-client-review.md) if the reader needs to respond to selections.
-- Next in the journey: [Build a project budget](../05-budget-and-purchase/build-project-budget.md).
+- Next in the journey: [Project Financials: what they are and when to use them](../05-budget-and-purchase/project-financials-what-they-are-and-when-to-use-them.md).
 
 ## Video
 

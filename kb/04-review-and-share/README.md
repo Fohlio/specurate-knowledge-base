@@ -26,6 +26,6 @@ Once you have items in your specification, decide what you need from the people 
 
 All 12 articles are In Review and unpublished. Their Evidence Logs distinguish the deployed-code review from existing production observations of the client review template library, the presentation board starting point and project picker, and the collaboration creation dialog. The other workflows still need production walkthroughs.
 
-Previous: [Assign item quantities by area](../03-build-specifications/assign-item-quantities-by-area.md). Next: [Build a project budget](../05-budget-and-purchase/build-project-budget.md).
+Previous: [Assign item quantities by area](../03-build-specifications/assign-item-quantities-by-area.md). Next: [Project Financials: what they are and when to use them](../05-budget-and-purchase/project-financials-what-they-are-and-when-to-use-them.md).
 
 [Journey map](../../README.md)

@@ -2,81 +2,106 @@
 id: budget-purchase-release-project-budget
 slug: release-project-budget
 title: "Release a project budget"
-meta_description: "Review changes in the live draft, release a budget version, and find it in Budget history."
+meta_description: "Publish your working budget draft as an active baseline version for Financials, add a version note, and track past releases in Budget history."
 module: Reports & Financials
 stage: 05-budget-and-purchase
-order: 4
-plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
-roles: ["Workspace members with permission to use this financial view"]
+order: 6
+plans: ["[NEEDS VERIFICATION: which plan tiers include Budget Analysis]"]
+roles: ["Workspace members with Budget Analysis Edit access and Edit permission on budgets, supplier costs, and (where enabled) client prices"]
 status: In Review
 last_verified: null
-related: [budget-purchase-budget-for-soft-costs, budget-purchase-review-itemized-pricing]
-prev: budget-purchase-budget-for-soft-costs
+related: [budget-purchase-check-specified-costs, budget-purchase-build-project-budget, budget-purchase-budget-for-soft-costs, budget-purchase-review-itemized-pricing, budget-purchase-review-budget-analysis]
+prev: budget-purchase-allocate-goods-budget
 next: budget-purchase-review-itemized-pricing
-tags: [financials, release-project-budget]
+tags: [Financial people, How-to, financials, release-project-budget, budget-history]
 faq:
-  - q: "Is a version note required?"
-    a: "No. Use Version note to explain what the release changes."
-  - q: "Can I keep editing after a release?"
-    a: "Yes. Edits go into the live draft, not the released version."
-  - q: "Where can I find older releases?"
-    a: "Open Budget history and look under Version history."
+  - q: "Is a version note required to release a budget?"
+    a: "No. Version note is optional, and you can also edit a version's note later in Budget history."
+  - q: "Can I keep editing the budget after releasing a version?"
+    a: "Yes. Subsequent edits save to the live draft and do not modify the released version."
+  - q: "Where do I compare the live draft against the active version?"
+    a: "Select Release budget to review the side-by-side comparison and What changed list before confirming."
+  - q: "Where can I view or archive older budget releases?"
+    a: "Open Budget history and look under Version history to inspect any version read-only or archive it."
 ---
 
 # Release a project budget
 
 ## Summary
 
-Use **Release budget** when the working budget is ready to become an active version. Open **Budget history** to view the release or compare the working budget with the active version.
+Turn your working budget draft into an **Active** baseline version that **Financials** uses for cost comparisons. Select **Release budget** to review the draft's figures, warnings, and changes against the current active version, add an optional **Version note**, and publish the next numbered version.
+
+### Why release a project budget?
+
+Releasing creates an immutable snapshot of your planned budget and specification item values at a milestone—such as after client sign-off and before procurement starts—while letting you keep iterating in the live draft. For example, if you raise the lobby lighting allowance after v1, releasing v2 with a **Version note** ("Raised lobby rate after client walkthrough") records both the new baseline and why it changed.
 
 ## Before you start
 
-Finish your edits in **Budget Planning**. You need permission to release a budget.
+Finish your draft edits in **Budget Planning** ([build a project budget](build-project-budget.md), [budget for soft costs](budget-for-soft-costs.md), and [allocate the goods budget by category](allocate-goods-budget.md)). You need **Budget Analysis** Edit access on a writable project plus Edit permission across all pricing groups your workspace uses (**budgets**, **supplier costs**, and—where your workspace sells to clients—**client prices**).
 
-### Decide what you're ready to use as a baseline
+- Article type: How-to
+- Persona: Financial people
+- Plan: [NEEDS VERIFICATION: which plan tiers include Budget Analysis.]
 
-Use the live draft to try changes while you're working. Release a version when you want a fixed record of the budget you reviewed, such as the budget you agreed to use before you start purchasing. Future changes stay in the live draft until you release another version.
+[NEEDS VERIFICATION: Check empty and populated Budget history, the release preview and confirmation dialog, and the Active version after a sample release in production, and capture screenshots.]
 
-For example, if you increase the lighting allowance after the first release, you can compare the updated draft with the active version in **Budget history**. When you're ready to release the change, add a **Version note** such as “Increased lighting allowance for the lobby.” That gives anyone reviewing the history a reason for the change, not just a new number.
+### Review release warnings before confirming
 
-Read the release warnings before you confirm. A warning can flag something worth revisiting, such as allocations that exceed the goods budget, even if it doesn't stop the release.
+Releasing does not block you for incomplete inputs or over-allocations; instead, the confirmation dialog surfaces warnings you should review:
+
+- **The budget is not set** or **Some areas have no square feet or rate and count as 0** — Check **Budget build** or **Area rates** if missing inputs were unintended.
+- **Allocations exceed the goods budget by [amount]** or **Soft costs and contingency exceed the cost budget** — Revisit **Category planning** or **Soft cost allocation** if you want a balanced baseline.
 
 ## Steps
 
-1. Open **Budget Planning**.
-2. If there is an active version, open **Budget history** to compare it with the live draft, then close the history.
-3. Select **Release budget**.
-4. Review the figures, warnings, and item values in the confirmation.
-5. Add a **Version note** if it will help explain this release.
-6. Select **Release v1** for the first release, or select the button labeled with the next version number.
+1. Open budget planning: in your project's **Financials**, select **Budget Planning**.
+2. Open the release confirmation: select **Release budget**.
+3. Review the snapshot and changes: inspect the specification line count, any warnings, the comparison against the active version (when one exists), and **What changed**.
+4. Document the milestone (optional): enter a **Version note** explaining what changed in this release so reviewers can trace it later.
+5. Publish the version: select **Release v1** for the first release, or **Release v[number]** for subsequent versions.
 
 ## Expected result
 
-The new version appears in **Budget history** as **Active**. You can continue editing the live draft without changing the released version.
+SpeCurate creates a numbered version and marks it **Active** under **Version history** in **Budget history**. The active version is the default planning comparison in **Budget Analysis**. You can continue editing the live draft without altering the released snapshot.
+
+### Tips and variations
+
+- Open **Budget history** at any time to inspect any past version read-only, update its note with **Edit note**, or **Archive** a version. Archiving removes a version's **Active** status, keeps it dimmed in history, and cannot be undone.
+- A released budget captures the planned baseline; it does not freeze live specification prices or purchasing figures. Use [Compare planned and specified costs](review-budget-analysis.md) to track live variance against the active release.
 
 ## Troubleshooting
 
-- If you see **Nothing to release** on the first budget, enter a budget or area rates first. If there is already an active version, check whether the draft differs from it.
-- If you see **The budget or item values changed while you were reviewing. Review them again, then release.**, review the updated figures before trying again.
+- **Nothing to release** — Either no budget has been planned yet, or the live draft matches the active version. Enter a budget or area rates for v1, or change at least one figure in the draft before releasing a new version.
+- **The budget or item values changed while you were reviewing. Review them again, then release.** — Another edit updated the draft or specification item values while the release dialog was open. Review the refreshed figures and select the release button again.
+- **Couldn’t prepare the release. Try again.** — The release preview request failed. Select **Retry** in the dialog before confirming.
+- **We couldn't confirm the release. The version history is up to date; release again if it isn't there.** — The confirmation response timed out or failed after submission. Check **Version history** in **Budget history** before releasing again so you don't create a duplicate version.
+- **Releasing needs [Edit on budgets, supplier costs and client prices]** — Releasing snapshots every pricing group the workspace uses. Ask a workspace Owner or Admin for Edit permission on the listed pricing groups.
 
 ## FAQ
 
-**Is a version note required?**
+### Is a version note required to release a budget?
 
-No. Use Version note to explain what the release changes.
+No. **Version note** is optional, and you can also edit a version's note later in **Budget history**.
 
-**Can I keep editing after a release?**
+### Can I keep editing the budget after releasing a version?
 
-Yes. Edits go into the live draft, not the released version.
+Yes. Subsequent edits save to the live draft and do not modify the released version.
 
-**Where can I find older releases?**
+### Where do I compare the live draft against the active version?
 
-Open Budget history and look under Version history.
+Select **Release budget** to review the side-by-side comparison and **What changed** list before confirming.
+
+### Where can I view or archive older budget releases?
+
+Open **Budget history** and look under **Version history** to inspect any version read-only or archive it.
 
 ## Related articles
 
-- [Budget for soft costs](budget-for-soft-costs.md).
-- [Review itemized pricing](review-itemized-pricing.md).
+- [Check your specified costs against the budget before buying](check-your-specified-costs-against-the-budget-before-buying.md).
+- [Budget and purchase](README.md) maps how budget releases connect to pricing, analysis, and purchasing.
+- [Review itemized pricing](review-itemized-pricing.md) to inspect item-level pricing next.
+- [Compare planned and specified costs](review-budget-analysis.md) to measure live specifications against your active budget release.
+- [Budget for soft costs](budget-for-soft-costs.md) if you need to adjust project-wide soft-cost allowances before releasing.
 
 ## Video
 
@@ -88,8 +113,10 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
-| Draft comparison, preview, confirmation, and version history | Deployed [BudgetHistorySheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/BudgetHistorySheet.tsx), [release dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/budget-release-modal.tsx), and [ProjectBudgetVersionsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/project-budget-versions.controller.ts). |
-| When to release, nonblocking warnings, and notes for tracking changes | Deployed [BudgetHistorySheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/BudgetHistorySheet.tsx), [release dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/budget-release-modal.tsx), and [CategoryPlanningTable](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/CategoryPlanningTable.tsx). |
+| Default Budget Analysis baseline | Deployed [version selection](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/budget-analysis/api/useBudgetAnalysisVersions.ts) uses the most recent non-archived release, or the live draft if there isn't one. |
+| Release confirmation dialog, active-vs-draft comparison, What changed diff, item values preview, warnings, and version note | Deployed [budget-release-modal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/budget-release-modal.tsx), [planning labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/planning.json), and [ProjectBudgetVersionsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/project-budget-versions.controller.ts). |
+| Version history sheet, read-only version view, Edit note, and permanent Archive action | Deployed [BudgetHistorySheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/BudgetHistorySheet.tsx) and [ProjectBudgetVersionsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/project-budget-versions.controller.ts). |
+| Full pricing-group Edit requirement for releasing and archiving | Deployed [budget-pricing-access](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/model/budget-pricing-access.ts) and [ProjectBudgetVersionsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/project-budget-versions.controller.ts). |
 
 Last verified in prod: Not yet verified.
 
@@ -97,4 +124,4 @@ Self-check: Deployed-code trace only. [NEEDS VERIFICATION: Check empty and popul
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

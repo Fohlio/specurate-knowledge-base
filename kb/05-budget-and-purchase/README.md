@@ -1,21 +1,39 @@
 # Budget and purchase
 
-Move from planned costs to quotes, orders, receipts, and invoices. These articles are In Review and are not published.
+Set spending allowances, compare them with your selections, and move from quotes to orders, receipts, and invoices.
 
-1. [Build a project budget](build-project-budget.md).
-2. [Allocate the goods budget by category](allocate-goods-budget.md).
-3. [Budget for soft costs](budget-for-soft-costs.md).
-4. [Release a project budget](release-project-budget.md).
-5. [Review itemized pricing](review-itemized-pricing.md).
-6. [Compare planned and specified costs](review-budget-analysis.md).
-7. [Record project funding](record-project-funding.md).
-8. [Request quotes from suppliers](request-supplier-quotes.md).
-9. [Create draft purchase orders](create-draft-purchase-orders.md).
-10. [Issue a purchase order](issue-purchase-order.md).
-11. [Record a goods receipt](record-goods-receipt.md).
-12. [Match a supplier invoice](match-supplier-invoice.md).
+## Start with a guide
 
-Previous: [Manage public item pages](../04-review-and-share/manage-public-item-pages.md). Next: [Administer and integrate](../06-administer-and-integrate/).
+| Article | Type | Persona | Status |
+| --- | --- | --- | --- |
+| [Project Financials: what they are and when to use them](project-financials-what-they-are-and-when-to-use-them.md) | Feature overview | Financial people | In Review |
+| [Check your specified costs against the budget before buying](check-your-specified-costs-against-the-budget-before-buying.md) | Use-case guide | Financial people | In Review |
+| [Project Purchasing: what it is and when to use it](project-purchasing-what-it-is-and-when-to-use-it.md) | Feature overview | Procurement agents | In Review |
+| [Vendor contacts: what they are and when to use them](vendor-contacts-what-they-are-and-when-to-use-them.md) | Feature overview | Procurement agents | In Review |
+| [Prepare the supplier contacts for a quote request](prepare-the-supplier-contacts-for-a-quote-request.md) | Use-case guide | Procurement agents | In Review |
+| [Turn approved selections into supplier orders](turn-approved-selections-into-supplier-orders.md) | Use-case guide | Procurement agents | In Review |
+| [Check a supplier invoice against the order and delivery](check-a-supplier-invoice-against-the-order-and-delivery.md) | Use-case guide | Financial people | In Review |
+
+## Tasks
+
+| Article | Type | Persona | Status |
+| --- | --- | --- | --- |
+| [Build a project budget](build-project-budget.md) | How-to | Financial people | In Review |
+| [Budget for soft costs](budget-for-soft-costs.md) | How-to | Financial people | In Review |
+| [Allocate the goods budget by category](allocate-goods-budget.md) | How-to | Financial people | In Review |
+| [Release a project budget](release-project-budget.md) | How-to | Financial people | In Review |
+| [Review itemized pricing](review-itemized-pricing.md) | How-to | Financial people | In Review |
+| [Compare planned and specified costs](review-budget-analysis.md) | How-to | Financial people | In Review |
+| [Record project funding](record-project-funding.md) | How-to | Financial people | In Review |
+| [Request quotes from suppliers](request-supplier-quotes.md) | How-to | Procurement agents | In Review |
+| [Create draft purchase orders](create-draft-purchase-orders.md) | How-to | Procurement agents | In Review |
+| [Issue a purchase order](issue-purchase-order.md) | How-to | Procurement agents | In Review |
+| [Record a goods receipt](record-goods-receipt.md) | How-to | Procurement agents | In Review |
+| [Match a supplier invoice](match-supplier-invoice.md) | How-to | Financial people | In Review |
+
+All 19 articles are In Review and unpublished. Their Evidence Logs distinguish deployed-code review from the four previously observed workspace procurement lists. Populated project workflows, named plan tiers, and effective permissions still need a production walkthrough.
+
+Previous: [Manage public item pages](../04-review-and-share/manage-public-item-pages.md). Next: [Review your workspace details](../06-administer-and-integrate/review-workspace-details.md).
 
 [Journey map](../../README.md)
 
