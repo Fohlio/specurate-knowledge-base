@@ -6,8 +6,8 @@ meta_description: Choose a blank board or a Fohlio template and start a presenta
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
 order: 3
-plans: ["[NEEDS VERIFICATION: availability by plan]"]
-roles: [Workspace members who can create presentations in the selected project]
+plans: ["[NEEDS VERIFICATION: which plan tiers include Specifications Edit for presentations]"]
+roles: [Workspace members with Specifications Edit on a writable project]
 status: In Review
 last_verified: null
 related: [review-request-internal-approval, review-find-client-review-templates]
@@ -27,81 +27,70 @@ faq:
 
 ## Summary
 
-Start a presentation board from a blank slide or a Fohlio template. Every board belongs to a project.
+Show how the finishes, furniture, and lighting in your design work together. Start with a blank slide or choose a layout from **Fohlio templates**; the board opens for you to work on without sending it to a client.
 
-A board is a slide-based presentation for a project. It helps you show the relationship between design decisions instead of asking someone to piece together a specification item by item. A template is a starting layout; the board you create from it is the presentation you work on for that project.
+### Why start a board?
 
-| What you want to do | Where to start |
-| --- | --- |
-| Show a design direction across finishes, furnishings, and lighting | **Presentations**. |
-| Ask a client to make item decisions and track their answers | [Client review](send-client-review.md). |
-| Give a reader a PDF specification report | [Report sharing](share-a-report-link.md). |
+Use a board when the combination matters, such as showing how the pendant lighting and stone finishes set the mood for a hotel lobby. If you need client decisions on individual items, [prepare a client review](send-client-review.md) instead.
 
 ## Before you start
 
-Have a project available for the board. If you open the workspace **Presentations** page, you’ll choose the project as part of starting the board.
+You need **Specifications** Edit and permission to edit a writable project. Every board belongs to a project, even if you start from the workspace **Presentations** gallery.
 
-### Decide how to start
+- Article type: How-to
+- Persona: Designers
+- Plan: [NEEDS VERIFICATION: which plan tiers include Specifications Edit for presentations.]
 
-Use a board when you want to show how design choices work together. For example, you might build a board around the lighting and finishes for a hotel lobby. Choose **Blank board** when you already know how you want to lay it out. Browse **Fohlio templates** when you'd rather start from an existing layout. If the client needs to accept or refuse specification items, plan a [client review](send-client-review.md) separately.
+[NEEDS VERIFICATION: Production screenshots show the starting point and project picker. Board creation, the project-level route, and the resulting editor still need a walkthrough.]
 
 ## Steps
 
-1. Open [Presentations](https://app.specurate.com/presentations) and select **New board**.
-2. Under **Pick a starting point**, choose **Blank board** or a template under **Fohlio templates**.
+1. Open the board gallery: go to [**Presentations**](https://app.specurate.com/presentations) in the workspace.
+2. Start a board: select **New board**.
+3. Choose a layout: under **Pick a starting point**, select **Blank board** for an empty slide or choose a layout under **Fohlio templates**.
 
    ![Start a new presentation dialog with Blank board and Fohlio templates](../../assets/review-and-share/board-start.png)
 
-3. In **Which project?**, choose the **Project** the board is for.
-4. Select **Create board**.
+4. Put the board in its project: in **Which project?**, choose the **Project** the board is for.
+5. Create the board: select **Create board**.
 
    ![Which project dialog with the Project selector and Create board button](../../assets/review-and-share/board-project.png)
 
-### Choose the right project before creating
-
-Start from the workspace **Presentations** page when you're picking among projects. In **Which project?**, choose the project the board is for, not another project with a similar name. Start in the project's **Presentations** tab when you already know where the board belongs. In that case, choosing your starting point uses the current project.
-
-A blank board starts with an empty slide. A template gives you an existing slide structure to build on. Decide based on how much of that structure suits your story: for a single concept slide you may prefer blank; for a more developed presentation you may want a layout to organize what you show.
-
 ## Expected result
 
-The new board opens for the selected project. At this point you're preparing the presentation, not sending it to a recipient. For a proposal with client decisions, [choose a client review template](find-client-review-templates.md) before you send.
+The board opens in its project, ready for you to work on. Creating it doesn't send a proposal or ask the client to make a decision.
 
-### Return to the board
+### Tips and variations
 
-Use **Search boards** on **Presentations** to locate a board by name. Open the board from its card when you want to continue working rather than starting from the template again. If a board has been archived, check **Archived boards…**; archived boards stay there until restored.
-
-### Example: Prepare a lobby concept presentation
-
-For a boutique hotel lobby, decide whether you're presenting one overall mood or walking people through a series of decisions. A **Blank board** gives you a clean start for a single concept. For a walkthrough, compare the starting layouts under **Fohlio templates** and choose one that fits the order of your story. Once the board opens, you're still preparing the design presentation: the client hasn't received a proposal. When you need approval on the actual fixtures, prepare a separate client review for those items.
+- Choose **Blank board** for a single concept slide. Choose a template if its starting layout helps you organize a series of selections.
+- If you're already in the right project, start from that project's **Presentations** tab. Picking a starting point there uses the current project instead of asking you to choose one.
+- Use **Search boards** to find a board you already started. Check **Archived boards…** if it was archived.
 
 ## Troubleshooting
 
-- If the project picker is empty, confirm you have the right workspace and a project you can use.
-- If you don't see **Which project?** when you start from a project's **Presentations** tab, that's expected: the board uses that project.
+- **Couldn't create the board.** Check that you chose a writable project, and look in **Presentations** before retrying so you don't start a second board.
+- **No boards match “…”**. Clear or shorten the search. If you're in a project gallery, make sure it’s the project that owns the board.
+- If the project picker has no options, check that you’re in the intended workspace and have a project you can edit.
 
-- **Couldn't create the board.** Check the project selection and retry if the app offers it. Look in **Presentations** before starting another board.
-- **No boards match** your search: Clear or shorten the search. If you opened the gallery from a project, check that it's the project that owns the board.
 ## FAQ
 
-**Can I start with an empty slide?**
+### Can I start with an empty slide?
 
-Yes. Choose Blank board.
+Yes. Choose **Blank board**.
 
-Use a blank slide when you've already decided how to arrange the presentation. A template is more useful when the starting layout matches the story you want to tell.
-
-**Can a board exist without a project?**
+### Can a board exist without a project?
 
 No. Every presentation belongs to a project.
 
-**Does starting a board send it to the client?**
+### Does starting a board send it to the client?
 
 No. Preparing and sending a client review is a separate action.
 
 ## Related articles
 
-- Previous: [Request internal approval for specification items](request-internal-approval.md).
-- Next: [Find a client review template](find-client-review-templates.md).
+- [Review and share](README.md#choose-a-starting-point) compares boards with client review and report links.
+- [Find a client review template](find-client-review-templates.md) when you're ready to prepare a proposal that asks for decisions.
+- [Share a specification report by link](share-a-report-link.md) if the recipient only needs to read the report.
 
 ## Video
 
@@ -115,6 +104,7 @@ Video needed
 | --- | --- |
 | Board opens in its owning project; finding and restoring boards | [Board creation and navigation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/presentations/ui/gallery/useStartPresentation.ts), [board card](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/presentations/ui/gallery/BoardCard.tsx), and [gallery labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/presentations.json). |
 | Workflow, access gates, and labels | Production [Presentations](https://app.specurate.com/presentations), [starting point](../../assets/review-and-share/board-start.png), and [project picker](../../assets/review-and-share/board-project.png); deployed [new presentation dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/presentations/ui/gallery/NewPresentationModal.tsx) and [presentation service endpoints](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/presentations/presentations.controller.ts). |
+| Board creation requires Specifications Edit and a writable project; the project gallery uses the current project | [Gallery edit gate](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/presentations/ui/gallery/PresentationsGallery.tsx), [project start state](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/presentations/ui/gallery/PresentationStartState.tsx), and [presentation service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/presentations/presentations.service.ts). |
 
 Last verified in prod: 2026-12-15: Opened New board, chose Blank board, and reached Which project? The Project list was empty, so board creation was not exercised.
 
