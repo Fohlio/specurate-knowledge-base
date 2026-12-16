@@ -1,19 +1,19 @@
 ---
 id: troubleshoot-get-a-new-sign-in-link
 slug: get-a-new-sign-in-link
-title: Get a new SpeCurate sign-in link
-meta_description: Request a new SpeCurate sign-in link if yours is missing, invalid, or expired.
+title: My SpeCurate sign-in link is missing or doesn't work
+meta_description: Get back to your FF&E spec without changing your password if your SpeCurate sign-in email is missing or its link no longer works.
 module: Troubleshooting & FAQ
 stage: 07-troubleshoot
 order: 1
 plans: ["[NEEDS VERIFICATION: plan coverage was not assessed]"]
-roles: [SpeCurate account holders]
+roles: [Active SpeCurate account holders]
 status: In Review
 last_verified: '2026-12-15'
-related: [onboarding-start-signing-in-with-email, troubleshoot-reset-your-password]
+related: [onboarding-find-your-studios-project, onboarding-start-signing-in-with-email, troubleshoot-reset-your-password]
 prev: admin-connect-autodesk
 next: troubleshoot-reset-your-password
-tags: [sign-in, email, magic-link]
+tags: [Designers, Troubleshooting, sign-in, email, magic-link]
 faq:
   - q: Can I reuse a sign-in link?
     a: No. A sign-in link can only be used once. Request a new one to sign in again.
@@ -23,25 +23,34 @@ faq:
     a: No. A sign-in link opens SpeCurate without a password. A reset link lets you choose a new password.
 ---
 
-# Get a new SpeCurate sign-in link
+# My SpeCurate sign-in link is missing or doesn't work
 
 ## Summary
 
-If your email sign-in link is missing or SpeCurate says it is invalid or expired, request a new link using the email address for your SpeCurate account.
-
-## Before you start
-
-You need access to the inbox for the address you use to sign in. If you have more than one work address, start with the one your team used for SpeCurate. If you are new to SpeCurate and the sign-in screen says access is invite-only, ask your team to invite you.
+Get back to your FF&E spec without changing your password. If your link doesn't work,
+select **Request new link**; if the email is missing, select **Sign in with a magic link**
+on the sign-in page. Use your SpeCurate email address, then open the new link.
 
 ### When to use a sign-in link
 
-A magic link signs you in without a password. Use it when you want to get back into SpeCurate, not when you want to change your password. For example, if you can open your work inbox but want a new password for future sign-ins, [reset your password](reset-your-password.md) instead.
+If an old sign-in link won't open SpeCurate when you're ready to update the lobby finishes,
+request a fresh one. Use a [password reset](reset-your-password.md) instead if you want to
+choose a new password for future sign-ins.
+
+## Before you start
+
+You need an active SpeCurate account and access to its email inbox. If you haven't joined
+yet and the sign-in page says access is invite-only, ask your team for an invitation.
+
+- Persona: Designers
+- Plan: [NEEDS VERIFICATION: availability by plan tier.]
 
 ## Steps
 
 ### Request and open a new link
 
-1. On the invalid-link screen, select **Request new link**. If you never received a link, go to [SpeCurate sign-in](https://app.specurate.com/login) and select **Sign in with a magic link** instead.
+1. Start a fresh request: select **Request new link** on the error screen. If the email
+   never arrived, select **Sign in with a magic link** on the [sign-in page](https://app.specurate.com/login).
 
    ![Sign-in link error with Request new link and Back to login buttons](../../assets/troubleshoot/sign-in-link-invalid.png)
 
@@ -50,44 +59,59 @@ A magic link signs you in without a password. Use it when you want to get back i
 
    ![Sign-in link request form with Email and Send magic link](../../assets/troubleshoot/request-sign-in-link.png)
 
-4. Open the email from this request and follow its link. If you have several SpeCurate emails, check that you're opening a sign-in email, not a password reset email or an earlier link you already used.
+4. Open the sign-in email from this request and follow its link. Don't use a password
+   reset email or a sign-in link you've already used.
 
 ## Expected result
 
-After you select **Send magic link**, SpeCurate shows **Check your email**. Opening a valid, unused sign-in link signs you in.
+Opening a valid, unused sign-in link signs you in without changing your password.
+**Check your email** means the request was accepted, not that the email arrived.
 
 ## Troubleshooting
 
 ### You opened the email, but the link doesn't work
 
-If you see **This sign-in link is invalid or has expired. Please request a new one.**, select **Request new link** and open the email from that request. A link you used successfully won't work again, even if you still have the email. Request a fresh link rather than saving an old one for next time.
+If you see **This sign-in link is invalid or has expired. Please request a new one.**,
+select **Request new link** and open the email from that request.
 
-If the link from the new email also fails, contact support with the exact message you saw. Don't include the sign-in link itself.
+Why this happens: Sign-in links expire and stop working after one use.
+
+If a fresh link also fails, contact support with the exact message. Don't share the link.
 
 ### You never received the email
 
-1. Compare the address shown on **Check your email** with the inbox you're checking. If it's wrong, select **Back to login** and start again. If you reached this screen through **Continue** on the sign-in page instead, select **Use a different email**.
-2. If the address is right, check your spam or junk folder, then select **Resend link**. On the screen you reach through **Continue**, wait for the countdown to end before resending.
-3. If the email still doesn't arrive, ask the person who manages SpeCurate at your company to confirm the address your team invited. If the address is right and you're still stuck, contact support. Share the screen or error you saw and whether you tried resending. Don't include the sign-in link itself.
+Check the address on **Check your email**, then resend if it's correct.
+
+Why this happens: A typo can send you to the wrong inbox, and the confirmation can
+appear even if SpeCurate didn't send a sign-in email.
+
+1. If the address is wrong, select **Back to login** and start again. If you reached
+   the page through **Continue** instead, select **Use a different email**.
+2. If the address is right, check spam or junk. If the email isn't there, select
+   **Resend link**. On the **Continue** path, wait for the countdown to end first.
+3. If the email still doesn't arrive, ask whoever manages SpeCurate at your company
+   to confirm the address your team invited. If you're still stuck, tell support
+   what you saw and whether you resent the email. Don't share the sign-in link.
 
 ## FAQ
 
-**Can I reuse a sign-in link?**
+### Can I reuse a sign-in link?
 
 No. A sign-in link can only be used once. Request a new one to sign in again.
 
-**Does Check your email mean a link was delivered?**
+### Does **Check your email** mean a link was delivered?
 
 No. The message is conditional and does not confirm delivery or that the address has an account.
 
-**Is a sign-in link the same as a password reset link?**
+### Is a sign-in link the same as a password reset link?
 
 No. A sign-in link opens SpeCurate without a password. A reset link lets you choose a new password.
 
 ## Related articles
 
-- [Sign in to SpeCurate with your email](../01-getting-started/start-signing-in-with-email.md)
-- Next: [Reset your SpeCurate password](reset-your-password.md)
+- Next: [Find the project your studio asked you to work on](../01-getting-started/find-the-project-your-studio-asked-you-to-work-on.md).
+- [Sign in to SpeCurate with your email](../01-getting-started/start-signing-in-with-email.md).
+- To change your password instead: [I forgot my SpeCurate password](reset-your-password.md).
 
 ## Video
 
@@ -107,10 +131,13 @@ Video needed
 
 Last verified in prod: 2026-12-15 by Devin (error and recovery form).
 
-Self-check: Opened the missing-token route and selected **Request new link** in production. Did not request or redeem an email for the shared test account.
+Code review: Rechecked the request, address correction, resend, verification, and session
+paths against frontend and backend `origin/main` at the SHAs above. Screenshots are from
+the prior production check; this rewrite did not sign in or request an email in production.
 
 Human-edited sections: None.
 
-Gap classification: NEW to this repository; the prior Help Center was not available for a gap check.
+Gap classification: CHANGED — existing Troubleshooting article rewritten for Designers.
 
-[NEEDS VERIFICATION: Verify live email delivery and complete a fresh sign-in link on a dedicated account with inbox access. Plan coverage was not assessed.]
+[NEEDS VERIFICATION: Verify the live confirmation and resend paths, email delivery, and
+redemption on a dedicated active account. Confirm current screenshots and plan coverage.]
