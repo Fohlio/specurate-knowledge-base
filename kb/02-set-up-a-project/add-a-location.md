@@ -5,18 +5,18 @@ title: Add and manage locations
 meta_description: Add your offices and sites in Regions & locations so projects can use their address and region, then edit or delete them.
 module: Projects & Properties
 stage: 02-set-up-a-project
-order: 2
+order: 7
 plans: ["[NEEDS VERIFICATION: which plan tiers include the required Specifications access for Regions & locations]"]
-roles: [Active workspace members with Specifications access (add), Account Owner or workspace Admin (edit and delete)]
+roles: [Active workspace members (add), Account Owner or workspace Admin (edit and delete), Specifications access for the sidebar entry]
 status: In Review
 last_verified: '2026-12-15'
-related: [project-setup-set-up-regions, onboarding-create-your-first-project]
+related: [project-setup-hotel-renovation-spaces, project-setup-set-up-regions, onboarding-create-your-first-project]
 prev: project-setup-set-up-regions
-next: project-setup-manage-project-fields-and-tags
-tags: [locations, regions, workspace-settings, project-setup]
+next: project-setup-manage-project-fields
+tags: [Owner (leaders), locations, regions, workspace-settings, project-setup]
 faq:
   - q: Does every project need a location?
-    a: Yes. Location is a required field when you create a project, and the project takes its region from it.
+    a: A new project needs a location with an active region. A project prototype doesn't need a location.
   - q: Do I have to enter a full address?
     a: No. You can save a new location with just a name. To use it on a project, it needs an active region.
   - q: Can I choose a region instead of using the address suggestion?
@@ -24,7 +24,7 @@ faq:
   - q: Can I undo deleting a location?
     a: No. A deleted location is removed from the workspace for everyone and can't be restored.
   - q: Why can't I edit or delete a location?
-    a: Only the Account Owner and workspace Admins edit and delete locations. Active workspace members with Specifications access can add one.
+    a: Only the Account Owner and workspace Admins can edit or delete locations. Adding one doesn't require that role.
 ---
 
 # Add and manage locations
@@ -43,8 +43,9 @@ a separate location for a different hotel in the same region.
 
 ## Before you start
 
-You need to be an active workspace member with Specifications access to add a location.
-Only the Account Owner or a workspace Admin can edit or delete one.
+You need active workspace membership to add a location. The **Regions & locations**
+sidebar entry requires Specifications access. Only the Account Owner or a workspace
+Admin can edit or delete a shared location.
 [Set up the region](set-up-regions.md) first if the location will be used on a project.
 
 - Article type: How-to
@@ -86,6 +87,9 @@ The [workspace's **General** address](../06-administer-and-integrate/review-work
 
 To change a location, select its pencil icon. Update the fields and select **Save location**.
 
+If the region change would move projects, review the projects and any changes to team
+access. Select **Change region** only if those changes are intended.
+
 ![Edit location form for KB Sample Location with City New York, State NY, and Region East coast](../../assets/project-setup/location-edit-form.png)
 
 To delete a location, select its delete icon, then select **Delete location**.
@@ -106,7 +110,7 @@ To delete a location, select its delete icon, then select **Delete location**.
 
 ### Does every project need a location?
 
-Yes. Location is a required field when you create a project, and the project takes its region from it.
+A new project needs a location with an active region. A [project prototype](project-prototypes-what-they-are-and-when-to-use-them.md) doesn't need a location.
 
 ### Do I have to enter a full address?
 
@@ -122,10 +126,11 @@ No. A deleted location is removed from the workspace for everyone and can't be r
 
 ### Why can't I edit or delete a location?
 
-Only the Account Owner and workspace Admins edit and delete locations. Active workspace members with Specifications access can add one.
+Only the Account Owner and workspace Admins can edit or delete locations. Adding one doesn't require that role.
 
 ## Related articles
 
+- Use-case guide: [Set up the spaces for a hotel renovation](set-up-the-spaces-for-a-hotel-renovation.md).
 - [Set up regions](set-up-regions.md)
 - [Create your first project](../01-getting-started/create-your-first-project.md) to use the location.
 
@@ -157,7 +162,7 @@ Self-check: followed the steps in production to add **KB Sample Location**, open
 
 [NEEDS VERIFICATION: exercise saving an edit and deleting an unused test location with authorization; verify address suggestions, ambiguous coverage, mismatched country and state, project rejection of an inactive or missing region, and the region-required and in-use messages with approved test data. Refresh screenshots during the production walkthrough.]
 
-[NEEDS VERIFICATION: link the Stage 2 parent use-case guide after consolidation.]
+Independent review: [LocationManagement](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/location-management/ui/LocationManagement.tsx#L237-L280) previews moves and confirms their impact. The backend [LocationsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/locations/locations.controller.ts#L35-L97) separates the seat-free add endpoint from governed changes; the sidebar is separately gated. [NEEDS VERIFICATION: test a region change that moves a project and affects team access.]
 
 Human-edited sections: None.
 

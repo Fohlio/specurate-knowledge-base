@@ -5,15 +5,15 @@ title: Set up regions
 meta_description: Add, edit, reorder, and retire the corporate regions that locations, projects, and teams use in SpeCurate.
 module: Projects & Properties
 stage: 02-set-up-a-project
-order: 1
+order: 6
 plans: ["[NEEDS VERIFICATION: which plan tiers include the required Specifications access for Regions & locations]"]
 roles: [Account Owner or workspace Admin with Specifications access]
 status: In Review
 last_verified: '2026-12-15'
-related: [project-setup-add-a-location, project-setup-give-a-team-project-access]
-prev: onboarding-find-your-studios-project
+related: [project-setup-team-site-access, project-setup-add-a-location, project-setup-give-a-team-project-access]
+prev: project-setup-repeat-hotel-room-prototype
 next: project-setup-add-a-location
-tags: [regions, corporate-regions, workspace-settings, project-setup]
+tags: [Owner (leaders), regions, corporate-regions, workspace-settings, project-setup]
 faq:
   - q: Can I delete a region?
     a: No. You retire a region instead. A retired region keeps its place in the list until you restore it.
@@ -113,6 +113,7 @@ No. Coverage is separate from the region name and only affects suggestions for n
 
 ## Related articles
 
+- Use-case guide: [Give a project team access to the sites it works on](give-a-project-team-access-to-the-sites-it-works-on.md).
 - [Add and manage locations](add-a-location.md) to assign the region to a property.
 - [Give a team access to projects by region or location](give-a-team-project-access.md) to set which projects the team can reach.
 
@@ -143,7 +144,7 @@ Self-check: opened Regions & locations, the Add region form, and the Edit region
 
 [NEEDS VERIFICATION: confirm create, edit, reorder, retire, restore, and Undo with approved production test changes; confirm address-based suggestions with test data and check the Regions tab as a non-governor. Refresh screenshots during the production walkthrough.]
 
-[NEEDS VERIFICATION: link the Stage 2 parent use-case guide after consolidation.]
+Independent review: the sidebar gates the route on Specifications and the page gates **Regions** on workspace governance. The backend [ProjectClassificationsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-classifications/project-classifications.controller.ts#L38-L87) separately enforces governance for region changes.
 
 Human-edited sections: None.
 
