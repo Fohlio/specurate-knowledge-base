@@ -10,6 +10,27 @@
 - Keep `<!-- HUMAN-EDITED: <name> <date> -->` sections unchanged. If one is wrong, flag it and suggest a change in review. For a `LOCKED` article, report issues only. Address reviewer comments and record recurring corrections here.
 - Treat broken behavior as a bug: log production steps, evidence, and the affected article with engineering; do not fix it here or document workarounds as normal. Mark a bug critical if it blocks a core workflow or loses data; tag high-value-customer only when applicability is known. Unpublish deprecated content only after approval and redirect it to the closest live article.
 
+## Proposed personas — awaiting approval
+
+Tag each article with one primary persona: the person doing the job in that article. Keep persona separate from the actual SpeCurate role, permissions, and plan stated in the article. Use the reader's FF&E vocabulary (spec, schedule, finish, vendor, rep, approval, revision) and use exact product labels only when naming UI controls or product surfaces.
+
+| Persona | Job and vocabulary | KB examples |
+| --- | --- | --- |
+| Designer / spec writer | Finds products and finishes, builds the FF&E spec, and assigns quantities by area. | [Find products and materials in Catalog](03-build-specifications/find-products-and-materials-in-catalog.md), [Assign item quantities by area](03-build-specifications/assign-item-quantities-by-area.md) |
+| Project lead / firm principal | Sets up projects, coordinates internal approval and client review, and checks the project budget. | [Review project settings](02-set-up-a-project/review-project-settings.md), [Prepare and send a client review](04-review-and-share/send-client-review.md) |
+| Procurement / purchasing | Requests supplier quotes and works with purchase orders, goods receipts, and supplier invoices. | [Request quotes from suppliers](05-budget-and-purchase/request-supplier-quotes.md), [Match a supplier invoice](05-budget-and-purchase/match-supplier-invoice.md) |
+| Client / external collaborator | An invited recipient reviews a proposal and responds to the items the studio shared. Don't assume they are workspace members. | [Respond to a client review](04-review-and-share/respond-to-client-review.md) |
+| Workspace owner / admin | Manages workspace details, access, invitations, seats, and settings. Name the applicable role as documented (for example, Account Owner or workspace Admin). | [Invite someone to your workspace](06-administer-and-integrate/invite-a-workspace-member.md), [Review license seats](06-administer-and-integrate/review-license-seats.md) |
+| Workspace member | An account holder or signed-in member getting set up, finding their workspace, or recovering access; use when no job function is implied. | [Find your workspace](01-getting-started/find-your-workspace.md), [Reset your SpeCurate password](07-troubleshoot/reset-your-password.md) |
+
+Compared with the addendum: keep all four proposed personas and add **Workspace owner / admin** and **Workspace member**. Remove none. Defer adding a supplier/vendor persona until the vendor-facing workflows in the [module inventory](module-inventory.md) are verified; purchasing articles address the workspace member doing the purchasing, not the supplier.
+
+## Proposed journey order (writing rule 7) — awaiting confirmation
+
+[Get started](01-getting-started/) → [Set up a project](02-set-up-a-project/) → [Build specifications](03-build-specifications/) → [Review and share](04-review-and-share/) → [Budget and purchase](05-budget-and-purchase/) → [Administer and integrate](06-administer-and-integrate/) → [Troubleshoot](07-troubleshoot/).
+
+Keep the seven existing stages in [journey.json](journey.json). Instead of adding a separate library stage, direct readers to Catalog and collections in **Build specifications**, with links from onboarding or project setup when they need them. **Administer and integrate** and **Troubleshoot** are also available whenever readers need access, settings, or recovery. End each article with a next step for its reader, not just the next stage in the navigation. Recovery articles should link back to the task the reader was trying to finish.
+
 ## Audit checklist
 
 Once configured, audit Monday, Wednesday, and Friday. Review deployment and flag changes and released Linear work. Re-check the affected articles and a rotating sample of untouched ones in production. Look for missing or deprecated content, stale screenshots, broken links, exact labels, and missing role or plan details. Use Lio and live chat transcripts for content gaps once the source is available. Draft updates, do not publish them during the audit.
