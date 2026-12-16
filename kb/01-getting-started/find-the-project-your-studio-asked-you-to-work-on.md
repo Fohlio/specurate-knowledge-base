@@ -12,7 +12,7 @@ status: In Review
 last_verified: null
 related: [onboarding-workspaces-overview, onboarding-start-signing-in-with-email, onboarding-find-your-workspace, onboarding-navigate-specurate]
 prev: onboarding-workspaces-overview
-next: project-setup-set-up-regions
+next: project-setup-overview
 tags: [Designers, projects, use-case-guide]
 faq:
   - q: Can I search for a project by code?
