@@ -2,6 +2,14 @@
 
 Move from planned costs to quotes, orders, receipts, and invoices. These articles are In Review and are not published.
 
+## Guides
+
+- [Project Financials: what they are and when to use them](project-financials-what-they-are-and-when-to-use-them.md)
+- [Check your specified costs against the budget before buying](check-your-specified-costs-against-the-budget-before-buying.md)
+- [Check a supplier invoice against the order and delivery](check-a-supplier-invoice-against-the-order-and-delivery.md)
+
+## How-tos
+
 1. [Build a project budget](build-project-budget.md).
 2. [Allocate the goods budget by category](allocate-goods-budget.md).
 3. [Budget for soft costs](budget-for-soft-costs.md).
