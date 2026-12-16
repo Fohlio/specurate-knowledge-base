@@ -9,7 +9,7 @@ order: 8
 plans: ["[NEEDS VERIFICATION: plan tiers that include Brand Standards]"]
 roles: [Workspace members with Edit access to Brand Standards and Specifications]
 status: In Review
-last_verified: null
+last_verified: '2026-12-16'
 related: [project-setup-prototypes-overview, project-setup-start-a-project-prototype, project-setup-review-project-settings]
 prev: project-setup-prototypes-overview
 next: specifications-find-products-and-materials-in-catalog
@@ -56,6 +56,9 @@ Decide which parts of the room repeat before building the prototype.
 1. List the areas that belong in every room of this type, and set aside any that only one property needs.
 2. [Start a project prototype](start-a-project-prototype.md). Use **Create from scratch** for a new layout or **From existing project** if an earlier job already has the areas.
 3. Keep only the areas you want to reuse. In a scratch prototype, use **Add area** and choose a **Parent area** to put the entry, sleeping area, or bathroom under the guest room.
+
+   ![Add area dialog for the first area in an unsaved prototype](../../assets/project-setup/prototype-add-area.png)
+
 4. If you're copying a project, leave **Include project items** off unless you want its item list too. Selecting room areas doesn't filter that item list.
 5. Reopen the saved prototype from **Project prototypes** and check the area names and nesting. If you copied items, also review the specification sheet for anything that belongs only to the source property.
 
@@ -104,14 +107,15 @@ Video needed
 | Claim | Source |
 | --- | --- |
 | Prototype creation entry points and permissions | [Prototype how-to Evidence Log](start-a-project-prototype.md#evidence-log) includes the recorded production menu and deployed access and wizard sources. |
-| Nested areas and the Parent area field | Deployed [AddDraftAreaModal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/create-prototype/ui/AddDraftAreaModal.tsx#L150-L169) and [area writes](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/create-prototype/api/useCreatePrototype.ts#L135-L174). The room names are recommendations, not product defaults. |
+| Scratch draft for a hotel room and the Add area dialog | In [production](https://app.specurate.com/standards/project-prototype), entered the example name in an unsaved draft, selected **Hospitality** and **FF&E**, advanced to **Area structure**, opened **Add area**, then discarded the draft. [Scratch draft](../../assets/project-setup/prototype-area-structure.png) · [First area dialog](../../assets/project-setup/prototype-add-area.png). |
+| Nested areas and the Parent area field | Deployed [AddDraftAreaModal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/create-prototype/ui/AddDraftAreaModal.tsx#L150-L169) and [area writes](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/create-prototype/api/useCreatePrototype.ts#L135-L174). **Parent area** is code-traced only; the first-area dialog does not show it. The room names are recommendations, not product defaults. |
 | Item toggle and area scope are separate; copied areas and copied items use different inputs | Deployed [wizard copy request](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/create-prototype/api/useCreatePrototype.ts#L183-L205), [backend copy service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/items/copy-project-from-prototype.service.ts#L195-L297), and [item plan built from source items](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/items/copy-project-from-prototype.service.ts#L398-L410). No claim that area selection filters the copied item list. |
 | Populated prototype and project reuse | Deployed [project starting-point labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L238-L255), [populated prototype test source](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/e2e/tests/project-prototypes/prototype-view.owner.spec.ts), and [project copy with items test source](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/e2e/tests/project-prototypes/copy-to-project-with-items.owner.spec.ts). Tests were read, not run. Production Stage 1 evidence only covers the starting point in the drawer. |
 
-Last verified in prod: not independently exercised for this draft; the linked how-to records the list and menu observation from 2026-12-15.
+Last verified in prod: 2026-12-16 UTC by Devin (scratch draft setup and first-area dialog only). The workspace had no saved prototype or source project. Nothing was saved or created.
 
 Human-edited sections: None.
 
 Gap classification: NEW in this repo.
 
-[NEEDS VERIFICATION: time the workflow, save and reopen a populated prototype, and copy it into a test project. Confirm area hierarchy, specification items, and quantities against the source, along with plan access. Compare against the previous Help Center once its location is provided.]
+[NEEDS VERIFICATION: verify the Parent area field with a draft that already has an area. Time the full workflow, save and reopen a populated prototype, and copy it into a test project. Confirm area hierarchy, specification items, and quantities against the source, along with plan access. Compare against the previous Help Center once its location is provided.]

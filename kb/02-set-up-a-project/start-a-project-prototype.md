@@ -9,7 +9,7 @@ order: 5
 plans: ["[NEEDS VERIFICATION: plan tiers that include Brand Standards]"]
 roles: [Workspace members with Edit access to Brand Standards and Specifications]
 status: In Review
-last_verified: '2026-12-15'
+last_verified: '2026-12-16'
 related: [project-setup-prototypes-overview, project-setup-repeat-hotel-room-prototype, project-setup-review-project-settings, onboarding-create-your-first-project]
 prev: project-setup-give-a-team-project-access
 next: project-setup-review-project-settings
@@ -56,15 +56,26 @@ Open **Project prototypes** and choose the source that best matches the layout y
 3. Open the creation menu: select **New prototype**. If the list is empty, you can also select **Create prototype**.
 4. Choose your starting point: select **Create from scratch**, **From existing project**, or **From Fohlio preset**.
 
-   ![Project prototypes page with the New prototype menu open: Create from scratch, From existing project, From Fohlio preset](../../assets/project-setup/prototype-new-menu.png)
+   ![Project prototypes page with the New prototype menu open: Create from scratch, From existing project, From Fohlio preset](../../assets/project-setup/prototype-new-menu-production.png)
 
 ### Build areas from scratch or review a preset
 
 1. Name the prototype: enter a reusable name in **Project name**, such as *Hotel lobby renovation*.
 2. Classify the prototype: choose its **Project sector**.
 3. Define what you'll specify: choose at least one option under **Spec disciplines**.
+
+   ![Prototype info with Project name, Project sector, and Spec disciplines marked as required](../../assets/project-setup/prototype-info.png)
+
 4. Open **Area structure**: select **Next**.
+
+   ![Area structure step in a blank prototype draft, with Add area and Create prototype available](../../assets/project-setup/prototype-area-structure.png)
+
 5. Build the layout: use **Add area** to enter the areas you want to reuse. If you chose **From Fohlio preset**, review the suggested areas and adjust them if needed. A prototype needs at least one area.
+
+   ![Add area dialog with a required Name and an optional Code](../../assets/project-setup/prototype-add-area.png)
+
+   ![Preset area structure for Hospitality with the FF&E discipline selected](../../assets/project-setup/prototype-preset-areas.png)
+
 6. Save the layout: select **Create prototype**.
 
 ### Copy areas from an existing project
@@ -77,7 +88,7 @@ Open **Project prototypes** and choose the source that best matches the layout y
 6. Check the copy scope: review **What this copy carries**.
 7. Save the copy: select **Create prototype**.
 
-[NEEDS VERIFICATION: re-walk each setup path in production and capture fresh screenshots of the setup, review, and save results.]
+[NEEDS VERIFICATION: walk the area selection and name-and-review steps with an eligible source project. The production test workspace had no projects to copy from.]
 
 ## Expected result
 
@@ -96,6 +107,7 @@ If you can't create a prototype, check access first, then check whether the work
 | “A Specifications seat is required to create, edit, or duplicate prototypes.” | Ask an Owner or Admin to check your seat and Specifications Edit access. |
 | “Your Brand Standards access is View, so prototypes are read-only.” or “Specifications is view only for you.” | Ask an Owner or Admin to check which access is set to View. You need Edit for both Brand Standards and Specifications. |
 | “Couldn't load prototypes” | Select **Retry**. |
+| “There are no projects to copy from yet.” | Use **Create from scratch** or **From Fohlio preset** if you don't have a source project you can copy. |
 | “The prototype was created, but its areas could not be laid out.” | Check the list for the prototype before starting over. The prototype may already exist without its full area structure. |
 
 ## FAQ
@@ -137,12 +149,15 @@ Video needed
 | Item copy and area selection are separate | Deployed [scope submit](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/create-prototype/api/useCreatePrototype.ts#L183-L205) and [backend copy service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/items/copy-project-from-prototype.service.ts#L195-L297). The item plan is built from the source's items; area IDs are passed separately when cloning areas. |
 | Save result and partial area-save error | Deployed [useCreatePrototype](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/create-prototype/api/useCreatePrototype.ts#L93-L129) and [authoring test source](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/e2e/tests/project-prototypes/author-prototype.owner.spec.ts). The test asserts successful creation and list entry; it was read, not run. |
 | New-project prototype selector | Deployed [ProjectTemplateSelector](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/ui/ProjectTemplateSelector.tsx) and the [Stage 1 Create project evidence](../01-getting-started/create-your-first-project.md#evidence-log). |
+| Production list and menu | [Project prototypes](https://app.specurate.com/standards/project-prototype) showed **No prototypes yet**, the empty-state **Create prototype** button, and all three options in **New prototype**. [List](../../assets/project-setup/prototype-empty-list.png) · [Menu](../../assets/project-setup/prototype-new-menu-production.png). |
+| Production scratch and preset draft steps | Opened **Create from scratch**, verified the required fields in **Prototype info**, advanced to **Area structure**, and opened **Add area** without adding an area. In **From Fohlio preset**, selecting **Hospitality** and **FF&E** loaded a suggested area tree. [Fields](../../assets/project-setup/prototype-info.png) · [Scratch areas](../../assets/project-setup/prototype-area-structure.png) · [Add area](../../assets/project-setup/prototype-add-area.png) · [Preset areas](../../assets/project-setup/prototype-preset-areas.png). |
+| Existing-project entry and empty state | Opened **From existing project**. **Select project** showed “There are no projects to copy from yet.” [Empty source picker](../../assets/project-setup/prototype-source-empty.png). Later steps were code-traced only. |
 
-Last verified in prod: 2026-12-15 by Devin (list and menu only).
+Last verified in prod: 2026-12-16 UTC by Devin (list, menu, and unsaved wizard steps only).
 
-Self-check: opened **Project prototypes** and the **New prototype** menu in production and closed it without choosing an option.
+Earlier self-check (2026-12-15): opened **Project prototypes** and the **New prototype** menu and closed it without choosing an option. On 2026-12-16, opened all three wizard paths, canceled or discarded each, and signed out. No data was saved or created. Screenshots are cropped to the page, wizard, or dialog to exclude unrelated account chrome; no controls in the captured surfaces were altered.
 
-[NEEDS VERIFICATION: the earlier test workspace could not create a source project. Confirm all three setup paths, save and reopen, cross-project reuse, and role and plan variants. Recheck the existing menu screenshot and capture fresh screenshots of the later steps.]
+[NEEDS VERIFICATION: in a workspace with an eligible source project, walk and capture its scope and review steps. Confirm save from each starting point, reopen, cross-project reuse, and role and plan variants.]
 
 Human-edited sections: None.
 
