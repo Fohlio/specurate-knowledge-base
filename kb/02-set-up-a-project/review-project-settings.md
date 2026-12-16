@@ -10,9 +10,9 @@ plans: ["[NEEDS VERIFICATION: plan tiers for each settings section]"]
 roles: [Members with project access (view), Specifications Edit and a writable project (edit Project info)]
 status: In Review
 last_verified: null
-related: [project-setup-hotel-renovation-spaces, project-setup-add-a-location, project-setup-manage-project-fields, project-setup-give-a-team-project-access]
+related: [project-setup-hotel-renovation-spaces, project-setup-add-a-location, project-setup-manage-project-fields, project-setup-give-a-team-project-access, specifications-project-specifications-overview]
 prev: project-setup-start-a-project-prototype
-next: specifications-find-products-and-materials-in-catalog
+next: specifications-project-specifications-overview
 tags: [Owner (leaders), project-settings, areas, user-access, billing-and-tax, project-setup]
 faq:
   - q: Where do I change a project's location?
@@ -92,7 +92,7 @@ Open **Add**, then **Add Areas** on the **Areas** tab when you've set up a hiera
 - Use-case guide: [Set up the spaces for a hotel renovation](set-up-the-spaces-for-a-hotel-renovation.md).
 - [Set up a project](README.md)
 - [Give a team access to projects by region or location](give-a-team-project-access.md)
-- [Find products and materials in Catalog](../03-build-specifications/find-products-and-materials-in-catalog.md)
+- [Project Specifications: what they are and when to use them](../03-build-specifications/project-specifications-what-they-are-and-when-to-use-them.md)
 
 ## Video
 

@@ -10,7 +10,7 @@ plans: ["[NEEDS VERIFICATION: availability by plan]"]
 roles: [Project members with access to Specifications]
 status: In Review
 last_verified: null
-related: [review-request-internal-approval]
+related: [review-request-internal-approval, specifications-assign-item-quantities-by-area]
 prev: specifications-assign-item-quantities-by-area
 next: review-request-internal-approval
 tags: [comments, specifications, discussion]
@@ -100,6 +100,7 @@ The person who started it or a workspace admin.
 
 ## Related articles
 
+- Previous: [Assign item quantities by area](../03-build-specifications/assign-item-quantities-by-area.md).
 - Next: [Request internal approval for specification items](request-internal-approval.md).
 
 ## Video
