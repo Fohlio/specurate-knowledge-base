@@ -2,7 +2,7 @@
 id: specifications-add-an-item-to-a-project
 slug: add-an-item-to-a-project
 title: Add a new item to a project specification
-meta_description: Start a new specification item from the Add menu in your SpeCurate project.
+meta_description: Create a specification item for a custom piece or another selection that isn't in your workspace's Catalog.
 module: Specifications & Catalog
 stage: 03-build-specifications
 order: 30
@@ -10,10 +10,10 @@ plans: ["[NEEDS VERIFICATION: availability by plan tier was not assessed]"]
 roles: ["[NEEDS VERIFICATION: project and workspace access requirements have not been exercised in production]"]
 status: In Review
 last_verified: null
-related: [specifications-create-a-collection, specifications-edit-a-project-item]
+related: [specifications-edit-a-project-item, specifications-assign-item-quantities-by-area]
 prev: specifications-create-a-collection
 next: specifications-edit-a-project-item
-tags: [specifications, project items, create]
+tags: [specifications, project items, create, designers]
 faq:
   - q: Where do I start a new project item?
     a: Open Specifications and select Add, then Add new item.
@@ -31,77 +31,75 @@ faq:
 
 ## Summary
 
-Use **Add new item** in **Specifications** when you need to specify something new for a project, such as a custom reception desk. If the item already exists in your workspace's Catalog, [add it from Catalog](add-a-catalog-item-to-a-project.md) instead of entering it again.
+Create an item from scratch when you need to specify something that isn't in your workspace's Catalog. Save it to the project's **Specifications** sheet so you can return to its details and quantities.
+
+### Why/when
+
+Start a new item for a custom piece, such as a reception desk made for a hotel lobby. If the selection already exists in Catalog, [add it from there](add-a-catalog-item-to-a-project.md) instead.
 
 ## Before you start
 
-[NEEDS VERIFICATION: These steps are drawn from deployed code. The production walkthrough and screenshots are pending.]
+Open the project you want to specify. Have an item name and a category in mind.
 
-Open the project you want to specify. You need access to edit its specifications.
+- Article type: How-to
+- Persona: Designers
+- Plan: [NEEDS VERIFICATION: which plan tiers include Specifications edit access.]
+- Role: You need permission to edit the project's specifications. [NEEDS VERIFICATION: production role and access combinations.]
 
-### What to have ready
-
-In the item sheet, the name identifies the item on the project. **Category** and **Product type** classify it. When you choose a classification, the sheet loads the fields that apply to it, so the details you see can change. If **Description** and **Link** are shown, use the description for written requirements and the link for a relevant reference, such as a manufacturer's product page.
-
-### When to use this
-
-- Create a new item for a custom piece, such as a reception desk that will be made for this hotel.
-- Start an item when you know what the project needs but are still working out the details, such as a guestroom mirror whose dimensions aren't final.
-- If the exact selection is already in **Catalog**, [add it from Catalog](add-a-catalog-item-to-a-project.md). If it's already on this project's sheet, [edit the existing item](edit-a-project-item.md).
+[NEEDS VERIFICATION: The steps are traced to deployed code. A production save and screenshots are pending.]
 
 ## Steps
 
-1. Open **Specifications** in the project.
-2. Open **Add**, then select **Add new item**.
-3. Enter the item name in the item sheet.
-4. Choose the item's category or product type.
-5. Select **Create item**.
+1. Open the project sheet: select **Specifications**.
+2. Find the item actions: open **Add**.
+3. Start a blank item: select **Add new item**.
+4. Identify the item: enter a **Product name**, such as “Lobby reception desk – custom.”
+5. Classify the item: choose its **Category** or select a **Product type** that sets the category. The classification determines which fields are shown.
+6. Save the item: select **Create item**.
 
 ## Expected result
 
-Look for the new item by name in the same project's **Specifications** sheet. From there, you can [update the item's details](edit-a-project-item.md) or [assign quantities by area](assign-item-quantities-by-area.md).
-
-### Example: Specify a custom reception desk
-
-For a hotel renovation, add “Lobby reception desk – custom” as a new item and choose the category or product type that fits the desk. Check that the row appears in the project's sheet before you move on to detailing the finish. Use enough detail in the name to distinguish it from desks elsewhere in the project; leave the full design requirements for the specification itself.
+The new item appears in the same project's **Specifications** sheet.
 
 ### Tips
 
-- Search the project's sheet before creating an item to avoid creating a second row for the same selection.
-- Pick the classification before filling out optional details so you can see which fields apply.
-- Give similar items names that highlight their differences, such as “Reception desk – main lobby” and “Reception desk – spa.”
-- Keep details that are still under discussion out of the final requirement wording. Record what the team has agreed to, then return to the item as decisions change.
-
-### What's next
-
-[Open the new item to fill out or revise its Specs](edit-a-project-item.md). When you know where it goes, [assign its quantities by area](assign-item-quantities-by-area.md).
+- Use a name that distinguishes the item from similar selections elsewhere in the project.
+- If **Description** or **Link** is shown, use the description for written requirements and the link for a reference, such as a manufacturer's page.
 
 ## Troubleshooting
 
-- If you see **Name is required**, enter the item's name. If you see **Category is required**, choose a category before trying again.
-- If you don't see **Add** or can't select **Add new item**, check that you're in the right project and have access to edit its specifications.
+- If you see **Name is required**, enter a **Product name**.
+- If you see **Category is required**, choose a **Category** before trying again.
+- If **Add** is missing, check that you're in the intended project and have permission to edit its specifications.
 
 ## FAQ
 
-**Where do I start a new project item?**\
-Open Specifications and select Add, then Add new item.
+### Where do I start a new project item?
 
-**Is this the same as selecting an existing product?**\
-No. To pick an existing product, use Add from catalog instead.
+Open **Specifications** and select **Add**, then **Add new item**.
 
-**Where do I look for the new item?**\
-Look in the Specifications sheet for the same project.
+### Is this the same as selecting an existing product?
 
-**Why do the visible fields change after I choose a category?**\
+No. To pick an existing product, use **Add from catalog** instead.
+
+### Where do I look for the new item?
+
+Look in the **Specifications** sheet for the same project.
+
+### Why do the visible fields change after I choose a category?
+
 The item sheet loads the fields for the classification you selected.
 
-**Do I need to finish the description before I create the item?**\
+### Do I need to finish the description before I create the item?
+
 No. You can create the item with the required details and update its description later.
 
 ## Related articles
 
-- [Create a draft collection](create-a-collection.md)
-- [Edit a project specification item](edit-a-project-item.md)
+- Feature overview: [Project Specifications: what they are and when to use them](project-specifications-what-they-are-and-when-to-use-them.md).
+- Use-case guide: [Reuse a finish in a new room specification](reuse-a-finish-in-a-new-room-specification.md) if you're deciding whether to reuse an existing selection.
+- [Edit the item](edit-a-project-item.md) to fill in details, or to revise an item already on the sheet.
+- [Assign quantities by area](assign-item-quantities-by-area.md) once you know where the item goes.
 
 ## Video
 
@@ -115,6 +113,8 @@ Video needed
 - [NEEDS VERIFICATION: Confirm the project entry and rendered Add menu, the actual blank-item form and required category/type, save a new sample item, and take screenshots of the menu, form, and resulting row.]
 - Expanded workflow: the deployed Add menu linked above uses the [English label for Add new item](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/collections.json#L23-L29) and gates the action on availability. The existing item-sheet and creation evidence supports the creation steps, and [item draft validation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/api/useItemMagicFillDraft.ts#L434-L444) uses the existing project-item labels for missing name and category. The reception desk is an illustrative project item.
 - Field guidance: the deployed [new-item Specs adapter](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/useNewProjectItemSidePanelAdapter.tsx#L557-L605) resolves classification-specific fields and controls Description and Link visibility. [English field labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/project-items.json#L459-L466) identify the controls; draft validation linked above requires name and classification rather than completed description text.
+
+- Rewrite capability check: the deployed [project toolbar](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/specifications/SpecificationsSheet.tsx#L5836-L5849) hides add actions on read-only sheets. The deployed creation controller above requires Specifications access. The [blank-item button](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/useNewProjectItemSidePanelAdapter.tsx#L755-L764) invokes the draft save; the [field copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/project-items.json#L458-L466) supplies Product name, Category, and Product type.
 
 Last verified in production (UTC): Not yet verified.\
 Human-edited sections: None.
