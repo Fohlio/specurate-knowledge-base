@@ -1,0 +1,14 @@
+# Proposed SpeCurate value propositions
+
+**Status: Proposed – awaiting approval**
+
+No approved SpeCurate positioning or messaging document was found in this repository. These are proposed Help Center themes, not approved copy. Before using them in articles, obtain human approval and verify the workflow, plan, and roles in production. The evidence below distinguishes deployed behavior from what the KB team has exercised in production.
+
+| Proposed value proposition | Evidence and scope |
+| --- | --- |
+| **Start with products and materials you already have.** Add existing Catalog items to a project's specification when you're reusing a product or finish, instead of entering the item from scratch. | [Catalog navigation and empty states were observed](03-build-specifications/find-products-and-materials-in-catalog.md#evidence-log). [Add from Catalog](03-build-specifications/add-a-catalog-item-to-a-project.md#evidence-log) traces the deployed picker and selection handler. [NEEDS VERIFICATION: add an eligible Catalog item and confirm the resulting specification row, plan, and role.] This does not claim that later edits sync back to Catalog. |
+| **Ask clients to decide on specific items.** Send selected specification items for client review so an invited recipient can respond to the items in that version of the proposal. | The [sender](04-review-and-share/send-client-review.md#evidence-log) and [recipient](04-review-and-share/respond-to-client-review.md#evidence-log) Evidence Logs trace the deployed composer and response flow. [NEEDS VERIFICATION: send a review and submit responses as a test recipient; confirm plan and roles.] This is Client review, not a collection or a view-only report link. |
+| **See where your selections differ from the budget.** Compare the project budget with specified costs and planned purchasing so you can see which groups to review. | The [Budget Analysis Evidence Log](05-budget-and-purchase/review-budget-analysis.md#evidence-log) traces the deployed overview and comparison logic. [NEEDS VERIFICATION: compare figures in a populated project with Budget Analysis enabled; confirm plan and roles.] A released baseline does not freeze live specification or purchasing figures. |
+| **Give approved specs a starting point for purchasing.** Use the remaining quantities on approved specification items to prepare draft purchase orders grouped by supplier. | The [draft purchase order Evidence Log](05-budget-and-purchase/create-draft-purchase-orders.md#evidence-log) records the observed workspace list and traces the deployed draft dialog and controller. [NEEDS VERIFICATION: select approved items and create drafts in a populated project; confirm plan and roles.] Creating a draft is not issuing or sending an order. |
+
+Approval requested: confirm these themes or point to the approved positioning and messaging source that should replace them.
