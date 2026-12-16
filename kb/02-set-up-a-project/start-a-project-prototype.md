@@ -29,6 +29,16 @@ faq:
 
 A project prototype is a standard project structure you reuse across new projects. Create one under **Standards**, then choose **Prototype** in **Start from** when you create a project.
 
+### When a prototype saves time
+
+Use a prototype when you expect to repeat a layout, not just when two projects have similar names. For example, if you work on several hotel lobby renovations, you might start with areas for the reception desk, lounge, and circulation. Give the prototype a name that describes the pattern, such as *Hotel lobby renovation*, rather than naming it after one property.
+
+| Starting point | Choose it when |
+| --- | --- |
+| **Create from scratch** | You know which areas to include and don't have a suitable project or preset. |
+| **From existing project** | A previous project has a layout worth reusing. Choose the areas you want to carry over rather than copying spaces that were unique to that job. |
+| **From Fohlio preset** | You want suggested areas to review rather than a blank layout. Preset areas are based on the project sector and spec disciplines. |
+
 ## Before you start
 
 - You need Brand Standards access above View.
@@ -46,11 +56,19 @@ A project prototype is a standard project structure you reuse across new project
 
    ![Project prototypes page with the New prototype menu open: Create from scratch, From existing project, From Fohlio preset](../../assets/project-setup/prototype-new-menu.png)
 
-5. [NEEDS VERIFICATION: the prototype form and save steps. Creating a prototype was not run because project creation fails in the test workspace (see Internal notes).]
+5. Follow the setup for the starting point you chose:
+   - **Create from scratch:** Fill in **Prototype info**, select **Next**, then use **Add area** to build the **Area structure**.
+   - **From existing project:** Choose the source project, then select the areas to carry over. Select **Include project items** only if you want the items as well as the areas. Name and review the prototype before creating it.
+   - **From Fohlio preset:** Fill in **Prototype info** and select **Next**. Review the preset **Area structure** before using it.
+6. Select **Create prototype**.
+
+[NEEDS VERIFICATION: the setup and save steps were traced in deployed code but not walked in production. The test workspace could not create a source project during the previous walkthrough.]
 
 ## Expected result
 
 The prototype appears in **Project prototypes**. You can choose it under **Prototype** in **Start from** when you create a project. [NEEDS VERIFICATION: not observed in production.]
+
+Before using the prototype on several jobs, review the area names and check that the structure fits more than the job it came from. Keep details that apply to only one property in that project.
 
 ## Troubleshooting
 
@@ -90,6 +108,7 @@ Video needed.
 | **Project prototypes** page, empty state, **New prototype** menu options | Production [Project prototypes](https://app.specurate.com/standards/project-prototype) ([screenshot](../../assets/project-setup/prototype-new-menu.png)). Deployed [NewPrototypeMenu](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/standards/(brand)/project-prototype/_components/NewPrototypeMenu.tsx#L30-L60). |
 | Access requirements and their messages | Deployed [English prototype copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projectPrototypes.json#L1-L16). Code-traced only; verified with a workspace Owner. |
 | **Prototype** in **Start from** on Create project | Production Create project drawer (Stage 1 evidence). |
+| Setup paths, preset area source, scoped copy with optional items, and create label | Deployed [CreatePrototypeWizard](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/create-prototype/ui/CreatePrototypeWizard.tsx#L124-L174) and [English wizard copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projectPrototypes.json#L115-L191). Code-traced only; hotel layout is an example. |
 
 Last verified in prod: 2026-12-15 by Devin (list and menu only).
 

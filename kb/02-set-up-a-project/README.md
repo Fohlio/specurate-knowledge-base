@@ -1,6 +1,8 @@
 # Set up a project
 
-Organize the locations, teams, and standards your project needs.
+Once you know your way around SpeCurate, set up the information your team will reuse. Start with regions and locations so projects have a place. Then agree on shared project fields and tags, and decide which projects each team needs to reach.
+
+If you set up similar projects often, start with the prototype guide. If your project already exists, jump to **Review project settings** to check what is ready before you begin specifying.
 
 1. [Set up regions](set-up-regions.md) — In Review.
 2. [Add and manage locations](add-a-location.md) — In Review.

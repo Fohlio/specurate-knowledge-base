@@ -33,6 +33,14 @@ Use **Budget Analysis** to compare the same budget with what you specified and w
 
 For a meaningful comparison, set up a budget and add specification lines. You need access to **Budget Analysis**.
 
+### Pick the right comparison
+
+Use **Live draft** to see how your current budget edits compare with the project. Choose a released version when you want to measure against a fixed allowance. A released version freezes the budget side of the comparison, not the current specification or purchasing figures.
+
+**Example:** Say a released budget allows $20,000 for lighting and **Specified** shows $23,000. The current selection is $3,000 above that allowance. Look at **Planned purchasing** separately to see how the purchase plan compares with the same $20,000. You don't add the two figures together: they answer different questions about the same budget.
+
+Start in **Overview** if you're looking for which part of the project needs attention. In **Budget Analysis**, group by **Category** to find the allowance in question, then expand it to see what contributes to the difference.
+
 ## Steps
 
 1. Open your project’s **Financials** section.
@@ -80,6 +88,7 @@ Video needed
 | Claim | Source |
 | --- | --- |
 | Overview, Planning selector, and comparisons | Deployed [FinancialOverview](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/budget-analysis/ui/FinancialOverview.tsx), [BudgetAnalysisControls](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/budget-analysis/ui/BudgetAnalysisControls.tsx), [BudgetAnalysisPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/financials/budget-analysis/_components/BudgetAnalysisPage.tsx), and [BudgetAnalysisController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/budget-analysis/budget-analysis.controller.ts). |
+| Released baseline versus live comparison tracks and how to read them | Deployed [FinancialOverview](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/budget-analysis/ui/FinancialOverview.tsx) and [budget analysis service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/budget-analysis/budget-analysis.service.ts). |
 
 Last verified in prod: Not yet verified.
 

@@ -33,6 +33,12 @@ Open **Itemized Pricing** to review the estimate, cost, and sell figures for you
 
 Your project needs specification lines for the table to show values. Which estimates, costs, and sell figures you can see or edit depends on your access.
 
+### Start with the question you need to answer
+
+Use **Estimate** to review what you're planning for each specification line, **Cost** to review the supplier side, and **Sell** to review pricing on the client side. If you need to compare a whole category to its budget allowance, use [Budget Analysis](review-budget-analysis.md) instead.
+
+For example, before you review furniture pricing with your team, try **Missing cost** under **Issues**. If a chair appears there, start by checking its supplier pricing rather than treating the blank as a zero cost. When you're done, clear the filter before reviewing other lines so you don't mistake the filtered results for the full project.
+
 ## Steps
 
 1. Open your project’s **Financials** section.
@@ -79,6 +85,7 @@ Video needed
 | Claim | Source |
 | --- | --- |
 | Pricing tab, columns, pricing issue filters, and empty states | Deployed [PricingPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/financials/pricing/_components/PricingPage.tsx) and [pricing labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/pricing.json). |
+| Estimate, cost, and sell groups; reviewing gaps with the issue filter | Deployed [PricingPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/financials/pricing/_components/PricingPage.tsx) and [pricing labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/pricing.json). |
 
 Last verified in prod: Not yet verified.
 

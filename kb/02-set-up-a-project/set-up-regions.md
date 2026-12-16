@@ -29,7 +29,17 @@ faq:
 
 ## Summary
 
-Regions group your company's locations, projects, and teams. Set up your regions before you add locations. Each new location can then take its region from its address.
+Regions group your company's locations, projects, and teams. Set up regions before you add locations so you can use the address to suggest a region or choose one yourself.
+
+### When to use a region
+
+Use a region for a group of sites and a location for a specific site. For example, use **East coast** as the region and *New York office* and *Boston office* as two locations. That gives you a way to describe work across the region without losing track of the individual office or site.
+
+Decide how you want to assign each region:
+
+- **By country:** Use this when the same region covers all your work in one or more countries.
+- **By state:** Pick a single country first, then choose states when you need a more specific boundary.
+- **By hand:** Leave countries and states empty when the region represents an internal business grouping rather than an address. For example, you might use *Pilot sites* for a group of sites in different markets and choose it when adding each location.
 
 ## Before you start
 
@@ -60,6 +70,10 @@ You can also open the same list from **Projects**: select **Project fields**, th
 ## Expected result
 
 The region appears in the list with its countries and states. A region without countries shows **Manual assignment only**. New locations whose address matches the region's countries or states suggest that region. [NEEDS VERIFICATION: region suggestion from an address was not observed in production.]
+
+### Before you add locations
+
+Review the region names with whoever sets up project sites or team access. A name people recognize, such as *US Northeast*, makes it easier to pick the right region than an internal abbreviation. Add one location first and check its **Region** before entering the rest.
 
 ## Troubleshooting
 
@@ -105,6 +119,7 @@ Video needed.
 | **Add region** and **Edit region** form fields, **Choose one country to pick its states.**, **Add region**, **Save region** | Production [Add region form](../../assets/project-setup/region-add-form.png) and Edit region form on North America (opened, not saved). Deployed [RegionFormModal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-classification/ui/RegionFormModal.tsx) and [English copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L780-L840). |
 | Regions are retired, not deleted; retire and restore offer Undo; refused writes offer a retry | Deployed [RegionManagement](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-classification/ui/RegionManagement.tsx#L118-L128) and [retire handler](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-classification/ui/RegionManagement.tsx#L222-L250). Code-traced only. |
 | **Project fields** > **Corporate regions** opens the same list with the Global note | Production Project fields menu ([screenshot](../../assets/project-setup/project-fields-menu.png)) and Corporate regions drawer. Deployed [ProjectsToolbar](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/project-list/ProjectsToolbar.tsx#L445-L480) and [RegionManagementDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-classification/ui/RegionManagementDrawer.tsx). |
+| Country, state, and manual assignment choices; example region groupings | Existing production Add region form and region list above; deployed [region coverage helper](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/model/region-coverage.ts). Examples are illustrative, not production data. |
 
 Last verified in prod: 2026-12-15 by Devin (list, add form, and edit form only).
 

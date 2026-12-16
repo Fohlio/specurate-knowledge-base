@@ -31,7 +31,15 @@ Enter the supplier invoice against its purchase order and select **Submit** to r
 
 ## Before you start
 
-Have the supplier’s invoice and an issued purchase order. If the PO has **Record goods receipts** turned on, record accepted goods when they arrive.
+Have the supplier’s invoice and an issued purchase order. If the PO uses **3-way** invoice matching, record accepted goods when they arrive.
+
+### Know what the match is checking
+
+In two-way matching, SpeCurate checks what the supplier billed against what you ordered, including quantities and unit prices. Three-way matching adds a check against accepted goods. Rejected goods don't count toward that check.
+
+**Example:** You ordered 10 chairs and the supplier bills for all 10, but you've only accepted six. With three-way matching, the invoice can show **Waiting for goods** even though it agrees with the order. Check whether a [goods receipt](record-goods-receipt.md) still needs to be posted. If the other chairs haven't arrived or were rejected, don't mark them accepted just to clear the match.
+
+When the invoice is **Ready to pay**, continue with your payment process. Submitting the invoice for matching does not pay it.
 
 ## Steps
 
@@ -86,6 +94,7 @@ Video needed
 | --- | --- |
 | Workspace list, entry, and summary labels | [Production Supplier invoices](https://app.specurate.com/procurement/supplier-invoices), [capture](../../assets/budget-purchase/supplier-invoices.png), and deployed [SupplierInvoicesPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/SupplierInvoicesPage.tsx). |
 | Entry fields, submission, and match | Deployed [SupplierInvoiceSheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/SupplierInvoiceSheet.tsx), [SupplierInvoicePage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/SupplierInvoicePage.tsx), and [SupplierInvoicesController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/procurement/controllers/supplier-invoices.controller.ts). |
+| Two-way and three-way comparisons, quantity and unit-price checks, and waiting for accepted goods | Deployed [invoice match evaluator](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/procurement/services/procurement-match.evaluator.ts) and [SupplierInvoicePage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/procurement/ui/SupplierInvoicePage.tsx). |
 
 Last verified in prod: 2026-12-15 by Devin (workspace list only).
 

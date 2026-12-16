@@ -33,6 +33,14 @@ Start a **Request for quote** from the items in your project’s **Specification
 
 You need items in your project and access to requests for quote. Have the vendor addresses, quote deadline, and shipping destination ready.
 
+### Ask for a quote before you place an order
+
+Use a request for quote (RFQ) when you need pricing or other answers from vendors before deciding what to buy. An RFQ asks for information; to place an order, you'll [prepare a purchase order](create-draft-purchase-orders.md) separately.
+
+Choose the same **Quote fields** for information you want to compare, and assign each vendor only the items they can quote. For example, if two vendors both sell chairs but only one supplies tables, ask both to quote the chairs and assign the tables to that vendor only.
+
+Before sending, check **Quotes due** and **Ship to** so the vendors know when you need an answer and where the goods would go.
+
 ## Steps
 
 1. Open **Specifications** in your project.
@@ -83,6 +91,7 @@ Video needed
 | Claim | Source |
 | --- | --- |
 | RFQ board, request entry, draft fields, and send confirmation | Deployed [request labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/rfq.json), [RfqDraftEditor](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/rfq/ui/draft/RfqDraftEditor.tsx), [RfqSendModal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/rfq/ui/draft/RfqSendModal.tsx), and [RfqController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/rfq/rfq.controller.ts). |
+| Vendor-specific item assignments and using the same quote fields to ask for comparable information | Deployed [RFQ draft editor](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/rfq/ui/draft/RfqDraftEditor.tsx) and [RFQ send confirmation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/rfq/ui/draft/RfqSendModal.tsx). |
 
 Last verified in prod: Not yet verified.
 
