@@ -56,8 +56,8 @@ The current types are inferred from the articles' purpose; the existing metadata
 | [Review your workspace details](06-administer-and-integrate/review-workspace-details.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
 | [Create a sandbox](06-administer-and-integrate/create-a-sandbox.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
 | [Invite someone to your workspace](06-administer-and-integrate/invite-a-workspace-member.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
-| [Add a workspace region](06-administer-and-integrate/add-a-workspace-region.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Merge |
-| [Add a workspace location](06-administer-and-integrate/add-a-workspace-location.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Merge |
+| Add a workspace region | How-to | How-to | Owner (leaders) | Administer and integrate | Merged into [Set up regions](02-set-up-a-project/set-up-regions.md) |
+| Add a workspace location | How-to | How-to | Owner (leaders) | Administer and integrate | Merged into [Add and manage locations](02-set-up-a-project/add-a-location.md) |
 | [Review license seats](06-administer-and-integrate/review-license-seats.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
 | [Check AI credit usage](06-administer-and-integrate/check-ai-credit-usage.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
 | [Connect Autodesk to your workspace](06-administer-and-integrate/connect-autodesk.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
@@ -68,7 +68,7 @@ The current types are inferred from the articles' purpose; the existing metadata
 ### Scope and sequencing notes
 
 - Split project fields and tags into two how-tos for Owner (leaders) in Set up a project: **Manage project fields** (Lifecycle, Sector, Work type) and **Manage project tags**. The jobs and controls differ.
-- Merge **Add a workspace region** into **Set up regions** and **Add a workspace location** into **Add and manage locations**. Preserve the Stage 6 Evidence Logs and any unique guidance, including the distinction between adding a location and managing it. Coordinate both stage PRs: update navigation and inbound links before retiring duplicate URLs, with redirects if needed and approved.
+- The Stage 6 region and location drafts were consolidated into the Stage 2 articles. The surviving articles preserve the Stage 6 Evidence Logs and distinguish adding a location from managing it. Navigation and inbound links point to the surviving drafts; neither duplicate was published.
 - Turn **Navigate SpeCurate** and **Review project settings** into lookups: where to find a destination and which settings tab answers a question. Keep task instructions in linked how-tos.
 - For **Respond to a client review**, propose a designer-facing reference titled **What clients see when you send a review**. Preserve the recipient's perspective, verify it in production, and link the reference from the sender's how-to and the client-review guide. Do not imply that clients have workspace access.
 - Once approved, work one stage at a time: feature overviews and use-case guides first, then how-tos and other articles. Record evidence and open verification items per stage; do not publish or change article statuses as part of the rewrite pass.

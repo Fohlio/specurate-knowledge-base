@@ -10,9 +10,9 @@ plans: ["[NEEDS VERIFICATION: invitation options and seat behavior across plan v
 roles: [Account Owner or workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
-related: [admin-review-workspace-details, admin-add-a-workspace-region]
+related: [admin-review-workspace-details, project-setup-set-up-regions]
 prev: admin-review-workspace-details
-next: admin-add-a-workspace-region
+next: admin-review-license-seats
 tags: [workspace-settings, invitations, roles]
 faq:
   - q: "Who can send workspace invitations?"
@@ -113,7 +113,7 @@ No. Check the project access summary in the invitation confirmation separately f
 ## Related articles
 
 - [Review your workspace details](review-workspace-details.md)
-- [Add a workspace region](add-a-workspace-region.md)
+- [Set up regions](../02-set-up-a-project/set-up-regions.md)
 - [Review license seats](review-license-seats.md)
 
 ## Video

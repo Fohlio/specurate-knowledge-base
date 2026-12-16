@@ -107,7 +107,7 @@ No. Review the workspace address in General and set up project locations separat
 ## Related articles
 
 - [Invite someone to your workspace](invite-a-workspace-member.md)
-- [Add a workspace location](add-a-workspace-location.md) if you’re setting up a site to use on projects rather than checking the workspace address.
+- [Add and manage locations](../02-set-up-a-project/add-a-location.md) if you’re setting up a site to use on projects rather than checking the workspace address.
 
 ## Video
 
