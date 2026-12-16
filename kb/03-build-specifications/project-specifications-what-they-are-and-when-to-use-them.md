@@ -10,7 +10,7 @@ plans: ["[NEEDS VERIFICATION: plan tiers that include Specifications]"]
 roles: [Workspace members with Specifications and project access]
 status: In Review
 last_verified: null
-related: [specifications-catalog-overview, specifications-add-a-catalog-item-to-a-project, specifications-add-an-item-to-a-project, specifications-edit-a-project-item, specifications-assign-item-quantities-by-area]
+related: [specifications-catalog-overview, specifications-reuse-a-finish-in-a-new-room, specifications-add-a-catalog-item-to-a-project, specifications-add-an-item-to-a-project, specifications-edit-a-project-item, specifications-assign-item-quantities-by-area]
 prev: project-setup-review-project-settings
 next: specifications-catalog-overview
 tags: [Designers, specifications, feature-overview]

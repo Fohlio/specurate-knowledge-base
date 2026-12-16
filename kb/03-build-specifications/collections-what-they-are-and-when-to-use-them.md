@@ -11,14 +11,14 @@ roles: [Workspace members with Collections View or Edit]
 status: In Review
 last_verified: '2026-12-15'
 related: [specifications-create-a-collection, specifications-reuse-a-finish-in-a-new-room, specifications-find-products-and-materials-in-catalog, project-setup-prototypes-overview]
-prev: project-setup-review-project-settings
+prev: specifications-catalog-overview
 next: specifications-reuse-a-finish-in-a-new-room
 tags: [catalog, collections, brand-standards, Feature overview, Designers]
 faq:
   - q: How is a collection different from Products and Materials in Catalog?
     a: Products and Materials store individual catalog items. A collection groups items into a named standard—such as a brand or regional package—that you can draft, mark Ready to use, and release in numbered versions.
   - q: Does creating a collection make it available to projects right away?
-    a: No. A new collection starts as Draft and Not released. Mark it Ready to use and release a version before teams add it to a project.
+    a: No. A new collection starts as Draft and Not released. The project picker lists collections that are Ready to use. If a release exists, the project uses the latest released version.
   - q: When should I use a collection instead of a project prototype?
     a: Use a collection to group reusable products and finishes as a brand or regional standard in Catalog. Use a project prototype in Standards when you want a reusable area layout—and optionally a starting specification—to launch a new project.
   - q: Who can create, edit, or delete a collection?
@@ -33,9 +33,9 @@ Keep reusable brand and regional FF&E standards in one place so designers do not
 
 ### Why use collections?
 
-- Organize recurring finishes, lighting, or furniture into a named standard by **Brand**, **Region**, **Tier**, **Disciplines**, or **Area types**.
+- Organize recurring furniture, lighting, and their related finishes into a named standard. Use fields such as **Brand** or **Region** to describe its scope.
 - Work on an in-progress standard in **Draft** and **Not released** state without exposing unfinished choices to active projects.
-- Freeze a numbered version with **Release** so projects can add a known snapshot and your team can compare versions later. [NEEDS VERIFICATION: adding items, marking **Ready to use**, and releasing a version have not been exercised in production.]
+- Use **Release** to save a numbered snapshot. A project uses the latest released version when one exists. [NEEDS VERIFICATION: adding items, marking a collection ready, and releasing a version have not been exercised in production.]
 
 ### When to use a collection—and when not to
 
@@ -43,12 +43,12 @@ Keep reusable brand and regional FF&E standards in one place so designers do not
 | --- | --- |
 | Group a reusable brand or regional product package across projects | **Catalog** → **Collections** |
 | Reuse a single product or finish in one project | **Catalog** → **Products** or **Materials**, then **Add from catalog** |
-| Specify a one-off custom fixture for a single renovation | The project's **Specifications** sheet (**Add new**) |
+| Specify a one-off custom fixture for a single renovation | The project's **Specifications** sheet (**Add** → **Add new item**) |
 | Reuse a full room-and-floor area layout to launch future jobs | **Standards** → **Project prototypes** |
 
 ## Before you start
 
-Viewing collections requires **Collections** View, and creating or updating a collection requires **Collections** Edit. Adding a new product to a collection also requires **Catalog** Edit, while picking an existing item with **Add from catalog** does not create a new Catalog record. Permanently deleting a collection requires a workspace Owner or Admin.
+Viewing collections requires **Collections** View; creating or updating a collection requires **Collections** Edit. Adding a new product also requires **Catalog** Edit. Picking an existing product with **Add from catalog** does not create a new Catalog record. Permanently deleting a collection requires **Collections** Edit and a workspace Owner or Admin.
 
 - Article type: Feature overview
 - Persona: Designers
@@ -71,7 +71,9 @@ A new collection opens with **Draft** and **Not released** beside its name, conf
 
 ![A newly created collection marked Draft and Not released](../../assets/specifications/collection-draft.png)
 
-Once a collection is filled with items, marked **Ready to use**, and released as a version, teams with access can add it from a project's **Specifications** sheet via **Add** → **Add a collection**. [NEEDS VERIFICATION: adding items, marking **Ready to use**, releasing a version, and applying a collection to a project have not been exercised in production.]
+On a writable project, members with **Collections** View or Edit and **Specifications** Edit can open **Add** → **Add a collection**. The picker lists collections that are **Ready to use**. SpeCurate uses the latest released version if one exists, or the current collection if it has never been released.
+
+[NEEDS VERIFICATION: exercise project use with both unreleased and released ready collections in production.]
 
 ## Troubleshooting
 
@@ -80,7 +82,7 @@ Check your workspace, permissions, and collection state if an action is unavaila
 - If you don't see **New collection** or editing controls, confirm you are in the intended workspace and ask an Owner or Admin to check your **Collections** Edit access.
 - If **Add new item** is disabled inside a collection, you need **Catalog** Edit in addition to **Collections** Edit. Use **Add from catalog** to pick an existing item, or ask an Owner or Admin for **Catalog** Edit.
 - If a collection is marked **Locked**, it is read-only until unlocked. Unlock it before editing, marking **Ready to use**, or releasing a version.
-- If a draft collection cannot be added to a project, mark it **Ready to use** and release a version first. [NEEDS VERIFICATION: confirm locked and draft-application states in production.]
+- If a draft doesn't appear in the project picker, it needs to be **Ready to use**. If you've already released it and want projects to use more recent edits, release a new version. [NEEDS VERIFICATION: confirm locked and draft-application states in production.]
 
 ## FAQ
 
@@ -92,7 +94,7 @@ Collections group reusable FF&E standards in **Catalog** with separate draft, re
 
 ### Does creating a collection make it available to projects right away?
 
-No. A new collection starts as **Draft** and **Not released**. Mark it **Ready to use** and release a version before teams add it to a project.
+No. A new collection starts as **Draft** and **Not released**. The project picker lists collections that are **Ready to use**. If a release exists, the project uses the latest released version.
 
 ### When should I use a collection instead of a project prototype?
 
@@ -116,6 +118,8 @@ Video needed
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+Independent capability check: the [project picker](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/collection-application/ui/CollectionApplicationDrawer.tsx#L355-L374) filters for ready collections. The [apply service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/collection-applications/collection-applications.service.ts#L164-L182) requires Collections View; the [apply route](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/collection-applications/collection-applications.controller.ts#L77-L98) requires Specifications Edit. The [release reader](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/catalog/releases/catalog-release-read.service.ts#L82-L114) uses the current collection when no release exists and the latest snapshot otherwise.
 
 | Claim | Source |
 | --- | --- |

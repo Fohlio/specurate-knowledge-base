@@ -7,10 +7,10 @@ module: Specifications & Catalog
 stage: 03-build-specifications
 order: 4
 plans: ["[NEEDS VERIFICATION: plan tiers with Catalog and project Specifications Edit]"]
-roles: [Workspace members with Catalog View and project Specifications Edit]
+roles: [Workspace members with Catalog View or Edit and Specifications Edit on a writable project]
 status: In Review
 last_verified: null
-related: [specifications-find-products-and-materials-in-catalog, specifications-add-a-catalog-item-to-a-project, specifications-edit-a-project-item, specifications-assign-item-quantities-by-area, specifications-collections-overview]
+related: [specifications-project-specifications-overview, specifications-catalog-overview, specifications-find-products-and-materials-in-catalog, specifications-add-a-catalog-item-to-a-project, specifications-edit-a-project-item, specifications-assign-item-quantities-by-area, specifications-collections-overview, review-discuss-specification-items]
 prev: specifications-collections-overview
 next: specifications-find-products-and-materials-in-catalog
 tags: [catalog, materials, specifications, areas, Use-case guide, Designers]
@@ -20,7 +20,7 @@ faq:
   - q: Should I look for a carpet or upholstery finish under Products or Materials?
     a: Look under Materials. Products and Materials are separate lists in both Catalog and the Add from catalog picker, and searching Products does not search Materials.
   - q: If I edit the finish on my project's Specifications sheet, does it update Catalog?
-    a: Do not assume project edits sync back to Catalog. Adding from Catalog starts your project row from the existing Catalog item, and project-sheet edits apply to that project's specification.
+    a: Not automatically. Editing Description on the project row changes that project's specification, not the Catalog entry.
   - q: Why is my Project total larger than the number I entered for a guest room?
     a: A repeated area or parent area can multiply the entered quantity in Quantity matrix. Check the area's multiplier before changing your entry.
 ---
@@ -29,7 +29,7 @@ faq:
 
 ## Summary
 
-Reuse an approved finish from your workspace's **Catalog** in a new room's specification instead of entering its details from scratch. Find the finish in **Materials**, add it to the project's **Specifications** sheet with **Add from catalog**, and assign its quantities by area in **Quantity matrix**.
+Reuse an existing finish from your workspace's **Catalog** in a new room's specification instead of entering its details from scratch. Find the material in **Materials**, select its finish with **Add from catalog**, and assign its quantities by area in **Quantity matrix**.
 
 ### Why reuse a Catalog finish?
 
@@ -54,7 +54,7 @@ Make sure the finish exists in your workspace's **Catalog** under **Materials**,
 
 - Article type: Use-case guide
 - Persona: Designers
-- Role: Workspace members with **Catalog** View and project **Specifications** Edit. [NEEDS VERIFICATION: confirm role and license variants in production.]
+- Role: Workspace members with **Catalog** View or Edit and **Specifications** Edit on a writable project. [NEEDS VERIFICATION: confirm role and license variants in production.]
 - Plans: [NEEDS VERIFICATION: confirm plan tiers with Catalog and project Specifications Edit.]
 - Time to complete: [NEEDS VERIFICATION: time the workflow once walked in a populated production workspace.]
 
@@ -67,9 +67,10 @@ Confirm the finish in **Catalog**, bring it into the project's **Specifications*
    ![The Materials tab and its Search materials box](../../assets/specifications/catalog-materials.png)
 
 2. Open the Catalog picker from your project: in the target project's **Specifications** sheet, select **Add**, then choose **Add from catalog**. See [Add a Catalog item to a project specification](add-a-catalog-item-to-a-project.md).
-3. Select the finish and bring it in: switch to the **Materials** tab in the picker, open the row to preview its details, select it, and confirm with **Add 1 item** (or the **Add** button showing your selected count).
-4. Review the project row: locate the added finish on the **Specifications** sheet and [edit its **Specs**](edit-a-project-item.md) if the new room needs project-specific details.
-5. Assign quantities by room: open **Quantity matrix**, select the editable cell where the finish meets each room area (not a **Total** or **Project total** cell), enter the quantity, and press Enter. See [Assign item quantities by area](assign-item-quantities-by-area.md).
+3. Choose the finish: in the picker's **Materials** tab, expand the material row and select the specific finish. Selecting only the material uses its base entry.
+4. Add the finish: confirm with **Add 1 item** (or the button showing your selected count).
+5. Review the project row: locate the added finish on the **Specifications** sheet and [edit its **Specs**](edit-a-project-item.md) if the new room needs project-specific details.
+6. Assign quantities by room: open **Quantity matrix**, select the editable cell where the finish meets each room area (not a **Total** or **Project total** cell), enter the quantity, and press Enter. See [Assign item quantities by area](assign-item-quantities-by-area.md).
 
 ### Tips from the team
 
@@ -95,7 +96,7 @@ The reused finish appears as a row on the project's **Specifications** sheet, an
 Use the symptom below to recover if the finish does not appear or a quantity will not save.
 
 - **No materials yet** or no matching finish: confirm you are in the intended workspace and on the **Materials** tab rather than **Products**, then clear filters. If the finish is not in **Catalog**, [add a new item to the project specification](add-an-item-to-a-project.md) instead.
-- **All catalog items are already in this project**: the finish may already be on the sheet. Check the project's **Specifications** sheet before trying to add it again.
+- If the finish is already on the project's **Specifications** sheet, enter the new room's count against that row unless you need a separate spec line. Adding the same selection again creates a separate line.
 - **No items yet** or missing room columns in **Quantity matrix**: switch to **Standard view** to add the finish first, or [set up the project's spaces](../02-set-up-a-project/set-up-the-spaces-for-a-hotel-renovation.md) before allocating quantities.
 - **Enter 0 or more.**: enter a nonnegative number in an editable item-and-area cell rather than a **Total** or **Project total** cell.
 
@@ -113,7 +114,7 @@ Look under **Materials**. **Products** and **Materials** are separate lists in b
 
 ### If I edit the finish on my project's Specifications sheet, does it update Catalog?
 
-Do not assume project edits sync back to **Catalog**. Adding from **Catalog** starts your project row from the existing Catalog item, and project-sheet edits apply to that project's specification.
+Not automatically. Editing **Description** on the project row changes that project's specification, not the Catalog entry.
 
 ### Why is my Project total larger than the number I entered for a guest room?
 
@@ -121,9 +122,10 @@ A repeated area or parent area can multiply the entered quantity in **Quantity m
 
 ## Related articles
 
-Once your room finishes and totals match the room schedule, move on to [Review and share](../04-review-and-share/) to prepare the specification for internal or client review.
+Once your room finishes and totals match the room schedule, [discuss a specification item](../04-review-and-share/discuss-specification-items.md) if you need feedback from a teammate.
 
 - Step-by-step how-tos: [Find products and materials in Catalog](find-products-and-materials-in-catalog.md) · [Add a Catalog item to a project specification](add-a-catalog-item-to-a-project.md) · [Assign item quantities by area](assign-item-quantities-by-area.md).
+- Parent guides: [Project Specifications](project-specifications-what-they-are-and-when-to-use-them.md) · [Catalog](catalog-what-it-is-and-when-to-use-it.md).
 - Reusable multi-item standards: [Collections: what they are and when to use them](collections-what-they-are-and-when-to-use-them.md).
 
 ## Video
@@ -134,10 +136,12 @@ Video needed
 
 ### Evidence Log
 
+Independent capability check: see the [Catalog add Evidence Log](add-a-catalog-item-to-a-project.md#evidence-log) for explicit finish selection, base-material fallback, and repeat adds creating separate project lines. A project-field [patch](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/items/project-items.controller.ts#L306-L365) is separate from the explicit [push to Catalog](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/items/project-items.controller.ts#L466-L499).
+
 | Claim | Source |
 | --- | --- |
 | **Catalog** → **Materials** tab, **Search materials...** input, **No materials yet** empty state, and separate **Products** / **Materials** lists and filters | Observed in [production](https://app.specurate.com/catalog) on 2026-12-15 (see [find-products-and-materials-in-catalog Evidence Log](find-products-and-materials-in-catalog.md#evidence-log)). Screenshot: [Materials tab](../../assets/specifications/catalog-materials.png). Deployed [CatalogPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/catalog/_components/CatalogPage.tsx#L439-L509) and [English Catalog labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/catalog.json#L201-L211). |
-| **Specifications** → **Add** → **Add from catalog** picker with **Products** and **Materials** tabs, row preview vs. selection, **Add 1 item**, and **All catalog items are already in this project** | Deployed [specifications-toolbar-actions](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/specifications-toolbar-actions.tsx#L266-L275), [AddFromCatalogPicker](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/add-from-catalog-picker/AddFromCatalogPicker.tsx#L244-L255), [CatalogPickerSheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/catalog-picker/ui/CatalogPickerSheet.tsx#L850-L882), and [English project-items labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/project-items.json#L124-L135). Code-traced; not yet walked in production. |
+| **Specifications** → **Add** → **Add from catalog** picker with **Products** and **Materials** tabs, material finish selection, and **Add 1 item** | Deployed [Specifications toolbar](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/specifications-toolbar-actions.tsx#L266-L275), [picker label wiring](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/add-from-catalog-picker/AddFromCatalogPicker.tsx#L252-L260), and [picker confirmation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/catalog-picker/ui/CatalogPickerSheet.tsx#L675-L710). Code-traced; not yet walked in production. |
 | **Quantity matrix** editable cells, Enter to commit, **Total**, **Project total**, repeated-area multipliers, **No items yet**, **Standard view**, and **Enter 0 or more.** | See [assign-item-quantities-by-area Evidence Log](assign-item-quantities-by-area.md#evidence-log). Deployed [SpecificationsQuantityMatrix](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/specifications/SpecificationsQuantityMatrix.tsx), [allocation-quantity-cell-editor](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/project-area-allocation-matrix/ui/allocation-quantity-cell-editor.tsx), and [English areas labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/areas.json#L51-L76). Code-traced; not yet walked in production. |
 | Value framing ("Start with products and materials you already have", without claiming edits sync back to Catalog) | Grounded in [kb/value-props.md](../value-props.md). |
 

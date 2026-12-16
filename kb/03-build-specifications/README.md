@@ -11,19 +11,19 @@ Turn your selections into an FF&E specification that tells the project team what
 | [Collections: what they are and when to use them](collections-what-they-are-and-when-to-use-them.md) | Feature overview | Designers | In Review |
 | [Reuse a finish in a new room specification](reuse-a-finish-in-a-new-room-specification.md) | Use-case guide | Designers | In Review |
 
-## Tasks and reference
+## Tasks
 
 | Article | Type | Persona | Status |
 | --- | --- | --- | --- |
 | [Find products and materials in Catalog](find-products-and-materials-in-catalog.md) | How-to | Designers | In Review |
+| [Create a draft collection](create-a-collection.md) | How-to | Designers | In Review |
 | [Add a Catalog item to a project specification](add-a-catalog-item-to-a-project.md) | How-to | Designers | In Review |
 | [Add a new item to a project specification](add-an-item-to-a-project.md) | How-to | Designers | In Review |
 | [Edit a project specification item](edit-a-project-item.md) | How-to | Designers | In Review |
 | [Assign item quantities by area](assign-item-quantities-by-area.md) | How-to | Designers | In Review |
-| [Create a draft collection](create-a-collection.md) | How-to | Designers | In Review |
 
-All articles in this stage are **In Review**. Production walkthroughs are pending for adding, editing, and assigning quantities to project items.
+All articles in this stage are **In Review**. Production evidence covers Catalog navigation and draft collection creation. Populated Catalog search, collection release and reuse, project item changes, and saved quantities still need production walkthroughs.
 
-Previous: [Set up a project](../02-set-up-a-project/). Next: [Review and share](../04-review-and-share/).
+Previous: [Review project settings](../02-set-up-a-project/review-project-settings.md). Next: [Discuss an item in Specifications](../04-review-and-share/discuss-specification-items.md).
 
 [Journey map](../../README.md)

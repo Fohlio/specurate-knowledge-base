@@ -7,11 +7,11 @@ module: Specifications & Catalog
 stage: 03-build-specifications
 order: 60
 plans: ["[NEEDS VERIFICATION: availability by plan tier was not assessed]"]
-roles: [Project members with Specifications edit access]
+roles: [Workspace members with Specifications Edit on a writable project]
 status: In Review
 last_verified: null
-related: [specifications-add-a-catalog-item-to-a-project, review-discuss-specification-items]
-prev: specifications-add-a-catalog-item-to-a-project
+related: [specifications-project-specifications-overview, specifications-reuse-a-finish-in-a-new-room, review-discuss-specification-items]
+prev: specifications-edit-a-project-item
 next: review-discuss-specification-items
 tags: [specifications, quantity matrix, allocations, areas]
 faq:
@@ -39,7 +39,7 @@ Use the same item for different counts in different rooms, such as four lounge c
 
 ## Before you start
 
-You need edit access to **Specifications**, an existing [project item](add-an-item-to-a-project.md), and a project area for the count.
+You need **Specifications** Edit on a writable project, an existing [project item](add-an-item-to-a-project.md), and a project area for the count.
 
 - Article type: How-to
 - Persona: Designers
@@ -59,13 +59,13 @@ You need edit access to **Specifications**, an existing [project item](add-an-it
 
 The area cell shows the saved count, and **Project total** shows the calculated quantity for the item. Teammates with project **Specifications** access can check both in **Quantity matrix**.
 
-For the lounge chair, **Project total** is 6 if the lobby and reading room are the only areas with a count and no multiplier changes either count.
+For the lounge chair, **Project total** is 6 if those are the only counts, no quantity is unassigned, and no multiplier changes either count.
 
 ### Tips and variations
 
 - For eight identical guestrooms with two lamps each, enter 2 in the area with multiplier 8. It contributes 16 lamps if no parent multiplier applies. Don't enter 16 and multiply twice.
 - Use **Throughout** for the parent area itself, not for the rooms inside it. **Total** includes both the parent and the areas inside it.
-- If the total doesn't match your room schedule, check for quantities in other areas and multipliers on the areas or their parents before changing a count.
+- If the total doesn't match your room schedule, check **Unassigned**, other areas, and multipliers on those areas or their parents before changing a count.
 
 ## Troubleshooting
 
@@ -98,6 +98,7 @@ A repeated area or parent area can multiply the entered quantity.
 
 ## Related articles
 
+- [Project Specifications overview](project-specifications-what-they-are-and-when-to-use-them.md) and [Reuse a finish in a new room specification](reuse-a-finish-in-a-new-room-specification.md) show how adding selections and assigning quantities fit together.
 - [Discuss an item in Specifications](../04-review-and-share/discuss-specification-items.md) if a count needs a teammate's input.
 - [Add a Catalog item to a project specification](add-a-catalog-item-to-a-project.md)
 
@@ -108,6 +109,8 @@ Video needed.
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+- Independent capability check: the [project total breakdown](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/project-area-allocation-matrix/ui/allocation-tooltip-model.ts#L338-L360) includes any unassigned quantity. The [allocation service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-areas/allocations/project-area-allocations.service.ts#L344-L367) checks the saved project area structure before writing.
 
 - NEW. Deployed [SpecificationsQuantityMatrix](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/specifications/SpecificationsQuantityMatrix.tsx), [quantity cell editor](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/project-area-allocation-matrix/ui/allocation-quantity-cell-editor.tsx), [matrix labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/areas.json), and [project area allocations controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-areas/allocations/project-area-allocations.controller.ts).
 - [NEEDS VERIFICATION: Confirm the matrix entry control, eligible project area and cell, commit a sample quantity, reload to prove persistence, and capture matrix entry, edit, and updated project total.]
@@ -125,6 +128,5 @@ Self-check: traced the matrix entry point, editable cells, validation, and alloc
 
 [NEEDS VERIFICATION: check plan tiers and confirm production access with an editor and a viewer.]
 
-[NEEDS VERIFICATION: link the Stage 3 parent use-case guide, “Reuse a finish in a new room specification,” and “Project Specifications: what they are and when to use them” after consolidation.]
 
 Human-edited sections: None.

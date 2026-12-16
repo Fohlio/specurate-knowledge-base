@@ -7,11 +7,11 @@ module: Specifications & Catalog
 stage: 03-build-specifications
 order: 10
 plans: ["[NEEDS VERIFICATION: Catalog availability across all plan tiers was not assessed]"]
-roles: ["[NEEDS VERIFICATION: Catalog access across workspace roles was not assessed]"]
+roles: [Workspace members with Catalog View or Edit]
 status: In Review
 last_verified: '2026-12-15'
-related: [specifications-add-a-catalog-item-to-a-project, specifications-add-an-item-to-a-project]
-prev: project-setup-review-project-settings
+related: [specifications-catalog-overview, specifications-reuse-a-finish-in-a-new-room, specifications-add-a-catalog-item-to-a-project, specifications-add-an-item-to-a-project]
+prev: specifications-reuse-a-finish-in-a-new-room
 next: specifications-create-a-collection
 tags: [catalog, products, materials, search, designers]
 faq:
@@ -44,21 +44,21 @@ Sign in to the workspace whose catalog you want to browse.
 - Article type: How-to
 - Persona: Designers
 - Plan: [NEEDS VERIFICATION: which plan tiers include Catalog access.]
-- Role: You need access to browse **Catalog**. [NEEDS VERIFICATION: which workspace roles can browse Catalog.]
+- Role: You need **Catalog** View or Edit. [NEEDS VERIFICATION: confirm access and empty states with a View-only member in production.]
 
 ## Steps
 
 ### Find a product
 
 1. Find the workspace library: open **Catalog** in the sidebar.
-2. Open the product list: select **Product catalog**.
+2. Open the product list: select **Product catalog** in the sidebar or the **Products** tab in **Catalog**.
 3. Look up the product: enter a term in **Search products...**.
 
    ![The Products tab and its Search products box](../../assets/specifications/catalog-products.png)
 
 ### Find a material
 
-1. Open the material list: select **Materials** in **Catalog**.
+1. Open the material list: select **Material catalog** in the sidebar or the **Materials** tab in **Catalog**.
 2. Look up the finish: enter a term in **Search materials...**.
 
    ![The Materials tab and its Search materials box](../../assets/specifications/catalog-materials.png)
@@ -74,7 +74,7 @@ The selected tab shows its own search results. Browsing doesn't add anything to 
 
 ## Troubleshooting
 
-- If you see **No products yet** or **No materials yet**, check that you're in the intended workspace and on the right tab.
+- If the catalog is empty, check the workspace and tab. With edit access, the message is **No products yet** or **No materials yet**. With View-only access, it's **No products in the catalog** or **No materials in the catalog**.
 - If the search doesn't find the item, clear the search and filters, then check the other tab before deciding to create a new item.
 
 ## FAQ
@@ -112,6 +112,8 @@ Video needed
 <!-- INTERNAL -->
 
 ## Evidence Log
+
+- Independent capability check: the [catalog surface](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/catalog/_components/CatalogPage.tsx#L2184-L2218) renders different empty titles for editors and View-only members. The [catalog query endpoint](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/catalog/families/catalog-families.controller.ts#L96-L136) uses Catalog read access for both list and search.
 
 - NEW. Opened [Catalog](https://app.specurate.com/catalog) in production and switched between Products and Materials. The screenshots show the search controls and the exact empty states in the KB test workspace.
 - Sidebar labels and tab/search behavior: deployed [navigation configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts), [CatalogPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/catalog/_components/CatalogPage.tsx), [CatalogPageHeader](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/catalog/_components/CatalogPageHeader.tsx), and [English Catalog labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/catalog.json). Backend: [deployed catalog module](https://github.com/Fohlio/fohlio-spechub-backend/tree/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/catalog).

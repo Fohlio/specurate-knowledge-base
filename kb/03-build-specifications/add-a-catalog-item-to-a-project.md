@@ -5,14 +5,14 @@ title: Add a Catalog item to a project specification
 meta_description: Reuse an existing product or material by adding it from Catalog to your project's Specifications sheet.
 module: Specifications & Catalog
 stage: 03-build-specifications
-order: 50
+order: 25
 plans: ["[NEEDS VERIFICATION: availability by plan tier was not assessed]"]
-roles: ["[NEEDS VERIFICATION: project and workspace access requirements have not been exercised in production]"]
+roles: [Workspace members with Catalog View or Edit and Specifications Edit on a writable project]
 status: In Review
 last_verified: null
-related: [specifications-edit-a-project-item, specifications-assign-item-quantities-by-area]
-prev: specifications-edit-a-project-item
-next: specifications-assign-item-quantities-by-area
+related: [specifications-catalog-overview, specifications-reuse-a-finish-in-a-new-room, specifications-edit-a-project-item, specifications-assign-item-quantities-by-area]
+prev: specifications-create-a-collection
+next: specifications-add-an-item-to-a-project
 tags: [specifications, catalog, products, project items, designers]
 faq:
   - q: Where do I pick an existing Catalog item?
@@ -44,7 +44,7 @@ Open the project you want to specify and check that the item is available in you
 - Article type: How-to
 - Persona: Designers
 - Plan: [NEEDS VERIFICATION: which plan tiers include both Catalog and Specifications edit access.]
-- Role: You need access to browse Catalog and edit the project's specifications. [NEEDS VERIFICATION: production role and access combinations.]
+- Role: You need **Catalog** View or Edit and **Specifications** Edit on a writable project. [NEEDS VERIFICATION: production role and access combinations.]
 
 [NEEDS VERIFICATION: The steps are traced to deployed code. A production add and screenshots are pending.]
 
@@ -54,7 +54,7 @@ Open the project you want to specify and check that the item is available in you
 2. Find the item actions: open **Add**.
 3. Open the project picker: select **Add from catalog**.
 4. Open the right list: select **Products** or **Materials**.
-5. Choose what goes on the spec: select the item you want to add.
+5. Choose what goes on the spec: select the item you want to add. If you need a specific material finish, expand the material row and select that finish.
 6. Confirm the selection: select **Add 1 item** for one item, or the button showing the selected count for several items.
 
 ## Expected result
@@ -65,6 +65,7 @@ Look for the added item in the same project's **Specifications** sheet. Check th
 
 - Preview similar items to confirm their details. Opening a preview doesn't select or add an item.
 - Compare the count on the confirmation button with the number of items you meant to add.
+- Check the project sheet before confirming: adding the same Catalog selection again creates a separate line.
 
 ## Troubleshooting
 
@@ -106,6 +107,8 @@ Video needed
 <!-- INTERNAL -->
 
 ## Evidence Log
+
+- Independent capability check: the [project picker](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/add-from-catalog-picker/AddFromCatalogPicker.tsx#L40-L48) allows separate lines for the same source. The [picker confirmation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/catalog-picker/ui/CatalogPickerSheet.tsx#L675-L710) uses a specifically selected finish or falls back to the base material; the [bulk-add hook](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/model/useAddFromCatalogBulkAdd.ts#L129-L169) submits the selected Catalog item to the [project creation endpoint](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/slots/project-item-create.controller.ts#L52-L76).
 
 - NEW. Deployed [Add menu](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/specifications-toolbar-actions.tsx), [Catalog picker](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/_components/add-from-catalog-picker/AddFromCatalogPicker.tsx), and [picker labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/project-items.json).
 - [NEEDS VERIFICATION: Verify with an eligible Catalog item and the shared project; capture the menu, picker selection, confirmation, and resulting sheet row. The KB workspace Catalog was empty and the test product could not be created without a taxonomy category.]

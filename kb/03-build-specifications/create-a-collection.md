@@ -10,9 +10,9 @@ plans: ["[NEEDS VERIFICATION: Collections availability across all plan tiers was
 roles: [Workspace members with Collections edit access]
 status: In Review
 last_verified: '2026-12-15'
-related: [specifications-find-products-and-materials-in-catalog, specifications-add-an-item-to-a-project]
+related: [specifications-collections-overview, specifications-reuse-a-finish-in-a-new-room, specifications-add-a-catalog-item-to-a-project]
 prev: specifications-find-products-and-materials-in-catalog
-next: specifications-add-an-item-to-a-project
+next: specifications-add-a-catalog-item-to-a-project
 tags: [catalog, collections, brand standards, drafts]
 faq:
   - q: Where do I create a collection?
@@ -100,8 +100,8 @@ Use the optional **Description** to explain what the standard covers.
 
 ## Related articles
 
-- [Find products and materials in Catalog](find-products-and-materials-in-catalog.md) to look up fixtures for a current project.
-- [Add a new item to a project specification](add-an-item-to-a-project.md) if you're specifying a new, project-specific fixture.
+- [Collections: what they are and when to use them](collections-what-they-are-and-when-to-use-them.md) explains how drafts fit into reusable standards.
+- If you need just one material for a current job, [reuse a finish in a new room specification](reuse-a-finish-in-a-new-room-specification.md) instead of starting a collection.
 
 ## Video
 
@@ -129,6 +129,5 @@ Self-check: used the existing production walkthrough and three captures for the 
 
 [NEEDS VERIFICATION: exercise the required-name message and the create-action restriction with authorized production test accounts.]
 
-[NEEDS VERIFICATION: link the Stage 3 parent overview, “Collections: what they are and when to use them,” after consolidation. The only Stage 3 use-case guide in the article map covers reusing a finish in a project, not creating a collection.]
 
 Human-edited sections: None.

@@ -7,12 +7,12 @@ module: Specifications & Catalog
 stage: 03-build-specifications
 order: 40
 plans: ["[NEEDS VERIFICATION: availability by plan tier was not assessed]"]
-roles: [Project members with Specifications edit access]
+roles: [Workspace members with Specifications Edit on a writable project]
 status: In Review
 last_verified: null
-related: [specifications-assign-item-quantities-by-area, specifications-add-an-item-to-a-project, specifications-add-a-catalog-item-to-a-project]
+related: [specifications-project-specifications-overview, specifications-reuse-a-finish-in-a-new-room, specifications-assign-item-quantities-by-area, specifications-add-an-item-to-a-project]
 prev: specifications-add-an-item-to-a-project
-next: specifications-add-a-catalog-item-to-a-project
+next: specifications-assign-item-quantities-by-area
 tags: [specifications, project items, edit]
 faq:
   - q: Do I need to add a new item to change a description?
@@ -39,7 +39,7 @@ If the team switches a hotel lobby console from polished to satin, update the de
 
 ## Before you start
 
-You need an existing project item and edit access to **Specifications** for that project.
+You need an existing item and **Specifications** Edit on a writable project.
 
 - Article type: How-to
 - Persona: Designers
@@ -93,6 +93,7 @@ The fields shown depend in part on the item's classification.
 
 ## Related articles
 
+- [Project Specifications overview](project-specifications-what-they-are-and-when-to-use-them.md) and [Reuse a finish in a new room specification](reuse-a-finish-in-a-new-room-specification.md) explain when to edit a selection in place.
 - [Assign item quantities by area](assign-item-quantities-by-area.md) to check how many you need in each space.
 - [Add a new item to a project specification](add-an-item-to-a-project.md) if the selection needs its own row.
 - [Add a Catalog item to a project specification](add-a-catalog-item-to-a-project.md)
@@ -121,6 +122,5 @@ Self-check: traced the existing-item card, Specs labels, on-blur commit and upda
 
 [NEEDS VERIFICATION: check plan tiers, production access for an editor and viewer, and the exact error text shown for a rejected edit.]
 
-[NEEDS VERIFICATION: link the Stage 3 parent use-case guide, “Reuse a finish in a new room specification,” and “Project Specifications: what they are and when to use them” after consolidation.]
 
 Human-edited sections: None.

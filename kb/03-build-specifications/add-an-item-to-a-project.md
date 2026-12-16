@@ -7,11 +7,11 @@ module: Specifications & Catalog
 stage: 03-build-specifications
 order: 30
 plans: ["[NEEDS VERIFICATION: availability by plan tier was not assessed]"]
-roles: ["[NEEDS VERIFICATION: project and workspace access requirements have not been exercised in production]"]
+roles: [Workspace members with Specifications Edit on a writable project]
 status: In Review
 last_verified: null
-related: [specifications-edit-a-project-item, specifications-assign-item-quantities-by-area]
-prev: specifications-create-a-collection
+related: [specifications-project-specifications-overview, specifications-reuse-a-finish-in-a-new-room, specifications-edit-a-project-item, specifications-assign-item-quantities-by-area]
+prev: specifications-add-a-catalog-item-to-a-project
 next: specifications-edit-a-project-item
 tags: [specifications, project items, create, designers]
 faq:
@@ -44,7 +44,7 @@ Open the project you want to specify. Have an item name and a category in mind.
 - Article type: How-to
 - Persona: Designers
 - Plan: [NEEDS VERIFICATION: which plan tiers include Specifications edit access.]
-- Role: You need permission to edit the project's specifications. [NEEDS VERIFICATION: production role and access combinations.]
+- Role: You need **Specifications** Edit on a writable project. [NEEDS VERIFICATION: production role and access combinations.]
 
 [NEEDS VERIFICATION: The steps are traced to deployed code. A production save and screenshots are pending.]
 

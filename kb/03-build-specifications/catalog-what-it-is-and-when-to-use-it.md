@@ -7,12 +7,12 @@ module: Specifications & Catalog
 stage: 03-build-specifications
 order: 2
 plans: ["[NEEDS VERIFICATION: plan tiers that include Catalog]"]
-roles: [Workspace members with Catalog access]
+roles: [Workspace members with Catalog View or Edit]
 status: In Review
 last_verified: null
-related: [specifications-project-specifications-overview, specifications-find-products-and-materials-in-catalog, specifications-add-a-catalog-item-to-a-project, specifications-create-a-collection]
+related: [specifications-project-specifications-overview, specifications-reuse-a-finish-in-a-new-room, specifications-find-products-and-materials-in-catalog, specifications-add-a-catalog-item-to-a-project, specifications-collections-overview]
 prev: specifications-project-specifications-overview
-next: specifications-find-products-and-materials-in-catalog
+next: specifications-collections-overview
 tags: [Designers, catalog, feature-overview]
 faq:
   - q: Where should I look for a chair or an upholstery fabric?
@@ -53,7 +53,7 @@ Choose the workspace you want to search. If you intend to reuse an item, also ma
 
 - Article type: Feature overview
 - Persona: Designers
-- Roles: Browsing requires Catalog View or Edit. Adding an item to a job also requires Specifications Edit and a writable project. [NEEDS VERIFICATION: confirm effective role and license variants in production.]
+- Roles: Browsing requires **Catalog** View or Edit. Adding an item to a job also requires **Specifications** Edit and a writable project. [NEEDS VERIFICATION: confirm effective role and license variants in production.]
 - Plans: [NEEDS VERIFICATION: confirm which plan tiers include Catalog.]
 
 ## Steps
@@ -93,6 +93,7 @@ If you need it for the job, start a new item in the project's Specifications she
 Once you've found the right selection, [add it to the project specification](add-a-catalog-item-to-a-project.md) and [assign its quantities by area](assign-item-quantities-by-area.md).
 
 - Stage index: [Build specifications](README.md).
+- Use-case guide: [Reuse a finish in a new room specification](reuse-a-finish-in-a-new-room-specification.md).
 
 ## Video
 
