@@ -5,22 +5,22 @@ title: Connect Autodesk to your workspace
 meta_description: "Connect Autodesk to a SpeCurate workspace so members can browse hubs from the connected Autodesk account."
 module: Integrations
 stage: 06-administer-and-integrate
-order: 8
-plans: ["[NEEDS VERIFICATION: which plan tiers include the required Specifications access]"]
-roles: [Account Owner or workspace Admin with Specifications access]
+order: 11
+plans: ["[NEEDS VERIFICATION: named production plan tiers for Specifications access]"]
+roles: [Account Owner or workspace Admin with Specifications edit access]
 status: In Review
 last_verified: '2026-12-15'
-related: [admin-create-a-sandbox]
-prev: admin-create-a-sandbox
+related: [admin-autodesk-connection-overview, admin-check-autodesk-hub, troubleshoot-get-a-new-sign-in-link]
+prev: admin-check-autodesk-hub
 next: troubleshoot-get-a-new-sign-in-link
-tags: [autodesk, integrations, bim]
+tags: [Owner (leaders), How-to, autodesk, integrations, bim]
 faq:
   - q: "Who can connect Autodesk?"
-    a: "The Account Owner or an Admin with Specifications access can connect it."
+    a: "The Account Owner or a workspace Admin with Specifications edit access can connect it."
   - q: "Does each workspace member need to connect a separate Autodesk account?"
     a: "No. The connection is for the workspace."
   - q: "How do I know the connection succeeded?"
-    a: "The Autodesk page shows Autodesk connected. and displays the connected account’s email address."
+    a: "SpeCurate shows Autodesk connected. on return and displays the connected account's email next to Autodesk:."
   - q: "Does connecting Autodesk grant access to another hub?"
     a: "No. SpeCurate browses hubs using the connected Autodesk account’s existing access."
 ---
@@ -29,68 +29,47 @@ faq:
 
 ## Summary
 
-Open **Data & API → Autodesk** and select **Connect Autodesk** to start Autodesk sign-in. Connecting the account lets the workspace browse hubs that the account can access.
+Connect the Autodesk account your specification team needs so members with access can browse its hubs from the right SpeCurate workspace.
 
-Connect Autodesk when the team preparing an FF&E specification needs to refer to models stored in Autodesk. The connection gives SpeCurate a way to browse what the chosen Autodesk account can read. Choosing the account and the SpeCurate workspace first helps you avoid connecting the wrong project environment.
+### Why and when to connect
+
+Connect Autodesk when the team needs to find a project stored there. For a hotel renovation, ask the BIM coordinator which Autodesk account can open the hub and project for the guest-room model before you authorize the connection.
 
 ## Before you start
 
-You need to be the Account Owner or a workspace Admin and have **Specifications** access. Use an Autodesk account that can access the hubs you want this workspace to browse.
+This how-to is for **Owner (leaders)**. You must be the Account Owner or a workspace Admin with **Specifications** edit access. Use an Autodesk account that can open the hub and project you want your workspace to browse.
 
-### How the connection works
-
-- **Workspace connection:** You start the connection from a SpeCurate workspace. It belongs to that workspace rather than to each person who opens the Autodesk page.
-- **Autodesk account:** The account you authorize determines which Autodesk hubs the connection can browse. SpeCurate does not grant that account new permissions in Autodesk.
-- **Hub:** A top-level grouping you start from when browsing Autodesk projects. Check both the hub and the project you expect to use.
-- **Read permissions:** The Autodesk consent request asks for permission to read data and view models. These permissions are for the connection; authorizing the account is not an instruction to import a model or make changes to a specification.
-
-### When to connect Autodesk
-
-- **A BIM coordinator and a spec writer need to refer to the same hotel model.** Confirm the hub and project with the coordinator before choosing an account.
-- **A studio starts working in a different Autodesk hub.** Check whether the account you intend to connect can open it. If it cannot, resolve access in Autodesk rather than assuming SpeCurate will add it.
-- **You manage multiple SpeCurate workspaces.** Check the active workspace against the intended project team before you open **Connect Autodesk**.
+[NEEDS VERIFICATION: confirm named production plan tiers and effective role and seat combinations for connecting.]
 
 ## Steps
 
-1. Open **Data & API** in the sidebar.
-2. Select **Autodesk**.
-3. Select **Connect Autodesk**.
-
-   ![Autodesk page with the Connect Autodesk button](../../assets/06-administer-and-integrate/autodesk.png)
-
-4. Sign in on Autodesk and approve the connection.
+1. Confirm where to connect: [check that the intended SpeCurate workspace is active](../01-getting-started/find-your-workspace.md).
+2. Find the integration: open **Data & API** in the sidebar.
+3. Open the workspace connection page: select **Autodesk**.
+4. Start Autodesk sign-in: select **Connect Autodesk**.
+5. Choose the account: sign in to Autodesk with the account that can open the expected hub and project.
+6. Authorize the connection: approve access if the Autodesk request matches the permissions you intend to grant.
 
 ## Expected result
 
-SpeCurate returns to **Autodesk**, shows **Autodesk connected.**, and displays the email address of the connected account.
+On successful authorization, SpeCurate returns to **Autodesk**, shows **Autodesk connected.**, and displays the connected email next to **Autodesk:**.
 
-### What happens next
+Members with **Specifications** view access can browse **Autodesk hubs** in that workspace. Connecting doesn't import a model or update specification items.
 
-On a successful return, check the email displayed in SpeCurate against the Autodesk account you meant to connect. Connection status and hub access answer different questions. If the connection is reported as successful, look for the expected hub. If it isn’t available, check the connected account’s access in Autodesk before trying the connection again.
-
-### Tips and best practices
-
-- Ask the project team for the exact hub and project names before starting Autodesk sign-in.
-- Verify the Account Owner or workspace Admin has **Specifications** access in the workspace where the connection is needed.
-- Read the Autodesk permission request before approving and use the intended account if you have more than one.
-- Check the connected account and the expected hub separately. Don’t assume that connecting imports a model or updates your specification.
-
-### Example: Prepare Autodesk access for a hotel renovation
-
-Ava is the SpeCurate Admin on a hotel renovation. The BIM coordinator tells her which Autodesk hub and project the team uses for the guestroom model. Ava checks that her intended Autodesk account can open that hub and project directly in Autodesk. She confirms she is in the right SpeCurate workspace, opens **Data & API → Autodesk**, and starts **Connect Autodesk**. After a successful return, Ava checks the account shown before looking for the hub. If the hub is missing, she asks the BIM coordinator to confirm access for that account rather than asking the spec team to import files again.
+[NEEDS VERIFICATION: confirm Autodesk consent, the return message, and the connected display in an approved production walkthrough.]
 
 ## Troubleshooting
 
-- If you see **Autodesk sign-in could not be started. Please try again.**, retry **Connect Autodesk**.
-- If you see **Autodesk could not be connected. Please try again.**, retry and approve the connection when Autodesk asks.
-- If you don't see **Connect Autodesk**, check that you’re in the right workspace and have admin access, and whether an account is already connected.
-- If SpeCurate shows a connected account but you can’t find a hub, check whether that email can access the hub in Autodesk. A successful connection doesn’t add permissions there.
+- **Autodesk sign-in could not be started. Please try again.** SpeCurate couldn't start sign-in. Retry **Connect Autodesk**.
+- **Autodesk could not be connected. Please try again.** Authorization didn't complete. Start again and approve the permission request in Autodesk.
+- **Connect Autodesk** is missing. Check whether an Autodesk email is already displayed. If not, confirm the active workspace, your Account Owner or workspace Admin role, and your **Specifications** edit access.
+- If the account is connected but the project is missing, [check the Autodesk account and hub](check-whether-your-workspace-is-connected-to-the-right-autodesk-hub.md).
 
 ## FAQ
 
 **Who can connect Autodesk?**
 
-The Account Owner or an Admin with Specifications access can connect it.
+The Account Owner or a workspace Admin with **Specifications** edit access can connect it.
 
 **Does each workspace member need to connect a separate Autodesk account?**
 
@@ -98,7 +77,7 @@ No. The connection is for the workspace.
 
 **How do I know the connection succeeded?**
 
-The Autodesk page shows Autodesk connected. and displays the connected account’s email address.
+SpeCurate shows **Autodesk connected.** on return and displays the connected account's email next to **Autodesk:**.
 
 **Does connecting Autodesk grant access to another hub?**
 
@@ -106,8 +85,9 @@ No. SpeCurate browses hubs using the connected Autodesk account’s existing acc
 
 ## Related articles
 
-- [Create a sandbox](create-a-sandbox.md)
-- Next stage: [Troubleshoot](../07-troubleshoot/).
+- [Autodesk connection: what it is and when to use it](autodesk-connection-what-it-is-and-when-to-use-it.md).
+- [Check whether your workspace is connected to the right Autodesk hub](check-whether-your-workspace-is-connected-to-the-right-autodesk-hub.md) to confirm project access.
+- [Get a new SpeCurate sign-in link](../07-troubleshoot/get-a-new-sign-in-link.md) if you can't sign in to SpeCurate.
 
 ## Video
 
@@ -119,17 +99,20 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
-| Connection entry, permission, and Autodesk return | Opened [Autodesk](https://app.specurate.com/integrations/autodesk) from **Data & API** in production. Selecting **Connect Autodesk** reached the Autodesk sign-in page. Deployed [ConnectionControl](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/autodesk-integration/ui/ConnectionControl.tsx), [Autodesk screen](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/autodesk-integration/ui/AutodeskIntegrationPage.tsx#L51-L69), [APS controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps.controller.ts#L87-L131), and [authorization callback](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps-auth-callback.controller.ts#L34-L61). The controller requires Specifications access and Admin governance for the connection. |
-| Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
-| The account choice matters because the hub browser requests hubs using the workspace connection’s token. The example is a preparation check in Autodesk, not a verified connected-hub walkthrough. | Deployed [APS connection controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps.controller.ts#L87-L131) and [hub lookup](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps-hubs.service.ts). |
-| Autodesk consent requests data-read and viewables-read scopes. The workspace connection supplies the token used for hub and project listings; starting the connection does not run model import. | [Autodesk permission request](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/providers/auth-service.ts#L23-L27), [hub and project lookup](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps-hubs.service.ts), and [Autodesk page](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/autodesk-integration/ui/AutodeskIntegrationPage.tsx). The example’s authorization and hub checks are conditional; neither was completed in the production walkthrough. |
+| SpeCurate requests data-read and model-view permissions. Autodesk's consent wording was not observed. | Production-branch [authorization provider](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/providers/auth-service.ts#L23-L27). |
+| Active workspace and exact entry labels | [Find your workspace evidence](../01-getting-started/find-your-workspace.md#evidence-log); production-branch [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts#L305-L320), [sidebar labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json), and [Autodesk labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/autodesk.json#L41-L61). |
+| Owner or Admin control, Specifications edit gate, and sign-in redirect | Production-branch [workspace authority](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/workspace-license/model/useWorkspaceAuthority.ts#L26-L38), [connection control](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/autodesk-integration/ui/ConnectionControl.tsx#L14-L75), [APS controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps.controller.ts#L76-L123), and [licensed-feature guard](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-licenses/guards/licensed-feature.guard.ts#L99-L109). |
+| Read permissions, success/failure messages, and displayed email | Production-branch [authorization scopes](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/providers/auth-service.ts#L23-L28), [callback](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps-auth-callback.controller.ts#L34-L61), [return message](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/autodesk-integration/ui/AutodeskIntegrationPage.tsx#L51-L69), and [connection status](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps-connection.service.ts#L133-L142). The callback can fail for reasons besides declined consent. |
+| One workspace account, no import or specification update, and hub browsing with Specifications view | Production-branch [authorization service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps-connection.service.ts#L69-L142), [hub controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/aps/aps-hubs.controller.ts#L20-L34), and [connected model tree](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/autodesk-integration/ui/ModelTree.tsx#L194-L212). |
 
-Last verified in prod: 2026-12-15 by Devin (read-only checks).
+Last verified in prod: 2026-12-15 by Devin (disconnected entry and sign-in only).
 
-Self-check: Opened **Data & API → Autodesk**, selected **Connect Autodesk**, and verified the redirect to `signin.autodesk.com`. No Autodesk credentials or consent were submitted.
+Prior production walkthrough: Opened [Autodesk](https://app.specurate.com/integrations/autodesk) via **Data & API**, selected **Connect Autodesk**, and reached `signin.autodesk.com`. No Autodesk credentials or consent were submitted. The [prior screenshot](../../assets/06-administer-and-integrate/autodesk.png) shows the disconnected page; it was not rechecked for this rewrite.
 
 Human-edited sections: None.
 
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
+
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
 
-[NEEDS VERIFICATION: verify external authorization consent, return message, and connected hub list using an approved Autodesk test account.]
+[NEEDS VERIFICATION: capture fresh screenshots of navigation, the connection button, consent, and the connected result in an approved production walkthrough.]

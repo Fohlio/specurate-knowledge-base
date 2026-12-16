@@ -72,7 +72,8 @@ Admin can edit or delete a shared location.
 ## Expected result
 
 The location appears in **Locations** with its **Name**, **Address**, and **Region**.
-Once it has an active region, teammates creating a project can choose the site in **Location**.
+You can save a location before choosing a region, but it needs an active region before
+teammates can use the site on a project.
 
 ![Locations tab listing KB Sample Location, New York, NY, East coast](../../assets/project-setup/locations-list.png)
 
@@ -80,6 +81,9 @@ Once it has an active region, teammates creating a project can choose the site i
 
 You can choose a region manually without entering a street address. If you used
 **From the address**, check **Region** in the list before using the site on a project.
+
+If you add a site before you know the address, ask the Account Owner or an Admin to
+update the saved location when the address is confirmed instead of adding a duplicate.
 
 The [workspace's **General** address](../06-administer-and-integrate/review-workspace-details.md) is for company details, not a substitute for a project location.
 
@@ -159,6 +163,8 @@ Video needed.
 Last verified in prod: 2026-12-15 by Devin.
 
 Self-check: followed the steps in production to add **KB Sample Location**, opened its edit form and delete confirmation, and cancelled both. The location remains in the KB test workspace for other stages.
+
+Earlier Stage 6 self-check (2026-12-15): opened the add form in production without saving a second location or creating a project. Its evidence is included in the table above.
 
 [NEEDS VERIFICATION: exercise saving an edit and deleting an unused test location with authorization; verify address suggestions, ambiguous coverage, mismatched country and state, project rejection of an inactive or missing region, and the region-required and in-use messages with approved test data. Refresh screenshots during the production walkthrough.]
 
