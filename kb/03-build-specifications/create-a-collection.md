@@ -10,7 +10,7 @@ plans: ["[NEEDS VERIFICATION: Collections availability across all plan tiers was
 roles: [Workspace members with Collections edit access]
 status: In Review
 last_verified: '2026-12-15'
-related: [specifications-find-products-and-materials-in-catalog]
+related: [specifications-find-products-and-materials-in-catalog, specifications-add-an-item-to-a-project]
 prev: specifications-find-products-and-materials-in-catalog
 next: specifications-add-an-item-to-a-project
 tags: [catalog, collections, brand standards, drafts]
@@ -31,97 +31,85 @@ faq:
 
 ## Summary
 
-Create a draft collection in **Catalog** when you're preparing a standard you expect to reuse, such as a set of guestroom finishes for a hotel brand. Creating the collection gives you a named place to start without releasing it.
+Give a reusable FF&E standard a name without releasing it. Create a collection in **Catalog** to start an unreleased draft.
+
+### Why start a draft collection?
+
+Start a draft when you're defining lighting choices for guestrooms across several hotel renovations, but the standard isn't ready to release. If you're specifying a custom fixture for only one project, [add a project item](add-an-item-to-a-project.md) instead.
 
 ## Before you start
 
-You need edit access to **Collections** in the workspace where you want to create the draft.
+You need **Collections** edit access in the workspace where you want to create the draft.
 
-### Draft vs. released
-
-A collection groups a standard you intend to reuse across projects. **Draft** and **Not released** tell you that the collection exists but hasn't been released. They don't tell you whether the draft has everything it needs for review.
-
-| Field | What to put there |
-| --- | --- |
-| **Name** | A title that identifies the standard, such as “Guestroom lighting.” This is required. |
-| **Brand** | The hotel brand the standard is for, if it has one. The field offers suggestions as you type. |
-| **Region** | The markets or geographic regions the team intends the standard to cover. You can select more than one available region or leave it blank. |
-| **Description** | Optional context, such as which room types or lighting fixtures the standard is meant to cover. |
-
-### When to use this
-
-- Start a collection when the same guestroom lighting or finishes are meant to carry across multiple hotel renovations.
-- Use a draft when you know the standard's purpose but haven't finalized what's in it.
-- If you're only specifying a custom fixture for one hotel, [add a new project item](add-an-item-to-a-project.md) instead.
+- Article type: How-to
+- Persona: Designers
+- Plan: [NEEDS VERIFICATION: which plan tiers include Collections edit access.]
 
 ## Steps
 
-1. Open **Catalog**, then select **Collections**.
-2. Select **New collection**.
+1. Open the workspace's product library: select **Catalog**.
+2. Find reusable standards: select **Collections**.
+3. Start the draft: select **New collection**.
 
    ![The Collections tab with the New collection button](../../assets/specifications/catalog-collections.png)
 
-3. Enter a **Name**. **Brand** and **Region** are optional.
+4. Identify the standard: enter a **Name**, such as “Guestroom lighting.”
 
    ![The New collection form with an example name](../../assets/specifications/collection-form.png)
 
-4. Select **Create collection**.
+5. Save the draft: select **Create collection**.
 
    ![A newly created collection marked Draft and Not released](../../assets/specifications/collection-draft.png)
 
 ## Expected result
 
-SpeCurate opens the new collection. Check that the name is correct and that **Draft** and **Not released** appear beside it. That tells you you've created the draft, not released a standard.
+SpeCurate opens the new collection. Check its name and look for **Draft** and **Not released**. Creating the draft does not make it a released standard.
 
-### Example: Start a guestroom lighting standard
-
-Your hotel design team wants to settle on lighting choices it can reuse in future renovations. Create a draft named “Guestroom lighting” so teammates can tell what it's for. If the standard isn't specific to a brand or region yet, leave **Brand** and **Region** blank. A name that describes the scope will be easier to recognize later than a name like “New collection.”
-
-### Tips
+### Tips and variations
 
 - Name the standard for what it covers, not just the hotel where the idea started.
-- Use **Brand** for the brand the standard serves, not the manufacturer of one of its products.
-- Select regions only when your team has agreed on the scope. Don't guess to fill an optional field.
+- Leave **Brand** and **Region** blank if the scope is undecided. Use **Brand** for the hotel brand, not a fixture manufacturer. Use **Region** to choose one or more markets the standard covers.
 - Use **Description** to make boundaries clear. For example: “Guestroom bedside and desk fixtures; excludes corridor lighting.”
-
-### What's next
-
-If you also need to specify lighting for a current renovation, [look up the products in Catalog](find-products-and-materials-in-catalog.md) and [add the selections to that project](add-a-catalog-item-to-a-project.md). Creating the draft is a separate task from adding project items.
 
 ## Troubleshooting
 
-- If you can't create the draft, check **Name** first. It's required; **Brand** and **Region** aren't.
+- If you see **This field is required** under **Name**, enter a name and select **Create collection** again.
 - If you don't see **New collection**, check that you're in **Catalog** → **Collections** in the intended workspace and that you have edit access.
 
 ## FAQ
 
-**Where do I create a collection?**\
+### Where do I create a collection?
+
 In **Catalog**, open **Collections** and select **New collection**.
 
-**Do I need to select a brand or region to create a collection?**\
+### Do I need to select a brand or region to create a collection?
+
 No. **Brand** and **Region** are optional when you create the draft.
 
-**Does creating a collection release it?**\
+### Does creating a collection release it?
+
 No. A new collection opens as **Draft** and shows **Not released**.
 
-**Can I select more than one region?**\
+### Can I select more than one region?
+
 Yes. You can select multiple available regions or leave **Region** blank.
 
-**What should I put in Description?**\
+### What should I put in Description?
+
 Use the optional **Description** to explain what the standard covers.
 
 ## Related articles
 
-- [Find products and materials in Catalog](find-products-and-materials-in-catalog.md)
-- [Add a new item to a project specification](add-an-item-to-a-project.md)
+- [Find products and materials in Catalog](find-products-and-materials-in-catalog.md) to look up fixtures for a current project.
+- [Add a new item to a project specification](add-an-item-to-a-project.md) if you're specifying a new, project-specific fixture.
 
 ## Video
 
-Video needed
+Video needed.
 
 <!-- INTERNAL -->
 
-## Evidence Log
+### Evidence Log
 
 - NEW. Created KB Sample Lighting in [Catalog → Collections](https://app.specurate.com/catalog?tab=collections) on production using only its name. The form and resulting unreleased draft are shown above. No collection was released.
 - Create access and drawer: deployed [CatalogCollectionsSurface](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/catalog/_components/CatalogCollectionsSurface.tsx), [CollectionMetadataDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collections/ui/CollectionMetadataDrawer.tsx), and [English Collections labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/collections.json). Backend: [deployed Collections module](https://github.com/Fohlio/fohlio-spechub-backend/tree/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/catalog/collections).
@@ -130,5 +118,17 @@ Video needed
 - Expanded draft guidance: the existing production capture shows a collection created with only a name and labeled Draft and Not released. The deployed Catalog Collections surface and metadata drawer linked above support the edit-access and required-name guidance. Guestroom lighting is an example of how to name a draft, not a release or sharing claim.
 - Metadata guidance: the deployed [metadata drawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collections/ui/CollectionMetadataDrawer.tsx#L834-L858) wires Brand suggestions and the region selector; the [region picker](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collections/ui/CollectionRegionPicker.tsx#L213-L243) supports optional, independently selected regions. The [Description field](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collections/ui/CollectionMetadataDrawer.tsx#L960-L978) is optional. Suggested metadata uses are recommendations, not claims about how release or application works.
 
-Last verified in production (UTC): 2026-12-15, by Devin — draft creation.\
+| Claim | Source |
+| --- | --- |
+| Collections edit access is required to start a draft | Deployed [create action](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/catalog/_components/CatalogCollectionsSurface.tsx#L423-L428) and [Collections create endpoint](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/catalog/collections/collections.controller.ts#L246-L263). |
+| Missing Name displays “This field is required” | Deployed [field-error mapping](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collections/ui/CollectionMetadataDrawer.tsx#L366-L375), [Name field](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collections/ui/CollectionMetadataDrawer.tsx#L733-L752), and [English validation copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/collections.json#L121-L129). Code-traced only. |
+
+Last verified in production (UTC): 2026-12-15, by Devin — draft creation.
+
+Self-check: used the existing production walkthrough and three captures for the draft path; cross-checked the create gate, fields, and required-name message in deployed code. No new production session or lifecycle testing.
+
+[NEEDS VERIFICATION: exercise the required-name message and the create-action restriction with authorized production test accounts.]
+
+[NEEDS VERIFICATION: link the Stage 3 parent overview, “Collections: what they are and when to use them,” after consolidation. The only Stage 3 use-case guide in the article map covers reusing a finish in a project, not creating a collection.]
+
 Human-edited sections: None.
