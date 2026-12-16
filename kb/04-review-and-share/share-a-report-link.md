@@ -2,7 +2,7 @@
 id: review-share-a-report-link
 slug: share-a-report-link
 title: Share a specification report by link
-meta_description: Create a shareable link for a specification report and manage access from Shared links.
+meta_description: Give a contractor or vendor a specification report to read without signing in, and revoke the link when access should end.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
 order: 7
@@ -10,99 +10,99 @@ plans: ["[NEEDS VERIFICATION: availability by plan]"]
 roles: [Project members with permission to edit the project and access specification reports]
 status: In Review
 last_verified: null
-related: [review-respond-to-client-review, review-start-collaboration-draft]
+related: [review-send-client-review, review-manage-public-item-pages]
 prev: review-respond-to-client-review
 next: review-start-collaboration-draft
-tags: [reports, public link, revoke]
+tags: [Designers, reports, public link, revoke]
 faq:
   - q: "Does the recipient need an account?"
     a: "No. Anyone who has an active link can open the report."
   - q: "How long does a link work?"
-    a: "Check the Available until date for that link."
+    a: "Check the date in Share this report or the Available until column in Shared links."
   - q: "Where can I revoke a link?"
     a: "Open Shared links, find the report, and select Revoke link."
+  - q: "Will the link show changes I make to the spec?"
+    a: "No. Generate and share a new report if readers need the revised spec."
 ---
 
 # Share a specification report by link
 
 ## Summary
 
-Create a report link from **Specifications** when you want someone to open a report without sending the file. Anyone with the link can open it while it’s available, so share it only with the intended audience.
+Give someone a copy of your FF&E spec to read without giving them project access.
+Share a PDF report from **Specifications**; anyone with the active link can open that version without signing in.
 
-A report link lets a contractor, vendor, or other project reader view a particular specification report without getting a SpeCurate account. The **scope** is the set of items the report covers. The **report format** determines how the information is presented. A **shared link** opens the report as you published it. **Expiry** is when the link stops working on its own; **revocation** is how you stop that link early.
+### Why/when
 
-| If someone needs… | Use |
-| --- | --- |
-| A report to read in the browser without signing in | **Share this report**. |
-| A proposal they can respond to online | [Client review](send-client-review.md). |
-| An individual specification page from an item label | [Public item pages](manage-public-item-pages.md). |
+Use a report link when a contractor needs the guest-room lighting schedule for pricing, not to approve the fixtures.
+If you need the client to record decisions on specific selections, [send a client review](send-client-review.md) instead.
 
 ## Before you start
 
-You need a project and permission to create and share a PDF specification report. Check the report’s contents before copying the link.
+Open the project with the items you want to report on. Decide what the recipient should see before sharing;
+the link can be forwarded.
 
-### Decide what to include
+- Article type: How-to
+- Persona: Designers
+- Plan: [NEEDS VERIFICATION: which plan tiers support sharing PDF report links.]
+- Role: You need access to specification reports and permission to edit the project. [NEEDS VERIFICATION: effective access combinations in production.]
 
-Use a report link when someone needs to read a record of what you specified, not answer questions about it. For example, send a contractor a report for the areas they're pricing. Review the scope before you share: recipients can forward the link, and anyone who has it can open that report until the link expires or is revoked.
+[NEEDS VERIFICATION: The steps are traced to deployed code. Link creation, signed-out access,
+revocation, and screenshots are pending in production.]
 
 ## Steps
 
-1. In **Specifications**, open **Report** and choose **Create PDF report**.
-2. Choose the report format and scope.
-3. From the PDF report, open **Share this report**.
-4. Select **Create link**.
-5. Check **Available until** so you know how long the reader can use the link.
-6. Select **Copy** and send the link to the intended readers.
-
-### Check scope before creating the link
-
-Choose the template or format based on what the recipient needs to read. If they only need a portion of the project, narrow the report to that selection rather than sending unrelated areas. Check the generated preview: the report should contain the intended items and fields and exclude information the recipient doesn't need. **Available until** tells you the date for the link you are about to send; don't promise ongoing access based on a link you haven't checked.
-
-### Stop sharing the report
-
-Open **Shared links**, find the link you sent, and select **Revoke link**. Check the report and link before confirming, especially if you have shared more than one report from the project.
+1. Find the report actions: open **Report** in **Specifications**.
+2. Open the PDF setup: select **Create PDF report**.
+3. Set what the report covers: choose the items the reader needs.
+4. Set the report layout: select a template.
+5. Check what the reader will see: select **Preview** and confirm the report shows only the intended items and fields.
+6. Publish the report by link: select **Share** in the preview.
+7. Check when access ends: read the expiration date in **Share this report**.
+8. Get the URL: select **Copy**.
+9. Send the report: paste the link into a message to the intended readers.
 
 ## Expected result
 
-The link appears in **Shared links**. The recipient opens the published report in a browser without signing in. The link shows the report you shared, not a live view of the specification. If the specification changes and the recipient needs the updated report, generate and share a new one. Once you revoke the old link, it no longer opens the report.
+You can find the link in **Shared links**. The recipient sees the report as it was when you shared it,
+not a live project sheet or a form for submitting decisions.
 
-### After sending: choose a new link or a new report
+### Tips
 
-If the recipient needs exactly the same report and the previous link no longer works, share the report again with a new link if the report is still available. If they need new items or current values, generate the new report first and check its contents. A new link isn't a substitute for checking the report itself. Use **Shared links** to find the old link and revoke it if readers should no longer use that version.
-
-### Example: Send a scoped lighting schedule for pricing
-
-A contractor is pricing guest-room fixtures but doesn't need restaurant or lobby specifications. Generate the PDF for the guest-room selection and confirm the preview covers those fixtures. Create a link, check **Available until**, and send it with a note stating the report scope and when the link stops working. If the fixture list changes, generate a replacement report and send its link. Consider revoking the earlier link if pricing from the old scope would cause confusion.
+- Tell the reader what the report covers and when the link expires.
+- To stop access early, find the right report in **Shared links**, select **Revoke link**, and confirm.
+- If the fixture schedule changes, preview and share a new report. Revoke the old link if readers should no longer use that version.
 
 ## Troubleshooting
 
-- **This report isn't available**: the link may have expired or been revoked. Ask the person who shared it for a new link.
-- If you can see a link but not copy or revoke it, check your project edit access.
-
-- **The link couldn't be revoked. Try again.** Check that you still have project edit access and retry. Don't tell recipients the old link is closed until the change succeeds.
-- **Some selected items were removed from the project. Select the items again and create the report.** Refresh the report scope and check the replacement preview before sharing.
-- **Can a reader send decisions through the report link?** No. Use [client review](send-client-review.md) when you need recorded responses.
+- **This report isn't available**: The link may have expired or been revoked. Ask the person who shared it for a new link.
+- **You can only view this project, so you can’t share a link to it.** Ask a project editor to share the report or check your project access.
+- **The link couldn't be revoked. Try again.** Check that you still have project edit access and retry.
+- **Some selected items were removed from the project. Select the items again and create the report.** Check the new preview before sharing.
 
 ## FAQ
 
-**Does the recipient need an account?**
+### Does the recipient need an account?
 
 No. Anyone who has an active link can open the report.
 
-**How long does a link work?**
+### How long does a link work?
 
-Check the Available until date for that link.
+Check the date in **Share this report** or the **Available until** column in **Shared links**.
 
-When you send the link, mention the date if the reader has a deadline. If they need the report after the link stops working, check whether the same report still meets their needs before sharing again.
+### Where can I revoke a link?
 
-**Where can I revoke a link?**
+Open **Shared links**, find the report, and select **Revoke link**.
 
-Open Shared links, find the report, and select Revoke link.
+### Will the link show changes I make to the spec?
+
+No. Generate and share a new report if readers need the revised spec.
 
 ## Related articles
 
-- Previous: [Respond to a client review](respond-to-client-review.md).
-- Next: [Start a collaboration draft](start-collaboration-draft.md).
+- Use-case guide: [Give a stakeholder a specification to read without requesting a decision](give-a-stakeholder-a-specification-to-read-without-requesting-a-decision.md).
+- [Manage public item pages](manage-public-item-pages.md) when a site crew needs to look up individual items by QR label.
+- [Prepare and send a client review](send-client-review.md) when a client needs to record decisions.
 
 ## Video
 
@@ -117,6 +117,7 @@ Video needed
 | Reader access, link status, project edit controls, and regeneration guidance | [Report labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/reporting.json), [revoke confirmation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportShareRevokeDialog.tsx), and the public report and share service sources below. |
 | The link opens a published snapshot, and expiry or revocation makes it unavailable | [Public report page](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/PublicReportSharePage.tsx) and [report share service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/report-shares/report-shares.service.ts). |
 | Workflow, access gates, and labels | [Specifications report actions](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/specifications-toolbar-actions.tsx), [report drawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportGenerationDrawer.tsx), [share dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportShareModal.tsx), and [public report viewer endpoint](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/report-shares/report-share-view.controller.ts). |
+| The **Share** action in the preview publishes the link before **Share this report** opens. **Create link** is the modal fallback when there is no live link, not a step after sharing from the preview. | Deployed [share handler](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportGenerationDrawer.tsx#L652-L661), [preview action](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportGenerationDrawer.tsx#L1205-L1216), and [modal branches](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportShareModal.tsx#L104-L140). |
 
 Last verified in prod: Not yet verified end to end.
 
