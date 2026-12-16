@@ -12,7 +12,7 @@ status: In Review
 last_verified: null
 related: [project-setup-add-a-location, project-setup-give-a-team-project-access]
 prev: project-setup-start-a-project-prototype
-next: specifications-find-products-and-materials-in-catalog
+next: project-setup-prototypes-overview
 tags: [project-settings, areas, user-access, billing-and-tax, project-setup]
 faq:
   - q: Where do I change a project's location?
