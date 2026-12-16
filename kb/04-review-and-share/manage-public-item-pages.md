@@ -5,12 +5,12 @@ title: Manage public item pages
 meta_description: Let site teams look up individual specs from QR labels, or restrict item pages to people with project access.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 9
+order: 12
 plans: ["[NEEDS VERIFICATION: availability by plan]"]
 roles: [Project members with access to manage project settings]
 status: In Review
 last_verified: null
-related: [review-share-a-report-link, review-send-client-review]
+related: [review-share-specification-without-a-decision, review-share-a-report-link, review-send-client-review, budget-purchase-build-project-budget]
 prev: review-start-collaboration-draft
 next: budget-purchase-build-project-budget
 tags: ["Owner (leaders)", public item pages, project settings, qr labels]
@@ -97,6 +97,7 @@ No. Public item pages don't show prices or markup.
 - Use-case guide: [Give a stakeholder a specification to read without requesting a decision](give-a-stakeholder-a-specification-to-read-without-requesting-a-decision.md) to compare reports with item pages.
 - [Share a specification report by link](share-a-report-link.md) if the reader needs a report covering several items.
 - [Prepare and send a client review](send-client-review.md) if the reader needs to respond to selections.
+- Next in the journey: [Build a project budget](../05-budget-and-purchase/build-project-budget.md).
 
 ## Video
 
@@ -105,6 +106,8 @@ Video needed
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+Capability review: The public lookup requires a valid link and, when the viewer is signed out, an enabled public-item setting. The output fields are allow-listed independently of report templates. [Lookup service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/slots/project-item-public-view.service.ts); [public field allow-list](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-items/slots/project-item-public-view.constants.ts).
 
 | Claim | Source |
 | --- | --- |

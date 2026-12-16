@@ -5,12 +5,12 @@ title: Share a specification report by link
 meta_description: Give a contractor or vendor a specification report to read without signing in, and revoke the link when access should end.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 7
+order: 10
 plans: ["[NEEDS VERIFICATION: availability by plan]"]
 roles: [Project members with permission to edit the project and access specification reports]
 status: In Review
 last_verified: null
-related: [review-send-client-review, review-manage-public-item-pages]
+related: [review-share-specification-without-a-decision, review-send-client-review, review-manage-public-item-pages]
 prev: review-respond-to-client-review
 next: review-start-collaboration-draft
 tags: [Designers, reports, public link, revoke]
@@ -58,7 +58,7 @@ revocation, and screenshots are pending in production.]
 4. Set the report layout: select a template.
 5. Check what the reader will see: select **Preview** and confirm the report shows only the intended items and fields.
 6. Publish the report by link: select **Share** in the preview.
-7. Check when access ends: read the expiration date in **Share this report**.
+7. Check when access ends: read **Available until** in **Share this report**.
 8. Get the URL: select **Copy**.
 9. Send the report: paste the link into a message to the intended readers.
 
@@ -111,6 +111,8 @@ Video needed
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+Capability review: **Share** in the preview publishes the snapshot before opening the modal. **Create link** is the fallback when there is no live link in that modal. [Report drawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportGenerationDrawer.tsx); [share modal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportShareModal.tsx); [snapshot publishing and access](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/report-shares/report-shares.service.ts).
 
 | Claim | Source |
 | --- | --- |

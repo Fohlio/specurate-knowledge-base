@@ -5,12 +5,12 @@ title: Start a collaboration draft
 meta_description: Prepare for a project handoff by naming a collaboration draft without adding projects or sending invitations.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 8
+order: 11
 plans: ["[NEEDS VERIFICATION: availability by plan]"]
 roles: [Workspace members with a licensed seat that includes Collaboration]
 status: In Review
 last_verified: null
-related: [review-share-a-report-link, review-send-client-review]
+related: [review-and-sharing-options-overview, review-share-specification-without-a-decision, review-share-a-report-link, review-send-client-review, review-manage-public-item-pages]
 prev: review-share-a-report-link
 next: review-manage-public-item-pages
 tags: [Designers, collaboration, invite, sharing]
@@ -93,6 +93,7 @@ No. Creating a draft doesn't make a report available. Anyone with an active repo
 - Use-case guide: [Give a stakeholder a specification to read without requesting a decision](give-a-stakeholder-a-specification-to-read-without-requesting-a-decision.md) if you already know what they need to read.
 - [Share a specification report by link](share-a-report-link.md) when a supplier needs a report to read.
 - [Prepare and send a client review](send-client-review.md) when a client needs to respond to selections.
+- Next: [Manage public item pages](manage-public-item-pages.md) if people on site need individual item details.
 
 ## Video
 
@@ -101,6 +102,8 @@ Video needed
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+Capability review: Save and send are distinct routes. The creation form doesn't submit projects or invitees. [Create dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collaborations/ui/CreateCollaborationModal.tsx); [collaboration routes](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/collaborations/collaborations.controller.ts).
 
 | Claim | Source |
 | --- | --- |

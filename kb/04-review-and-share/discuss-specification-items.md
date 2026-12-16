@@ -5,13 +5,13 @@ title: Discuss an item in Specifications
 meta_description: Start an item discussion in Specifications, mention a teammate, and find discussions you’re following.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 1
+order: 4
 plans: ["[NEEDS VERIFICATION: which plan tiers include item discussions]"]
 roles: [Workspace members who can open the project and its Specifications]
 status: In Review
 last_verified: null
-related: [specifications-project-specifications-overview, review-request-internal-approval, specifications-assign-item-quantities-by-area]
-prev: specifications-assign-item-quantities-by-area
+related: [review-get-decisions-on-guest-room-selections, specifications-project-specifications-overview, review-request-internal-approval, specifications-assign-item-quantities-by-area]
+prev: review-share-specification-without-a-decision
 next: review-request-internal-approval
 tags: [comments, specifications, discussion]
 faq:
@@ -85,7 +85,7 @@ The person who started it, the workspace owner, or a workspace admin.
 ## Related articles
 
 - [Project Specifications overview](../03-build-specifications/project-specifications-what-they-are-and-when-to-use-them.md) introduces the sheet and item details.
-- [Review and share](README.md#choose-a-starting-point) compares item discussions with the other review options.
+- The [guest-room decisions guide](get-decisions-on-your-guest-room-selections.md) shows when to ask a question and when to request sign-off.
 - [Request internal approval for specification items](request-internal-approval.md) when your team needs a recorded sign-off.
 
 ## Video
@@ -95,6 +95,8 @@ Video needed
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+Capability review: The item-scoped rail and thread endpoints distinguish project access from the right to resolve or reopen a thread. [Comment thread service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/comments/comment-threads.service.ts).
 
 | Claim | Source |
 | --- | --- |

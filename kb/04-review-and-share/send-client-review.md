@@ -5,12 +5,12 @@ title: Prepare and send a client review
 meta_description: Prepare a client proposal from selected specification items, add recipients, and send it through the Client portal.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 5
+order: 8
 plans: ["[NEEDS VERIFICATION: availability by plan]"]
 roles: [Project members with permission to edit Collaboration]
 status: In Review
 last_verified: null
-related: [review-find-client-review-templates, review-respond-to-client-review]
+related: [review-get-decisions-on-guest-room-selections, review-find-client-review-templates, review-respond-to-client-review]
 prev: review-find-client-review-templates
 next: review-respond-to-client-review
 tags: [client review, proposal, share, How-to, Designers]
@@ -51,7 +51,7 @@ You need a project with specification items and at least one recipient for an on
 
 ## Steps
 
-1. Set the scope: select the items in **All Items** in the project's **Specifications**.
+1. Set the scope: select the items in **All items** in the project's **Specifications**.
 2. Start the proposal: choose **Client review**.
 3. Name the decision: enter a **Proposal name**, such as “Guest-room bedside lighting”.
 4. Choose the review format: select a **Template** that matches the decision you need.
@@ -101,7 +101,7 @@ Use this for a client who needs you to handle delivery. If the client should ope
 
 ## Related articles
 
-- Compare ways to get a decision in [Review and share](README.md#choose-a-starting-point).
+- Follow the [guest-room decisions guide](get-decisions-on-your-guest-room-selections.md) to connect an internal sign-off with a client review.
 - Previous: [Find a client review template](find-client-review-templates.md).
 - Next: [What clients see when you send a review](respond-to-client-review.md).
 
@@ -112,6 +112,8 @@ Video needed
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+Capability review: The online path sends a version; offline publishing is a separate action and doesn't send the client email. [Composer delivery labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/clientPresentations.json); [proposal routes](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/client-presentations/client-presentations.controller.ts).
 
 | Claim | Source |
 | --- | --- |

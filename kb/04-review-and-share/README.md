@@ -10,7 +10,7 @@ Once you have items in your specification, decide what you need from the people 
 | [Get decisions on your guest-room selections](get-decisions-on-your-guest-room-selections.md) | Use-case guide | Designers | In Review |
 | [Give a stakeholder a specification to read without requesting a decision](give-a-stakeholder-a-specification-to-read-without-requesting-a-decision.md) | Use-case guide | Designers | In Review |
 
-## Tasks
+## Tasks and reference
 
 | Article | Type | Status |
 | --- | --- | --- |
@@ -19,13 +19,13 @@ Once you have items in your specification, decide what you need from the people 
 | [Start a presentation board](create-presentation-board.md) | How-to | In Review |
 | [Find a client review template](find-client-review-templates.md) | How-to | In Review |
 | [Prepare and send a client review](send-client-review.md) | How-to | In Review |
-| [Respond to a client review](respond-to-client-review.md) | How-to | In Review |
+| [What clients see when you send a review](respond-to-client-review.md) | Reference | In Review |
 | [Share a specification report by link](share-a-report-link.md) | How-to | In Review |
 | [Start a collaboration draft](start-collaboration-draft.md) | How-to | In Review |
 | [Manage public item pages](manage-public-item-pages.md) | How-to | In Review |
 
-All articles are In Review and unpublished. Production observations cover the client review template library, the start of the presentation board workflow, and the collaboration creation dialog. Comments, approvals, client delivery and responses, report links, and signed-out item access still need production walkthroughs.
+All 12 articles are In Review and unpublished. Their Evidence Logs distinguish the deployed-code review from existing production observations of the client review template library, the presentation board starting point and project picker, and the collaboration creation dialog. The other workflows still need production walkthroughs.
 
-Previous: [Build specifications](../03-build-specifications/). Next: [Budget and purchase](../05-budget-and-purchase/).
+Previous: [Assign item quantities by area](../03-build-specifications/assign-item-quantities-by-area.md). Next: [Build a project budget](../05-budget-and-purchase/build-project-budget.md).
 
 [Journey map](../../README.md)

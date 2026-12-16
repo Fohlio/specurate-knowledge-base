@@ -5,7 +5,7 @@ title: "Get decisions on your guest-room selections"
 meta_description: Resolve guest-room specification questions, get your team's sign-off, and ask the client to accept or refuse selected FF&E items.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 11
+order: 2
 plans: ["[NEEDS VERIFICATION: plan tiers for specification comments, internal approvals, and client review]"]
 roles: [Project members with Specifications access, Project members with Collaboration edit access for approval requests and client review, Invited client review recipients]
 status: In Review
@@ -62,14 +62,14 @@ Open the project with the guest-room items in **Specifications** and identify wh
 Resolve open questions before asking for sign-off, then send the client only the items you need them to decide on.
 
 1. Clarify the fixture detail: open its **Comments** in **Specifications**. Use **Write a comment** to ask about clearance. See [Discuss an item in Specifications](discuss-specification-items.md) for mentioning a teammate and closing the discussion.
-2. Ask the lead to sign off: select the guest-room items and choose **Request for approvals**. Set the **Approval name** and **Approvers** before using **Send request**. Track the current step in **Approvals**. See [Request internal approval for specification items](request-internal-approval.md).
+2. Ask the lead to sign off: select the guest-room items and choose **Request** → **Request for approvals**. Set the **Approval name** and **Approvers** before using **Send request**. Track the current step in **Specifications** → **Approvals**. See [Request internal approval for specification items](request-internal-approval.md).
 3. Match the template to the ask: in **Standards** → **Templates** → **Client review**, compare the sections. Start with **Product review** for item decisions, or compare **Finish and sample approval** if large finish images and a signature matter. See [Find a client review template](find-client-review-templates.md).
 
    ![Client review template cards and their sections in the library](../../assets/review-and-share/client-review-templates.png)
 
-4. Prepare the client proposal: select the intended items in the project's **All Items** and choose **Client review**. Name the proposal, choose the **Template**, and check the items and sections in **Live preview**.
+4. Prepare the client proposal: select the intended items in **Specifications** → **All items** and choose **Client review**. Name the proposal, choose the **Template**, and check the items and sections in **Live preview**.
 5. Send to the people who should decide: check the addresses in **Recipients**. Explain the ask in **Message in email** and check **Link expires** before choosing **Client portal** and selecting **Send proposal**. See [Prepare and send a client review](send-client-review.md).
-6. Follow the answers: point the client to [Respond to a client review](respond-to-client-review.md) for **Accept**, **Refuse**, and **Submit item review**. Open **Responses** in the project's **Client review** to see the submitted answers for that version.
+6. Follow the answers: use [What clients see when you send a review](respond-to-client-review.md) to tell the client what to expect. Open **Responses** in the project's **Client review** to see the submitted answers for that version.
 
 ### Tips from the team
 
@@ -81,7 +81,7 @@ Resolve open questions before asking for sign-off, then send the client only the
 
 - Resolving a comment doesn't record a formal approval.
 - The template library is for comparison; browsing it doesn't create or send a proposal.
-- An invited client can't edit submitted item decisions for that version. If selections change, [send a new version](send-client-review.md#correct-a-sent-proposal-or-stop-access) and check responses for that version.
+- An invited client can't edit submitted item decisions for that version. If selections change, [send a new version](send-client-review.md#tips-and-variations) and check responses for that version.
 
 ## Expected result
 
@@ -132,6 +132,8 @@ Video needed
 
 ### Evidence Log
 
+Capability review: Code-traced against the pinned deployment. Specifications → Approvals tracks team sign-off; invited recipients' decisions are tied to the version shared. [Specifications tabs](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/StatusTabs.tsx); [recipient review service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/client-presentations/client-presentation-reviews.service.ts).
+
 | Claim | Source |
 | --- | --- |
 | Item-level discussion, replies, and resolution separate from approvals | [Item comments Evidence Log](discuss-specification-items.md#evidence-log); project rail and English labels at frontend SHA `816565bb19d828c95dc378125af44f0e15656f2d`. Code-traced. |
@@ -143,8 +145,6 @@ Video needed
 Last verified in prod: Not independently walked end to end; the template library and cards were observed on 2026-12-15 by Devin.
 
 Human-edited sections: None.
-
-Independent capability review: Pending with the Stage 4 reviewer.
 
 Gap classification: NEW in this repo.
 

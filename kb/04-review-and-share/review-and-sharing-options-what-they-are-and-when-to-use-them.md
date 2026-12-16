@@ -5,13 +5,13 @@ title: "Review and sharing options: what they are and when to use them"
 meta_description: Choose how to discuss, present, approve, or share FF&E selections based on who needs access and whether they need to respond.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 10
+order: 1
 plans: ["[NEEDS VERIFICATION: availability by plan for each review and sharing option]"]
 roles: ["[NEEDS VERIFICATION: project and workspace permissions for each option]"]
 status: In Review
 last_verified: null
 related: [review-get-decisions-on-guest-room-selections, review-share-specification-without-a-decision, review-request-internal-approval, review-create-presentation-board, review-send-client-review, review-share-a-report-link, review-start-collaboration-draft, review-manage-public-item-pages]
-prev: review-manage-public-item-pages
+prev: specifications-assign-item-quantities-by-area
 next: review-get-decisions-on-guest-room-selections
 tags: [Designers, Feature overview, review, sharing]
 faq:
@@ -32,7 +32,7 @@ Choose the right way to show your selections, get a decision, or give someone a 
 | What you need | Where to start | Who gets access and what they do |
 | --- | --- | --- |
 | Clarify a bedside light's clearance | [Discuss the item](discuss-specification-items.md) | Teammates with project access read and reply in the item discussion. Resolving a discussion isn't approval. |
-| Get a project lead's sign-off on casegoods | [Request internal approval](request-internal-approval.md) | Assigned project approvers act on the selected items in the current step of **Approvals**. |
+| Get a project lead's sign-off on casegoods | [Request internal approval](request-internal-approval.md) | Assigned project approvers act on the selected items in the current step in **Specifications** → **Approvals**. |
 | Show how lobby finishes and furnishings work together | [Start a presentation board](create-presentation-board.md) | You prepare slides within a project. Starting the board doesn't give an outside recipient access or request a decision. |
 | Ask the client to accept or refuse guest-room fixtures | [Send a client review](send-client-review.md) | Invited recipients get a proposal link, not a public report link. Item decisions and signing depend on the proposal sections. |
 | Give a contractor a lighting schedule to read | [Share a report link](share-a-report-link.md) | Anyone with the active link can read the published report in a browser without signing in. There are no item decision controls. |
@@ -102,6 +102,8 @@ Video needed
 
 ### Evidence Log
 
+Capability review: Code-traced against the pinned deployment. Internal approvals and client reviews are distinct tabs in Specifications; publishing a report is a separate action. [Specifications tabs](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/StatusTabs.tsx); [report-share service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/report-shares/report-shares.service.ts).
+
 | Claim | Source |
 | --- | --- |
 | Project discussion access and internal approval by assigned approvers and current step | [Item comments Evidence Log](discuss-specification-items.md#evidence-log) and [internal approval Evidence Log](request-internal-approval.md#evidence-log), including the deployed [approval review service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/approvals/approval-review.service.ts). Code-traced; not walked end to end. |
@@ -114,8 +116,6 @@ Video needed
 Last verified in prod: Not independently walked end to end. Prior production observations were limited to the presentation starting flow, client review template library, and collaboration draft dialog.
 
 Human-edited sections: None.
-
-Independent capability review: Pending with the Stage 4 reviewer.
 
 Gap classification: NEW in this repo.
 

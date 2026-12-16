@@ -5,12 +5,12 @@ title: What clients see when you send a review
 meta_description: See what clients can open, decide, and sign from a SpeCurate review invitation, and help them if they get stuck.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 6
+order: 9
 plans: ["[NEEDS VERIFICATION: availability by plan]"]
 roles: [Designers who send client reviews, Invited client review recipients]
 status: In Review
 last_verified: null
-related: [review-send-client-review, review-share-a-report-link]
+related: [review-get-decisions-on-guest-room-selections, review-send-client-review, review-share-a-report-link]
 prev: review-send-client-review
 next: review-share-a-report-link
 tags: [client portal, proposal, feedback, Reference, Designers]
@@ -92,7 +92,7 @@ No. If the proposal asks for a signature, the client uses the separate signing c
 
 ## Related articles
 
-- Compare ways to get a decision in [Review and share](README.md#choose-a-starting-point).
+- See how client responses fit into the [guest-room decisions guide](get-decisions-on-your-guest-room-selections.md).
 - Previous: [Prepare and send a client review](send-client-review.md).
 - Next: [Share a specification report by link](share-a-report-link.md).
 
@@ -103,6 +103,8 @@ Video needed
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+Capability review: Guest proposal routes, review finalization and document signing are distinct; the guest is not made a workspace member by the invitation. [Guest routes](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/client-presentations/client-presentation-guest.controller.ts); [review service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/client-presentations/client-presentation-reviews.service.ts); [recipient labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/presentationReview.json).
 
 | Claim | Source |
 | --- | --- |

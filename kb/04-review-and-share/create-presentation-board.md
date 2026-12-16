@@ -5,12 +5,12 @@ title: Start a presentation board
 meta_description: Choose a blank board or a Fohlio template and start a presentation for your project.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 3
+order: 6
 plans: ["[NEEDS VERIFICATION: which plan tiers include Specifications Edit for presentations]"]
 roles: [Workspace members with Specifications Edit on a writable project]
 status: In Review
 last_verified: null
-related: [review-request-internal-approval, review-find-client-review-templates]
+related: [review-and-sharing-options-overview, review-request-internal-approval, review-find-client-review-templates, review-share-a-report-link]
 prev: review-request-internal-approval
 next: review-find-client-review-templates
 tags: [presentation, board, design]
@@ -88,7 +88,7 @@ No. Preparing and sending a client review is a separate action.
 
 ## Related articles
 
-- [Review and share](README.md#choose-a-starting-point) compares boards with client review and report links.
+- The [review and sharing overview](review-and-sharing-options-what-they-are-and-when-to-use-them.md) explains when to start a board instead of sending a client review or report link.
 - [Find a client review template](find-client-review-templates.md) when you're ready to prepare a proposal that asks for decisions.
 - [Share a specification report by link](share-a-report-link.md) if the recipient only needs to read the report.
 
@@ -99,6 +99,8 @@ Video needed
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+Capability review: The project picker in the workspace gallery selects the board's owning project; saving requires Specifications access and project write access. [Board creation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/presentations/ui/gallery/useStartPresentation.ts); [presentations controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/presentations/presentations.controller.ts).
 
 | Claim | Source |
 | --- | --- |

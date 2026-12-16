@@ -5,14 +5,14 @@ title: "Give a stakeholder a specification to read without requesting a decision
 meta_description: Share a scoped PDF specification report by link, check when access ends, and replace the report if the specification changes.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 12
+order: 3
 plans: ["[NEEDS VERIFICATION: plan tiers for PDF specification reports and report share links]"]
 roles: [Project members with permission to edit the project and access specification reports]
 status: In Review
 last_verified: null
-related: [review-and-sharing-options-overview, review-get-decisions-on-guest-room-selections, review-share-a-report-link, review-send-client-review, review-manage-public-item-pages, budget-purchase-request-supplier-quotes]
+related: [review-and-sharing-options-overview, review-get-decisions-on-guest-room-selections, review-discuss-specification-items, review-share-a-report-link, review-send-client-review, review-manage-public-item-pages, budget-purchase-request-supplier-quotes]
 prev: review-get-decisions-on-guest-room-selections
-next: budget-purchase-build-project-budget
+next: review-discuss-specification-items
 tags: [Designers, Use-case guide, specification-reports, sharing]
 faq:
   - q: Does the reader need an account to open the report?
@@ -62,7 +62,7 @@ Generate the PDF for the intended scope, check what it contains, then share the 
 1. Start the report: in **Specifications**, open **Report** and choose **Create PDF report**.
 2. Limit the scope: choose the report format and scope for the guest-room fixtures.
 3. Check the generated preview: confirm it shows the right items and fields and leaves out anything the reader doesn't need.
-4. Make it available: open **Share this report** and select **Create link**.
+4. Publish the snapshot: select **Share** in the preview. SpeCurate opens **Share this report** with the link when it's ready.
 5. Check when access ends: read **Available until** before offering access for a particular period.
 6. Send the link: select **Copy** and tell the recipient which part of the specification the report covers. See [Share a specification report by link](share-a-report-link.md) for access management.
 
@@ -110,7 +110,7 @@ No. The report is for reading. Use a client review if you need an invited recipi
 
 ## Related articles
 
-Use [Share a specification report by link](share-a-report-link.md) for the detailed sharing and revocation steps. If the next task is to collect supplier pricing rather than just send a reference copy, [request supplier quotes](../05-budget-and-purchase/request-supplier-quotes.md).
+Use [Share a specification report by link](share-a-report-link.md) for sharing and revocation. If a teammate needs to clarify a line before you share it, [discuss the item in Specifications](discuss-specification-items.md). If you need supplier pricing rather than a reference copy, [request supplier quotes](../05-budget-and-purchase/request-supplier-quotes.md).
 
 - [Compare review and sharing options](review-and-sharing-options-what-they-are-and-when-to-use-them.md).
 - [Manage public item pages](manage-public-item-pages.md).
@@ -123,6 +123,8 @@ Video needed
 
 ### Evidence Log
 
+Capability review: Code-traced against the pinned deployment. The preview **Share** action creates the browser-viewable report snapshot before the modal opens. [Report drawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/reporting/ui/ReportGenerationDrawer.tsx); [snapshot service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/report-shares/report-shares.service.ts).
+
 | Claim | Source |
 | --- | --- |
 | PDF generation entry, share controls, expiry, revocation, and sender access | [Report link Evidence Log](share-a-report-link.md#evidence-log), including deployed [Specifications report actions](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/specifications-toolbar-actions.tsx), report drawer, and share labels. Code-traced; there is no verified Stage 4 report screenshot to reuse. |
@@ -133,8 +135,6 @@ Video needed
 Last verified in prod: Not independently walked end to end; evidence is deployed code.
 
 Human-edited sections: None.
-
-Independent capability review: Pending with the Stage 4 reviewer.
 
 Gap classification: NEW in this repo.
 

@@ -5,12 +5,12 @@ title: Find a client review template
 meta_description: Find SpeCurate’s built-in client review templates and compare which sections each one includes.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 4
+order: 7
 plans: ["[NEEDS VERIFICATION: client review template plan coverage]"]
-roles: [Workspace members with access to report templates]
+roles: [Workspace members with Specifications and Report Templates access]
 status: In Review
 last_verified: '2026-12-15'
-related: [review-send-client-review, review-respond-to-client-review]
+related: [review-get-decisions-on-guest-room-selections, review-send-client-review, review-respond-to-client-review]
 prev: review-create-presentation-board
 next: review-send-client-review
 tags: [client review, templates, proposals, How-to, Designers]
@@ -46,7 +46,7 @@ Check that you're in the right workspace and can open **Templates** under **Stan
 - Article type: How-to
 - Persona: Designers
 - Plan: [NEEDS VERIFICATION: client review template plan coverage.]
-- Role: Workspace member with access to report templates.
+- Role: Workspace member with **Specifications** and **Report Templates** access. The proposal composer also lists usable templates for eligible project members who don't manage the library.
 
 ## Steps
 
@@ -97,7 +97,7 @@ Open **Standards**, select **Templates**, and open the **Client review** tab.
 
 **Which template is for reviewing individual products?**
 
-**Product review** includes an **Items to review** section for the client to accept or refuse items.
+**Product review** includes an **Items for your review** section for the client to accept or refuse items.
 
 **Which template is for reviewing changed prices?**
 
@@ -107,7 +107,7 @@ If there isn't an earlier published proposal with prices to compare, review the 
 
 ## Related articles
 
-- Compare when to ask for a decision or share information in [Review and share](README.md#choose-a-starting-point).
+- See how to choose a template for a real task in the [guest-room decisions guide](get-decisions-on-your-guest-room-selections.md).
 - Next: [Prepare and send a client review](send-client-review.md).
 - [What clients see when you send a review](respond-to-client-review.md).
 
@@ -118,6 +118,8 @@ Video needed
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+Capability review: The library requires both Specifications and Report Templates; the usable-template endpoint for the composer does not require Report Templates. [Template controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/client-review-templates/client-review-templates.controller.ts); [built-in templates](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/client-review-templates/system-client-review-templates.ts).
 
 | Claim | Source |
 | --- | --- |

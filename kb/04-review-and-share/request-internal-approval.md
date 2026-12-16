@@ -5,12 +5,12 @@ title: Request internal approval for specification items
 meta_description: Send selected specification items for internal approval and track the request on the Approvals tab.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 2
+order: 5
 plans: ["[NEEDS VERIFICATION: which plan tiers include Collaboration Edit]"]
 roles: [Workspace members with Collaboration Edit on a writable project]
 status: In Review
 last_verified: null
-related: [review-discuss-specification-items, review-create-presentation-board]
+related: [review-get-decisions-on-guest-room-selections, review-discuss-specification-items, review-create-presentation-board]
 prev: review-discuss-specification-items
 next: review-create-presentation-board
 tags: [approvals, internal review, specifications]
@@ -55,7 +55,7 @@ You need **Collaboration** Edit access, a writable project rather than a prototy
 
 ## Expected result
 
-The request appears in the project's **Approvals** view. Approvers on the current step can decide each item and then sign off on the step. If several people share a step, it waits for all of them to sign off before advancing. Later approvers see **Waiting for the previous step** until it's their turn.
+The request appears in **Specifications** → **Approvals**. Approvers on the current step can decide each item and then sign off on the step. If several people share a step, it waits for all of them to sign off before advancing. Later approvers see **Waiting for the previous step** until it's their turn.
 
 ### Tips and variations
 
@@ -87,7 +87,7 @@ No. **Approvals** route sign-off to the project team. **Client review** sends a 
 
 ## Related articles
 
-- [Review and share](README.md#choose-a-starting-point) compares internal approval, item comments, and client review.
+- The [guest-room decisions guide](get-decisions-on-your-guest-room-selections.md) shows where internal approval fits between item comments and client decisions.
 - [Start a presentation board](create-presentation-board.md) to show how selections work together.
 - [Prepare and send a client review](send-client-review.md) if you need an external decision.
 
@@ -98,6 +98,8 @@ Video needed
 <!-- INTERNAL -->
 
 ### Evidence Log
+
+Capability review: The deployed project sheet renders **Approvals** as its own tab, not under **Reviews**. [Specifications tab labels and rendering](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-items/ui/StatusTabs.tsx); [approval decision and sign-off endpoints](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/approvals/approvals.controller.ts).
 
 | Claim | Source |
 | --- | --- |
@@ -110,7 +112,7 @@ Last verified in prod: Not yet verified end to end.
 
 [NEEDS VERIFICATION: Confirm exact selection menu and request fields, sending and reviewer decisions, plan/role variants, and capture screenshots.]
 
-[NEEDS VERIFICATION: The pinned source places Approvals directly in Specifications. A newer source checkout says Reviews → Approvals; verify the deployed location before publishing.]
+[NEEDS VERIFICATION: confirm the Specifications tab and send/sign-off workflow live with authorized test data before publishing.]
 
 Human-edited sections: None.
 

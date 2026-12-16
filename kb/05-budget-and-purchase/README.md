@@ -15,7 +15,7 @@ Move from planned costs to quotes, orders, receipts, and invoices. These article
 11. [Record a goods receipt](record-goods-receipt.md).
 12. [Match a supplier invoice](match-supplier-invoice.md).
 
-Previous: [Review and share](../04-review-and-share/). Next: [Administer and integrate](../06-administer-and-integrate/).
+Previous: [Manage public item pages](../04-review-and-share/manage-public-item-pages.md). Next: [Administer and integrate](../06-administer-and-integrate/).
 
 [Journey map](../../README.md)
 
