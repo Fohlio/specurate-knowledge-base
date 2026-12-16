@@ -5,12 +5,12 @@ title: "Check whether your workspace is connected to the right Autodesk hub"
 meta_description: "Check the connected Autodesk account and find the expected hub and project before your specification team looks for a model."
 module: Integrations
 stage: 06-administer-and-integrate
-order: 9
+order: 10
 plans: ["[NEEDS VERIFICATION: named production plan tiers for Specifications access]"]
 roles: [Workspace members with Specifications view access; Account Owner or workspace Admin with Specifications edit access to change the connection]
 status: In Review
 last_verified: null
-related: [admin-autodesk-connection-overview, admin-connect-autodesk]
+related: [admin-connect-autodesk, admin-autodesk-connection-overview]
 prev: admin-autodesk-connection-overview
 next: admin-connect-autodesk
 tags: [Owner (leaders), Use-case guide, autodesk, integrations]
@@ -41,7 +41,9 @@ The right workspace, the right Autodesk email, and access to the right project a
 
 ### Example scenario
 
-A studio is getting ready to specify guest-room finishes. The project lead gets the hub and project names from the BIM coordinator, checks the active SpeCurate workspace, and compares the connected email with the one the coordinator expects. If the project still doesn't appear, the lead asks the coordinator to confirm access for that email in Autodesk before changing the workspace connection.
+A studio is getting ready to specify guest-room finishes. The project lead gets the hub and project names from the BIM coordinator, then checks the active workspace and connected email.
+
+If the project still doesn't appear, the lead asks the coordinator to confirm access for that email in Autodesk before changing the workspace connection.
 
 ## Before you start
 
@@ -51,9 +53,11 @@ This guide is for **Owner (leaders)**. To check the account and browse hubs, you
 
 ## Steps
 
-1. **Confirm the SpeCurate workspace.** [Check the active workspace](../01-getting-started/find-your-workspace.md) and switch if needed.
-2. **Check the connected account.** Open **Data & API** → **Autodesk** and compare the email beside **Autodesk:** with the intended account. If the workspace isn't connected, ask an Account Owner or workspace Admin with **Specifications** edit access to [connect Autodesk](connect-autodesk.md).
-3. **Find the expected project.** Expand **Autodesk hubs**. If hub names appear, expand the expected hub and look for the project. If the account can access only one hub, its projects appear directly under **Autodesk hubs** without a separate hub name.
+1. Confirm the SpeCurate workspace: [check the active workspace](../01-getting-started/find-your-workspace.md) and switch if needed.
+2. Check the connected account: open **Data & API** → **Autodesk** and compare the email beside **Autodesk:** with the intended account.
+3. Find the expected project: expand **Autodesk hubs**. If hub names appear, expand the expected hub and look for the project. If the account can access only one hub, its projects appear directly under **Autodesk hubs**.
+
+If the workspace isn't connected, ask the Account Owner or a workspace Admin with **Specifications** edit access to [connect Autodesk](connect-autodesk.md).
 
 ### Tips
 
@@ -108,6 +112,8 @@ Video needed
 Last verified in prod: Not yet verified. The scenario and steps are based on production-branch code, not a connected production walkthrough.
 
 Human-edited sections: None.
+
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
 
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
 

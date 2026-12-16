@@ -5,15 +5,15 @@ title: Check AI credit usage
 meta_description: "Review the Lio credits your workspace has used this month and compare them with its monthly allotment."
 module: Billing & Plans
 stage: 06-administer-and-integrate
-order: 6
+order: 7
 plans: ["[NEEDS VERIFICATION: AI credit allowances and eligible seat types across plan tiers]"]
 roles: [Account Owner or workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
-related: [admin-review-license-seats, admin-create-a-sandbox]
+related: [admin-review-license-seats, admin-create-a-sandbox, admin-licenses-seats-and-billing-overview, admin-check-seat-coverage]
 prev: admin-review-license-seats
 next: admin-create-a-sandbox
-tags: [billing, ai-credits, lio]
+tags: [Owner (leaders), How-to, billing, ai-credits, lio]
 faq:
   - q: "Where do I find Lio credit usage?"
     a: "Open Billing in Workspace settings. Select AI credits if Billing shows a choice of sections."
@@ -29,7 +29,7 @@ faq:
 
 ## Summary
 
-See how many AI credits your workspace has used this cycle without changing the plan or anyone’s access. In **Workspace settings**, open **Billing** and select **AI credits** if you’re the Account Owner.
+See how many AI credits your workspace has used this cycle without changing the plan or anyone’s access. In **Workspace settings**, open **Billing**: usage opens directly for Admins, and the Account Owner selects **AI credits**.
 
 ### When to check AI credits
 
@@ -37,7 +37,7 @@ If your team has been using Lio to work on lobby furniture specifications, check
 
 ## Before you start
 
-You need to be the Account Owner or a workspace Admin. Make sure you’re in the workspace you want to review.
+You need to be the Account Owner or a workspace Admin. Switch to the live workspace you want to review; the **Billing** tab isn't shown in a sandbox.
 
 - Article type: How-to
 - Persona: Owner (leaders)
@@ -89,6 +89,8 @@ The cycle starts on the first day of the calendar month in UTC.
 
 - [Review license seats](review-license-seats.md)
 - [Create a sandbox](create-a-sandbox.md)
+- [Licenses, seats, and billing: what they are and when to use them](licenses-seats-and-billing-what-they-are-and-when-to-use-them.md)
+- [Check seat coverage before staffing a specification project](check-seat-coverage-before-staffing-a-specification-project.md)
 
 ## Video
 
@@ -100,6 +102,7 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
+| Billing isn't shown in a sandbox. | Deployed [Workspace settings tab filter](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/PeopleLicensesShell.tsx#L115-L129). |
 | **Billing**, **AI credits**, and the current-cycle view | Production [Billing](https://app.specurate.com/settings/billing) and [Admin empty state](../../assets/06-administer-and-integrate/billing.png). Deployed [BillingView](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/%28dashboard%29/settings/%28people-licenses%29/billing/_components/BillingView.tsx#L54-L84), [AI usage view](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/ai-usage/ui/AiUsageView.tsx), and [current-cycle query](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/ai-usage/api/useAiUsage.ts). The [usage controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/assistant-usage/assistant-usage.controller.ts#L54-L83) requires Admin governance for the workspace summary and member breakdown. |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
 | **Credits used**, **Monthly allotment**, empty-state and retry labels | Deployed [UsageSummary](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/ai-usage/ui/UsageSummary.tsx) and [English billing labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/workspaceUsers.json#L794-L832). |
@@ -113,7 +116,7 @@ Self-check: Opened Billing as an Admin and verified the empty-state wording. No 
 
 Human-edited sections: None.
 
-Reviewer: Stage 6 deployed-code review; independent review pending.
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
 
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
 

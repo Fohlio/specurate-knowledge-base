@@ -33,7 +33,7 @@ Set spending allowances, compare them with your selections, and move from quotes
 
 All 19 articles are In Review and unpublished. Their Evidence Logs distinguish deployed-code review from the four previously observed workspace procurement lists. Populated project workflows, named plan tiers, and effective permissions still need a production walkthrough.
 
-Previous: [Manage public item pages](../04-review-and-share/manage-public-item-pages.md). Next: [Review your workspace details](../06-administer-and-integrate/review-workspace-details.md).
+Previous: [Manage public item pages](../04-review-and-share/manage-public-item-pages.md). Next: [Workspace and project access: what they are and when to use them](../06-administer-and-integrate/workspace-and-project-access-what-they-are-and-when-to-use-them.md).
 
 [Journey map](../../README.md)
 

@@ -10,9 +10,9 @@ plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
 roles: ["Workspace members with Financial & Procurement edit access and supplier-cost access"]
 status: In Review
 last_verified: '2026-12-15'
-related: [budget-purchase-check-supplier-invoice, budget-purchase-issue-purchase-order, budget-purchase-record-goods-receipt, admin-review-workspace-details]
+related: [budget-purchase-check-supplier-invoice, budget-purchase-issue-purchase-order, budget-purchase-record-goods-receipt, admin-workspace-and-project-access-overview]
 prev: budget-purchase-check-supplier-invoice
-next: admin-review-workspace-details
+next: admin-workspace-and-project-access-overview
 tags: [Financial people, How-to, procurement, match-supplier-invoice]
 faq:
   - q: "What does three-way matching compare?"
@@ -87,7 +87,7 @@ No. Submitting runs the match. Recording a payment is separate.
 
 - [Check a supplier invoice against the order and delivery](check-a-supplier-invoice-against-the-order-and-delivery.md).
 - If the match is waiting for goods you've accepted, [record a goods receipt](record-goods-receipt.md), then check the invoice status again.
-- Next in the journey: [Review your workspace details](../06-administer-and-integrate/review-workspace-details.md).
+- Next in the journey: [Workspace and project access: what they are and when to use them](../06-administer-and-integrate/workspace-and-project-access-what-they-are-and-when-to-use-them.md).
 
 ## Video
 

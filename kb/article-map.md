@@ -53,16 +53,19 @@ The current types are inferred from the articles' purpose; the existing metadata
 | [Record a goods receipt](05-budget-and-purchase/record-goods-receipt.md) | How-to | How-to | Procurement agents | Budget and purchase | Rewrite |
 | [Check a supplier invoice against the order and delivery](05-budget-and-purchase/check-a-supplier-invoice-against-the-order-and-delivery.md) | — | Use-case guide | Financial people | Budget and purchase | New |
 | [Match a supplier invoice](05-budget-and-purchase/match-supplier-invoice.md) | How-to | How-to | Financial people | Budget and purchase | Rewrite |
+| [Workspace and project access: what they are and when to use them](06-administer-and-integrate/workspace-and-project-access-what-they-are-and-when-to-use-them.md) | — | Feature overview | Owner (leaders) | Administer and integrate | New |
 | [Review your workspace details](06-administer-and-integrate/review-workspace-details.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
-| [Create a sandbox](06-administer-and-integrate/create-a-sandbox.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
 | [Invite someone to your workspace](06-administer-and-integrate/invite-a-workspace-member.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
-| Add a workspace region | How-to | How-to | Owner (leaders) | Administer and integrate | Merged into [Set up regions](02-set-up-a-project/set-up-regions.md) |
-| Add a workspace location | How-to | How-to | Owner (leaders) | Administer and integrate | Merged into [Add and manage locations](02-set-up-a-project/add-a-location.md) |
+| [Licenses, seats, and billing: what they are and when to use them](06-administer-and-integrate/licenses-seats-and-billing-what-they-are-and-when-to-use-them.md) | — | Feature overview | Owner (leaders) | Administer and integrate | New |
+| [Check seat coverage before staffing a specification project](06-administer-and-integrate/check-seat-coverage-before-staffing-a-specification-project.md) | — | Use-case guide | Owner (leaders) | Administer and integrate | New |
 | [Review license seats](06-administer-and-integrate/review-license-seats.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
 | [Check AI credit usage](06-administer-and-integrate/check-ai-credit-usage.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
+| [Create a sandbox](06-administer-and-integrate/create-a-sandbox.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
 | [Autodesk connection: what it is and when to use it](06-administer-and-integrate/autodesk-connection-what-it-is-and-when-to-use-it.md) | — | Feature overview | Owner (leaders) | Administer and integrate | New |
 | [Check whether your workspace is connected to the right Autodesk hub](06-administer-and-integrate/check-whether-your-workspace-is-connected-to-the-right-autodesk-hub.md) | — | Use-case guide | Owner (leaders) | Administer and integrate | New |
 | [Connect Autodesk to your workspace](06-administer-and-integrate/connect-autodesk.md) | How-to | How-to | Owner (leaders) | Administer and integrate | Rewrite |
+| Add a workspace region | How-to | How-to | Owner (leaders) | Administer and integrate | Merged into [Set up regions](02-set-up-a-project/set-up-regions.md) |
+| Add a workspace location | How-to | How-to | Owner (leaders) | Administer and integrate | Merged into [Add and manage locations](02-set-up-a-project/add-a-location.md) |
 | [Get a new SpeCurate sign-in link](07-troubleshoot/get-a-new-sign-in-link.md) | Troubleshooting | Troubleshooting | Designers | Troubleshoot | Rewrite |
 | [Reset your SpeCurate password](07-troubleshoot/reset-your-password.md) | Troubleshooting | Troubleshooting | Designers | Troubleshoot | Rewrite |
 | [What to do when a project won't open](07-troubleshoot/open-an-unavailable-project.md) | Troubleshooting | Troubleshooting | Designers | Troubleshoot | Rewrite |

@@ -5,15 +5,15 @@ title: Review license seats
 meta_description: "Check who holds a workspace license seat before staffing a project or following up on an access request."
 module: Billing & Plans
 stage: 06-administer-and-integrate
-order: 5
+order: 6
 plans: ["[NEEDS VERIFICATION: available licenses and seat displays across plans]"]
 roles: [Account Owner or workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
-related: [admin-invite-a-workspace-member, project-setup-give-a-team-project-access, admin-check-ai-credit-usage]
-prev: admin-invite-a-workspace-member
+related: [project-setup-give-a-team-project-access, admin-invite-a-workspace-member, admin-check-ai-credit-usage, admin-check-seat-coverage]
+prev: admin-check-seat-coverage
 next: admin-check-ai-credit-usage
-tags: [licenses, workspace-settings, seats]
+tags: [Owner (leaders), How-to, licenses, workspace-settings, seats]
 faq:
   - q: "Where do I find which licenses are enabled?"
     a: "Open Licenses in Workspace settings."
@@ -37,7 +37,7 @@ Before staffing a hotel guest-room refresh, check the **Spec** roster to see whi
 
 ## Before you start
 
-You need to be the Account Owner or a workspace Admin. Check that you’re in the workspace whose licenses you want to review.
+You need to be the Account Owner or a workspace Admin. Open the live workspace whose licenses you want to review; the **Licenses** tab isn't shown in a sandbox.
 
 - Article type: How-to
 - Persona: Owner (leaders)
@@ -94,6 +94,7 @@ Yes. A team can grant a license seat. Check the source shown on the holder’s e
 - [Give a team access to projects by region or location](../02-set-up-a-project/give-a-team-project-access.md) if the designers hold seats but still need project access.
 - [Invite someone to your workspace](invite-a-workspace-member.md) if they haven’t joined yet.
 - [Check AI credit usage](check-ai-credit-usage.md) to review Lio usage separately from seats.
+- Use-case guide: [Check seat coverage before staffing a specification project](check-seat-coverage-before-staffing-a-specification-project.md).
 
 ## Video
 
@@ -105,6 +106,7 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
+| The **Licenses** tab is for the live workspace. | Deployed [Workspace settings tab filter](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/PeopleLicensesShell.tsx#L115-L129) and [seat controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-licenses/license-seats.controller.ts#L60-L67). |
 | **Licenses**, **Manage seats**, **People**, and **Seat holders** | Production [Licenses](https://app.specurate.com/settings/licenses), [license cards](../../assets/06-administer-and-integrate/licenses.png), and [seat roster](../../assets/06-administer-and-integrate/license-detail.png). Private roster details and counts are obscured. Deployed [LicenseDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/licenses/LicenseDrawer.tsx) and [workspace licenses controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-licenses/workspace-licenses.controller.ts). |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
 | **Couldn't load licenses**, **Retry**, and the two empty-state labels | Deployed [LicensesView](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/LicensesView.tsx#L330-L366), [English error labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/workspaceUsers.json#L695-L699), and [English empty-state labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/workspaceUsers.json#L785-L790). The empty-state title depends on whether the Account Owner has available license offers. |
@@ -117,7 +119,7 @@ Self-check: As an Admin, opened **Licenses**, selected **Manage seats** on **Spe
 
 Human-edited sections: None.
 
-Reviewer: Stage 6 deployed-code review; independent review pending.
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
 
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
 

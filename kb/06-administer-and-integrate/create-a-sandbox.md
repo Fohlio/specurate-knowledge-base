@@ -2,18 +2,18 @@
 id: admin-create-a-sandbox
 slug: create-a-sandbox
 title: Create a sandbox
-meta_description: "Create a separate sandbox from a live workspace to try the API without making changes to the live workspace."
+meta_description: "Create a separate sandbox to rehearse a workflow with test data without changing your live projects."
 module: Users & Permissions
 stage: 06-administer-and-integrate
-order: 7
+order: 8
 plans: ["[NEEDS VERIFICATION: sandbox availability and allowances by plan]"]
 roles: [Account Owner or workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
-related: [admin-check-ai-credit-usage, admin-connect-autodesk]
+related: [onboarding-find-your-workspace, onboarding-workspaces-overview, admin-invite-a-workspace-member, admin-autodesk-connection-overview]
 prev: admin-check-ai-credit-usage
 next: admin-autodesk-connection-overview
-tags: [Owner (leaders), How-to, sandbox, workspace-settings, api]
+tags: [Owner (leaders), How-to, sandbox, workspace-settings]
 faq:
   - q: "Can I create a sandbox inside another sandbox?"
     a: "No. Create it from the live workspace."
@@ -29,15 +29,15 @@ faq:
 
 ## Summary
 
-Create a sandbox to test an API integration without using a live project's data. The sandbox is a separate workspace that doesn't start with a copy of your live projects.
+Create a sandbox to try a workflow without changing your live projects. The sandbox is a separate workspace that doesn't start with a copy of those projects.
 
 ### When to create a sandbox
 
-If you're preparing an integration for a hotel rollout, use a fictional guest-room spec for your first test instead of the project's live specification. Use fictional records even if a live project has restricted access: the sandbox isn't private to its creator.
+If you're preparing for a hotel rollout, rehearse the setup with a fictional guest-room spec instead of the project's live specification. Use fictional records even if a live project has restricted access: the sandbox isn't private to its creator.
 
 ## Before you start
 
-Start in the live workspace, not in another sandbox. Pick a name that tells teammates what you're testing, such as “Guest-room API rehearsal.”
+Start in the live workspace, not in another sandbox. Pick a name that tells teammates what you're testing, such as “Guest-room spec rehearsal.”
 
 - Article type: How-to
 - Persona: Owner (leaders)
@@ -60,7 +60,7 @@ Start in the live workspace, not in another sandbox. Pick a name that tells team
 
 The new sandbox appears in **Sandboxes**. Your teammates don't need a separate invitation: membership and workspace roles come from the live workspace. Individual live project restrictions aren't copied.
 
-Before writing test data, confirm that your integration targets the sandbox rather than the live workspace.
+Before entering test data, confirm the sandbox is the active workspace.
 
 ## Troubleshooting
 
@@ -90,9 +90,10 @@ Manage people in the live workspace. The sandbox gets its membership from there.
 
 ## Related articles
 
-- [Find and switch workspaces](../01-getting-started/find-your-workspace.md) before testing an integration.
+- [Find and switch workspaces](../01-getting-started/find-your-workspace.md) before entering test data.
 - [Workspaces: what they are and when to use them](../01-getting-started/workspaces-what-they-are-and-when-to-use-them.md)
 - [Invite someone to your live workspace](invite-a-workspace-member.md) if they need to join your team.
+- [Autodesk connection: what it is and when to use it](autodesk-connection-what-it-is-and-when-to-use-it.md)
 
 ## Video
 
@@ -115,8 +116,8 @@ Self-check: Deployed-code review only for this rewrite. Retained the prior produ
 
 Human-edited sections: None.
 
-Reviewer: Stage 6 workspace capability self-review; independent human review pending.
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
 
 Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
 
-[NEEDS VERIFICATION: verify creation, workspace switching, and an isolated API test with authorization; check sandbox allowances and the Account Owner limits screen.]
+[NEEDS VERIFICATION: verify creation, workspace switching, sandbox allowances, and the Account Owner limits screen. Confirm API availability and sandbox targeting separately before documenting an API workflow.]

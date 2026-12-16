@@ -82,6 +82,9 @@ teammates can use the site on a project.
 You can choose a region manually without entering a street address. If you used
 **From the address**, check **Region** in the list before using the site on a project.
 
+If you add a site before you know the address, ask the Account Owner or an Admin to
+update the saved location when the address is confirmed instead of adding a duplicate.
+
 The [workspace's **General** address](../06-administer-and-integrate/review-workspace-details.md) is for company details, not a substitute for a project location.
 
 ### Edit or delete a location

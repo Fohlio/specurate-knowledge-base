@@ -5,20 +5,20 @@ title: Invite someone to your workspace
 meta_description: Invite a teammate with the workspace role and project access they need. Review proposed access before sending the email.
 module: Users & Permissions
 stage: 06-administer-and-integrate
-order: 2
+order: 3
 plans: ["[NEEDS VERIFICATION: invitation options and seat behavior across plan variants]"]
 roles: [Account Owner or workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
-related: [admin-review-workspace-details, project-setup-set-up-regions]
+related: [admin-review-workspace-details, project-setup-set-up-regions, project-setup-team-site-access, admin-review-license-seats, admin-workspace-and-project-access-overview, admin-licenses-seats-and-billing-overview]
 prev: admin-review-workspace-details
-next: admin-review-license-seats
+next: admin-licenses-seats-and-billing-overview
 tags: [Owner (leaders), How-to, workspace-settings, invitations, roles]
 faq:
   - q: "Who can send workspace invitations?"
     a: "The Account Owner and workspace Admins can send invitations from the live workspace."
   - q: "What can an Admin manage?"
-    a: "An Admin can manage members, teams, and seats. Billing stays with the Account Owner."
+    a: "An Admin can manage members, teams, and seats and review AI credit usage. Only the Account Owner can open Plan in Billing and manage payments."
   - q: "Does the first Send invitation button send the email?"
     a: "No. It opens a confirmation where you review the proposed access before sending."
   - q: "Does the workspace role tell me which projects the person can access?"
@@ -54,7 +54,7 @@ Have the teammate's email address and decide which projects they need. Start in 
    ![Invite to workspace drawer with the role controls](../../assets/06-administer-and-integrate/invite.png)
 
 5. Identify the teammate: enter their address in **Team member email**.
-6. Set workspace authority: under **Role**, choose **Member** or **Admin**. Billing stays with the Account Owner.
+6. Set workspace authority: under **Role**, choose **Member** or **Admin**.
 7. Check team membership: use **Team** if the teammate should join a team.
 8. Check licensed access: review **License seats** if it's shown. A team can already include a seat, so check what's proposed.
 9. Scope the assignment: set **Project access** for a **Member** invitation. **Admin** already includes all projects.
@@ -84,7 +84,7 @@ The Account Owner and workspace Admins can send invitations from the live worksp
 
 **What can an Admin manage?**
 
-An Admin can manage members, teams, and seats. Billing stays with the Account Owner.
+An Admin can manage members, teams, and seats and review AI credit usage. Only the Account Owner can open **Plan** in **Billing** and manage payments.
 
 **Does the first Send invitation button send the email?**
 
@@ -98,8 +98,10 @@ Admin includes access to all projects. For a Member invitation, check the projec
 
 - [Review your workspace details](review-workspace-details.md)
 - [Set up regions](../02-set-up-a-project/set-up-regions.md)
-- [Give a project team access to the sites it works on](../02-set-up-a-project/give-a-project-team-access-to-the-sites-it-works-on.md)
+- Use-case guide: [Give a project team access to the sites it works on](../02-set-up-a-project/give-a-project-team-access-to-the-sites-it-works-on.md).
 - [Review license seats](review-license-seats.md)
+- [Workspace and project access: what they are and when to use them](workspace-and-project-access-what-they-are-and-when-to-use-them.md)
+- [Licenses, seats, and billing: what they are and when to use them](licenses-seats-and-billing-what-they-are-and-when-to-use-them.md)
 
 ## Video
 
@@ -111,6 +113,7 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
+| Admins can view AI credit usage; the Account Owner alone sees **Plan** and can start checkout or open the payment portal. | Deployed [BillingView](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/%28dashboard%29/settings/%28people-licenses%29/billing/_components/BillingView.tsx#L54-L67), [AI usage controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/assistant-usage/assistant-usage.controller.ts#L54-L83), and [billing controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/billing/billing.controller.ts#L55-L110). |
 | **People**, **Invite**, role choices, and the confirmation | Production [People](https://app.specurate.com/settings/users), [invitation form](../../assets/06-administer-and-integrate/invite.png), and [confirmation](../../assets/06-administer-and-integrate/invite-review.png). The confirmation was opened with a reserved example address; workspace seat counts are redacted. |
 | Permission, send vs. review, and invitation messages | Deployed [InviteDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteDrawer.tsx), [InviteConfirmModal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteConfirmModal.tsx), [English invitation labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/workspaceUsers.json#L1357), and [InvitationsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/invitations/invitations.controller.ts#L73-L121). The controller separates the read-only quote from sending and requires Admin governance for both. |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
@@ -124,7 +127,7 @@ Self-check: Deployed-code review only for this rewrite. The prior production wal
 
 Human-edited sections: None.
 
-Reviewer: Stage 6 workspace capability self-review; independent human review pending.
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
 
 Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
 

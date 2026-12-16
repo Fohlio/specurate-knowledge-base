@@ -78,6 +78,7 @@ Coverage suggests a region for new locations; it does not move existing location
 - Leave coverage blank for a grouping like *Pilot sites* that your team assigns by hand across markets.
 - To cover an entire country, select it in **Countries** and leave **States** blank.
 - SpeCurate considers matching state-specific regions before country-wide regions. If several regions could cover an address, check **Region** on the new location and choose the one your team expects.
+- Include a check for an active region on the location in your project setup checklist.
 - To edit a region, select its pencil icon, update the fields, and select **Save region**. Drag its row handle to reorder it, or use its archive icon to retire it.
 - To open the region list from **Projects**, select **Project fields**, then **Corporate regions**.
 

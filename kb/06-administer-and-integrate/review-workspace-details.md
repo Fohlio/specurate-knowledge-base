@@ -5,13 +5,13 @@ title: Review your workspace details
 meta_description: Check your studio's workspace name, legal name, default currency, and address, and know which corrections need the Account Owner.
 module: Users & Permissions
 stage: 06-administer-and-integrate
-order: 1
+order: 2
 plans: ["[NEEDS VERIFICATION: which plans expose Workspace settings]"]
 roles: [Account Owner or workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
-related: [admin-invite-a-workspace-member]
-prev: budget-purchase-match-supplier-invoice
+related: [admin-invite-a-workspace-member, project-setup-add-a-location, onboarding-workspaces-overview, admin-workspace-and-project-access-overview]
+prev: admin-workspace-and-project-access-overview
 next: admin-invite-a-workspace-member
 tags: [Owner (leaders), How-to, workspace-settings, address, currency]
 faq:
@@ -94,6 +94,7 @@ No. Review the workspace address in General and set up project locations separat
 - [Invite someone to your workspace](invite-a-workspace-member.md)
 - [Add and manage locations](../02-set-up-a-project/add-a-location.md) if you're setting up a site for projects.
 - [Workspaces: what they are and when to use them](../01-getting-started/workspaces-what-they-are-and-when-to-use-them.md)
+- [Workspace and project access: what they are and when to use them](workspace-and-project-access-what-they-are-and-when-to-use-them.md)
 
 ## Video
 
@@ -116,7 +117,7 @@ Self-check: Deployed-code review only for this rewrite. The prior Admin producti
 
 Human-edited sections: None.
 
-Reviewer: Stage 6 workspace capability self-review; independent human review pending.
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
 
 Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
 

@@ -5,7 +5,7 @@ title: "Autodesk connection: what it is and when to use it"
 meta_description: "Decide when to connect Autodesk so your SpeCurate workspace can browse the hubs and projects an Autodesk account can access."
 module: Integrations
 stage: 06-administer-and-integrate
-order: 8
+order: 9
 plans: ["[NEEDS VERIFICATION: named production plan tiers for Specifications access]"]
 roles: [Workspace members with Specifications view access to browse; Account Owner or workspace Admin with Specifications edit access to manage the connection]
 status: In Review
@@ -94,6 +94,8 @@ Video needed
 Last verified in prod: Not yet verified. The [connection how-to](connect-autodesk.md#evidence-log) records a prior production walkthrough up to Autodesk sign-in; it does not verify a connected workspace.
 
 Human-edited sections: None.
+
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
 
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
 

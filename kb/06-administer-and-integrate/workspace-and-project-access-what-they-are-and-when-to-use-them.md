@@ -5,14 +5,14 @@ title: "Workspace and project access: what they are and when to use them"
 meta_description: "Decide who should manage your SpeCurate workspace, which projects each teammate needs, and when to use teams to grant access."
 module: Users & Permissions
 stage: 06-administer-and-integrate
-order: 9
+order: 1
 plans: ["[NEEDS VERIFICATION: confirm availability of team and project access options by plan.]"]
 roles: [Account Owner or workspace Admin for workspace administration]
 status: In Review
 last_verified: null
-related: [admin-invite-a-workspace-member, admin-review-license-seats]
-prev: admin-connect-autodesk
-next: admin-licenses-seats-and-billing-overview
+related: [admin-invite-a-workspace-member, admin-check-seat-coverage, admin-review-workspace-details, admin-licenses-seats-and-billing-overview]
+prev: budget-purchase-match-supplier-invoice
+next: admin-review-workspace-details
 tags: [Owner (leaders), Feature overview, workspace access, project access]
 faq:
   - q: "Should I make someone an Admin so they can work on a project?"
@@ -31,7 +31,7 @@ Give teammates access to the projects they work on without making them workspace
 
 ## Before you start
 
-The Account Owner and workspace Admins can invite and manage workspace members. Start in **Workspace settings** → **People** to review the workspace roster and teams.
+This overview is for Owner (leaders). The Account Owner and workspace Admins can invite and manage members in the live workspace. Start in **Workspace settings** → **People** to review the roster and teams.
 
 [NEEDS VERIFICATION: confirm team and project access options across production plans and roles.]
 
@@ -77,6 +77,8 @@ No. A seat and project access answer different questions; check both.
 
 - [Invite someone to your workspace](invite-a-workspace-member.md)
 - [Check seat coverage before staffing a specification project](check-seat-coverage-before-staffing-a-specification-project.md)
+- [Review your workspace details](review-workspace-details.md)
+- [Licenses, seats, and billing: what they are and when to use them](licenses-seats-and-billing-what-they-are-and-when-to-use-them.md)
 
 ## Video
 
@@ -94,7 +96,7 @@ Video needed
 
 Last verified in production: Not yet verified for this article. No new screenshots or walkthrough.
 
-Reviewer: Independent Stage 6 capability reviewer pending; human approval pending.
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
 
 Human-edited sections: None.
 
