@@ -12,7 +12,7 @@ status: In Review
 last_verified: '2026-12-15'
 related: [onboarding-find-your-workspace, onboarding-navigate-specurate]
 prev: troubleshoot-reset-your-password
-next: null
+next: troubleshoot-account-and-project-access-overview
 tags: [projects, access, permissions, project-errors]
 faq:
   - q: Does “This project isn’t available” mean the project was deleted?
