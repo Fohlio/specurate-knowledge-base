@@ -10,9 +10,9 @@ plans: ["[NEEDS VERIFICATION: named production plan tiers for Specifications acc
 roles: [Account Owner or workspace Admin with Specifications edit access]
 status: In Review
 last_verified: '2026-12-15'
-related: [admin-autodesk-connection-overview, admin-check-autodesk-hub, troubleshoot-get-a-new-sign-in-link]
+related: [admin-autodesk-connection-overview, admin-check-autodesk-hub, troubleshoot-get-back-to-your-project]
 prev: admin-check-autodesk-hub
-next: troubleshoot-get-a-new-sign-in-link
+next: troubleshoot-get-back-to-your-project
 tags: [Owner (leaders), How-to, autodesk, integrations, bim]
 faq:
   - q: "Who can connect Autodesk?"
@@ -87,7 +87,7 @@ No. SpeCurate browses hubs using the connected Autodesk account’s existing acc
 
 - [Autodesk connection: what it is and when to use it](autodesk-connection-what-it-is-and-when-to-use-it.md).
 - [Check whether your workspace is connected to the right Autodesk hub](check-whether-your-workspace-is-connected-to-the-right-autodesk-hub.md) to confirm project access.
-- [Get a new SpeCurate sign-in link](../07-troubleshoot/get-a-new-sign-in-link.md) if you can't sign in to SpeCurate.
+- Next: [Get back to the project you were specifying](../07-troubleshoot/get-back-to-the-project-you-were-specifying.md) if sign-in, workspace, or project access is blocking you in SpeCurate.
 
 ## Video
 

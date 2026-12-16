@@ -10,7 +10,7 @@ Follow the journey in order or jump to the stage that matches what you need. Git
 | 4. [Review and share](kb/04-review-and-share/) | Prepare project information for review and presentations. |
 | 5. [Budget and purchase](kb/05-budget-and-purchase/) | Move from planned costs to orders, receipts, and invoices. |
 | 6. [Administer and integrate](kb/06-administer-and-integrate/) | Manage workspace access, plans, and connections. |
-| 7. [Troubleshoot](kb/07-troubleshoot/) | Get unstuck and find the right next step. |
+| 7. [Troubleshoot](kb/07-troubleshoot/) | [Get back to the project you were specifying](kb/07-troubleshoot/get-back-to-the-project-you-were-specifying.md), from sign-in recovery to workspace and project access. |
 
 ## Maintain and export
 
