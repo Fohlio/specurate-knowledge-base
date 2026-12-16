@@ -5,14 +5,14 @@ title: "Check a supplier invoice against the order and delivery"
 meta_description: "Check what a supplier billed against your purchase order and, for three-way matching, the goods your team accepted."
 module: Procurement
 stage: 05-budget-and-purchase
-order: 15
+order: 18
 plans: ["[NEEDS VERIFICATION: plan tiers for Financial & Procurement]"]
 roles: ["Financial & Procurement access, access to the relevant order and invoice, and permission to view supplier costs and submit supplier invoices"]
 status: In Review
 last_verified: null
-related: [budget-purchase-issue-purchase-order, budget-purchase-record-goods-receipt, budget-purchase-match-supplier-invoice, budget-purchase-project-financials-overview]
-prev: budget-purchase-check-specified-costs
-next: admin-review-workspace-details
+related: [budget-purchase-project-purchasing-overview, budget-purchase-issue-purchase-order, budget-purchase-record-goods-receipt, budget-purchase-match-supplier-invoice, budget-purchase-project-financials-overview]
+prev: budget-purchase-record-goods-receipt
+next: budget-purchase-match-supplier-invoice
 tags: [Financial people, Use-case guide, procurement, supplier invoices]
 faq:
   - q: "Do I need a receipt for every invoice?"

@@ -5,15 +5,15 @@ title: "Compare planned and specified costs"
 meta_description: "Compare budget allowances with specified costs and planned purchasing in Budget Analysis."
 module: Reports & Financials
 stage: 05-budget-and-purchase
-order: 6
+order: 8
 plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
 roles: ["Project members with Budget Analysis view access and access to the relevant pricing groups"]
 status: In Review
 last_verified: null
-related: [budget-purchase-review-itemized-pricing, budget-purchase-record-project-funding]
+related: [budget-purchase-check-specified-costs, budget-purchase-review-itemized-pricing, budget-purchase-record-project-funding]
 prev: budget-purchase-review-itemized-pricing
 next: budget-purchase-record-project-funding
-tags: [Financial people, financials, review-budget-analysis]
+tags: [Financial people, How-to, financials, review-budget-analysis]
 faq:
   - q: "Do all comparisons use the same budget?"
     a: "Yes, when you compare against Planning. Specified and Planned purchasing are separate comparisons against the same allowance."
@@ -103,4 +103,4 @@ Self-check: Deployed-code trace only. [NEEDS VERIFICATION: Check Overview, versi
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

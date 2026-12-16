@@ -5,15 +5,15 @@ title: "Record project funding"
 meta_description: "Record money received for a project and check the available funds."
 module: "Reports & Financials"
 stage: 05-budget-and-purchase
-order: 7
+order: 9
 plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
 roles: ["Workspace members with Financial & Procurement edit access and supplier-cost access"]
 status: In Review
 last_verified: null
-related: [budget-purchase-review-budget-analysis, budget-purchase-request-supplier-quotes]
+related: [budget-purchase-project-financials-overview, budget-purchase-review-budget-analysis, budget-purchase-request-supplier-quotes]
 prev: budget-purchase-review-budget-analysis
-next: budget-purchase-request-supplier-quotes
-tags: [Financial people, financials, record-project-funding]
+next: budget-purchase-project-purchasing-overview
+tags: [Financial people, How-to, financials, record-project-funding]
 faq:
   - q: "Can I record funding before the money arrives?"
     a: "No. Enter the date the money actually arrived."
@@ -82,6 +82,7 @@ A negative entry cancels the amount. Both entries stay in the list.
 ## Related articles
 
 - [Project Financials: what they are and when to use them](project-financials-what-they-are-and-when-to-use-them.md).
+- [Check your specified costs against the budget before buying](check-your-specified-costs-against-the-budget-before-buying.md) if you need to compare your selections with the spending allowance.
 - To compare costs with allowances instead of checking funds, [compare planned and specified costs](review-budget-analysis.md).
 - When you're ready to get supplier prices, [request quotes from suppliers](request-supplier-quotes.md).
 
@@ -105,4 +106,4 @@ Self-check: Deployed-code trace only. [NEEDS VERIFICATION: Open the Funding tab 
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

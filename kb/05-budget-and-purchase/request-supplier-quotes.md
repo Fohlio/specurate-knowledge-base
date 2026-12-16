@@ -5,15 +5,15 @@ title: "Request quotes from suppliers"
 meta_description: "Ask suppliers to quote selected specification items so you can compare their answers before placing an order."
 module: "Procurement"
 stage: 05-budget-and-purchase
-order: 8
+order: 13
 plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
 roles: ["Project members with project Edit access and Edit access to Collaboration and Specifications"]
 status: In Review
 last_verified: null
-related: [budget-purchase-record-project-funding, budget-purchase-create-draft-purchase-orders]
-prev: budget-purchase-record-project-funding
-next: budget-purchase-create-draft-purchase-orders
-tags: [procurement, request-supplier-quotes, How-to, Procurement agents]
+related: [budget-purchase-prepare-supplier-contacts-for-quote-request, budget-purchase-record-project-funding, budget-purchase-create-draft-purchase-orders]
+prev: budget-purchase-prepare-supplier-contacts-for-quote-request
+next: budget-purchase-turn-approved-selections-into-supplier-orders
+tags: [Procurement agents, How-to, procurement, request-supplier-quotes]
 faq:
   - q: "Where do I find a draft I haven't sent?"
     a: "Open RFQ in Purchasing and look in the Draft column."
@@ -80,6 +80,7 @@ No. Vendors quote privately using the email link.
 
 ## Related articles
 
+- [Prepare the supplier contacts for a quote request](prepare-the-supplier-contacts-for-a-quote-request.md).
 - [Record project funding](record-project-funding.md).
 - [Create draft purchase orders](create-draft-purchase-orders.md).
 
@@ -103,6 +104,6 @@ Self-check: Deployed-code trace only. [NEEDS VERIFICATION: Confirm the RFQ tab a
 
 Human-edited sections: None.
 
-Reviewer: Stage 5 capability reviewer (pending); human review remains pending.
+Reviewer: Stage 5 deployed-code review; human review pending.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

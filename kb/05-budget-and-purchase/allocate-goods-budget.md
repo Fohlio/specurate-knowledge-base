@@ -5,15 +5,15 @@ title: "Allocate the goods budget by category"
 meta_description: "Split your project's Goods budget across FF&E categories using flexible shares or fixed amounts in Category planning."
 module: Reports & Financials
 stage: 05-budget-and-purchase
-order: 2
+order: 5
 plans: ["[NEEDS VERIFICATION: which plan tiers include Budget Analysis]"]
 roles: ["Workspace members with Budget Analysis Edit access and Edit permission on supplier costs"]
 status: In Review
 last_verified: null
-related: [budget-purchase-build-project-budget, budget-purchase-budget-for-soft-costs, budget-purchase-release-project-budget]
-prev: budget-purchase-build-project-budget
-next: budget-purchase-budget-for-soft-costs
-tags: [financials, allocate-goods-budget, category-planning]
+related: [budget-purchase-check-specified-costs, budget-purchase-build-project-budget, budget-purchase-budget-for-soft-costs, budget-purchase-release-project-budget]
+prev: budget-purchase-budget-for-soft-costs
+next: budget-purchase-release-project-budget
+tags: [Financial people, How-to, financials, allocate-goods-budget, category-planning]
 faq:
   - q: "Can I enter a fixed dollar amount for a category instead of a percentage?"
     a: "Yes. Enter the fixed amount in Allocation instead of a percentage in Share %."
@@ -72,7 +72,7 @@ Each cell saves automatically to the working draft and updates the discipline to
 ## Troubleshooting
 
 - **No categories to plan** — The project has no categories assigned to it yet. Check the categories configured for the project before returning to **Category planning**.
-- **Over-allocated** — Total category allocations exceed **Goods budget** (beyond a one-cent rounding tolerance). SpeCurate still saves your draft, so lower one or more allocations—or raise the budget—before releasing.
+- **Over-allocated** — Total category allocations exceed **Goods budget** (beyond a one-cent rounding tolerance). Your draft still saves, and the release preview warns you about the over-allocation. Review your category amounts and overall allowance before releasing.
 - **Enter the share as a positive number.** / **Enter the allocation as a positive number.** — A negative or invalid value was entered. Enter a positive number in **Share %** or **Allocation**.
 - **Changing allocations needs Edit on supplier costs** — Your pricing access lets you view allocations but not edit them. Ask a workspace Owner or Admin for **Edit on supplier costs**.
 
@@ -96,6 +96,7 @@ No. Edits save to the working draft and leave released versions unchanged.
 
 ## Related articles
 
+- [Check your specified costs against the budget before buying](check-your-specified-costs-against-the-budget-before-buying.md).
 - [Budget and purchase](README.md) shows the full budget planning and purchasing sequence.
 - [Build a project budget](build-project-budget.md) if you need to set or adjust **Goods budget** first.
 - [Budget for soft costs](budget-for-soft-costs.md) to plan project-wide soft-cost allowances.
@@ -121,4 +122,4 @@ Self-check: Deployed-code trace only. [NEEDS VERIFICATION: Check the available c
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

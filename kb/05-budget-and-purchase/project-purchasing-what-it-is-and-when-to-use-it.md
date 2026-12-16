@@ -5,20 +5,20 @@ title: "Project Purchasing: what it is and when to use it"
 meta_description: "Choose where to request quotes, order approved FF&E, record deliveries, and check supplier invoices for your project."
 module: Procurement
 stage: 05-budget-and-purchase
-order: 13
+order: 10
 plans: ["Financial & Procurement for orders, receipts, and invoices; Collaboration for RFQ and Specifications access for draft edits and sending. [NEEDS VERIFICATION: confirm named production tiers.]"]
 roles: ["Project access and permission for the action; issuing an order also requires cost access. [NEEDS VERIFICATION: confirm effective production role combinations.]"]
 status: In Review
 last_verified: null
 related: [budget-purchase-turn-approved-selections-into-supplier-orders, budget-purchase-request-supplier-quotes, budget-purchase-record-goods-receipt, budget-purchase-match-supplier-invoice, budget-purchase-review-budget-analysis]
-prev: budget-purchase-match-supplier-invoice
-next: budget-purchase-turn-approved-selections-into-supplier-orders
+prev: budget-purchase-record-project-funding
+next: budget-purchase-vendor-contacts-overview
 tags: [Procurement agents, Feature overview, purchasing]
 faq:
   - q: "Where should I start if I still need a quote?"
     a: "Start with a request for quote. A draft purchase order is for preparing an order, not asking for pricing."
   - q: "Does issuing a purchase order send it to the supplier?"
-    a: "No. Issuing changes the order's status in SpeCurate. Download the PDF and share it separately."
+    a: "No. Issuing changes the order's status in SpeCurate. Save a PDF from Preview and share it separately."
   - q: "Should I use Purchasing to compare specified costs with the budget?"
     a: "Use Budget Analysis to compare specified costs with planned costs. Use Purchasing to work on quotes, orders, receipts, or supplier invoices."
 ---
@@ -46,7 +46,7 @@ Start with what you need from the supplier or what you need to record.
 | --- | --- |
 | You need pricing for a lobby lounge chair before you commit. | [Request quotes from suppliers](request-supplier-quotes.md). |
 | Your guest-room lights are approved and you need to buy the remaining quantity. | Begin in **Spec approved** and [turn approved selections into supplier orders](turn-approved-selections-into-supplier-orders.md). |
-| Your supplier delivered part of the casegoods order. | [Record a goods receipt](record-goods-receipt.md) to record what was accepted or rejected. |
+| Your supplier delivered part of a casegoods order that uses three-way matching. | [Record a goods receipt](record-goods-receipt.md) to record what was accepted or rejected. |
 | The invoice for the corridor carpet arrives. | [Match the supplier invoice](match-supplier-invoice.md) against the order and, for three-way matching, the receipt. |
 
 [NEEDS VERIFICATION: walk the populated project Purchasing tabs, including RFQ, order creation and output, receipt posting, and invoice matching.]
@@ -67,7 +67,7 @@ Start with a request for quote. A draft purchase order is for preparing an order
 
 ### Does issuing a purchase order send it to the supplier?
 
-No. Issuing changes the order's status in SpeCurate. Download the PDF and share it separately.
+No. Issuing changes the order's status in SpeCurate. Save a PDF from **Preview** and share it separately.
 
 ### Should I use Purchasing to compare specified costs with the budget?
 
@@ -94,6 +94,6 @@ Video needed
 
 Last verified in production: Not yet verified for this article. Existing workspace list observations were recorded on 2026-12-15; no new walkthrough or screenshots.
 
-Reviewer: Stage 5 capability reviewer (pending).
+Reviewer: Stage 5 deployed-code review; human review pending.
 
 Human-edited sections: None.

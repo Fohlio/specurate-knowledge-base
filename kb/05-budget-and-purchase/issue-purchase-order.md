@@ -5,15 +5,15 @@ title: "Issue a purchase order"
 meta_description: "Review and issue a draft purchase order, then save a PDF copy to send to your supplier."
 module: "Procurement"
 stage: 05-budget-and-purchase
-order: 10
+order: 16
 plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
 roles: ["Workspace members with Edit access to Financial & Procurement and visibility into Supplier costs"]
 status: In Review
 last_verified: '2026-12-15'
-related: [budget-purchase-create-draft-purchase-orders, budget-purchase-record-goods-receipt, budget-purchase-match-supplier-invoice]
+related: [budget-purchase-turn-approved-selections-into-supplier-orders, budget-purchase-create-draft-purchase-orders, budget-purchase-record-goods-receipt, budget-purchase-match-supplier-invoice]
 prev: budget-purchase-create-draft-purchase-orders
 next: budget-purchase-record-goods-receipt
-tags: [procurement, issue-purchase-order, How-to, Procurement agents]
+tags: [Procurement agents, How-to, procurement, issue-purchase-order]
 faq:
   - q: "Does SpeCurate email the supplier when I issue the PO?"
     a: "No. Save a PDF from Preview and send it separately."
@@ -84,6 +84,7 @@ No. With 2-way matching, invoices are checked against the purchase order without
 
 ## Related articles
 
+- [Turn approved selections into supplier orders](turn-approved-selections-into-supplier-orders.md).
 - [Create draft purchase orders](create-draft-purchase-orders.md).
 - [Record a goods receipt](record-goods-receipt.md).
 - [Match a supplier invoice](match-supplier-invoice.md).
@@ -109,6 +110,6 @@ Self-check: Workspace list and empty state observed. [NEEDS VERIFICATION: open a
 
 Human-edited sections: None.
 
-Reviewer: Stage 5 capability reviewer (pending); human review remains pending.
+Reviewer: Stage 5 deployed-code review; human review pending.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

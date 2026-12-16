@@ -5,13 +5,13 @@ title: "Project Financials: what they are and when to use them"
 meta_description: "Choose where to set an FF&E budget, review line pricing, compare project costs, or record funding in SpeCurate."
 module: "Reports & Financials"
 stage: 05-budget-and-purchase
-order: 13
+order: 1
 plans: ["[NEEDS VERIFICATION: plan tiers for the Financials tabs]"]
 roles: ["Project access; Budget Analysis access for budget views; Financial & Procurement access and supplier cost visibility for Funding; pricing access controls the figures you can see"]
 status: In Review
 last_verified: null
 related: [budget-purchase-check-specified-costs, budget-purchase-build-project-budget, budget-purchase-review-itemized-pricing, budget-purchase-review-budget-analysis, budget-purchase-record-project-funding]
-prev: budget-purchase-match-supplier-invoice
+prev: review-manage-public-item-pages
 next: budget-purchase-check-specified-costs
 tags: [Financial people, Feature overview, financials]
 faq:

@@ -5,13 +5,13 @@ title: "Vendor contacts: what they are and when to use them"
 meta_description: "Keep supplier companies and their reps together so you can find the right person when preparing an FF&E quote request."
 module: Vendor & Contacts
 stage: 05-budget-and-purchase
-order: 15
+order: 11
 plans: ["The contact book does not require a feature seat. [NEEDS VERIFICATION: confirm production access and plan coverage.]"]
 roles: ["Active workspace members with Contact Book access; edits require edit access and may have additional administrative restrictions. [NEEDS VERIFICATION: confirm effective production roles.]"]
 status: In Review
 last_verified: null
 related: [budget-purchase-prepare-supplier-contacts-for-quote-request, budget-purchase-request-supplier-quotes, budget-purchase-project-purchasing-overview]
-prev: budget-purchase-turn-approved-selections-into-supplier-orders
+prev: budget-purchase-project-purchasing-overview
 next: budget-purchase-prepare-supplier-contacts-for-quote-request
 tags: [Procurement agents, Feature overview, vendors, contacts]
 faq:
@@ -92,6 +92,6 @@ Video needed
 
 Last verified in production: Not yet verified. No production contact capture or walkthrough for this article.
 
-Reviewer: Stage 5 capability reviewer (pending).
+Reviewer: Stage 5 deployed-code review; human review pending.
 
 Human-edited sections: None.

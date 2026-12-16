@@ -5,15 +5,15 @@ title: "Create draft purchase orders"
 meta_description: "Use remaining quantities on Spec approved to prepare draft purchase orders grouped by supplier, without issuing them."
 module: "Procurement"
 stage: 05-budget-and-purchase
-order: 9
+order: 15
 plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
 roles: ["Workspace members with Edit access to Financial & Procurement"]
 status: In Review
 last_verified: '2026-12-15'
-related: [budget-purchase-request-supplier-quotes, budget-purchase-review-budget-analysis, budget-purchase-issue-purchase-order]
-prev: budget-purchase-request-supplier-quotes
+related: [budget-purchase-turn-approved-selections-into-supplier-orders, budget-purchase-request-supplier-quotes, budget-purchase-review-budget-analysis, budget-purchase-issue-purchase-order]
+prev: budget-purchase-turn-approved-selections-into-supplier-orders
 next: budget-purchase-issue-purchase-order
-tags: [procurement, create-draft-purchase-orders, How-to, Procurement agents]
+tags: [Procurement agents, How-to, procurement, create-draft-purchase-orders]
 faq:
   - q: "Can I start from a single project?"
     a: "Yes. Open Purchasing in that project and select Spec approved."
@@ -80,6 +80,7 @@ No. Opening and issuing the draft is a separate step.
 
 ## Related articles
 
+- [Turn approved selections into supplier orders](turn-approved-selections-into-supplier-orders.md).
 - [Request quotes from suppliers](request-supplier-quotes.md).
 - [Compare planned and specified costs](review-budget-analysis.md).
 - [Issue a purchase order](issue-purchase-order.md).
@@ -105,6 +106,6 @@ Self-check: Workspace list and empty state observed. [NEEDS VERIFICATION: verify
 
 Human-edited sections: None.
 
-Reviewer: Stage 5 capability reviewer (pending); human review remains pending.
+Reviewer: Stage 5 deployed-code review; human review pending.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

@@ -5,15 +5,15 @@ title: "Review itemized pricing"
 meta_description: "Find pricing gaps on a project’s specification lines in Itemized Pricing."
 module: Reports & Financials
 stage: 05-budget-and-purchase
-order: 5
+order: 7
 plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
 roles: ["Project members with at least View access to one pricing group: Budgets, Supplier costs, or Client prices"]
 status: In Review
 last_verified: null
-related: [budget-purchase-release-project-budget, budget-purchase-review-budget-analysis]
+related: [budget-purchase-check-specified-costs, budget-purchase-release-project-budget, budget-purchase-review-budget-analysis]
 prev: budget-purchase-release-project-budget
 next: budget-purchase-review-budget-analysis
-tags: [Financial people, financials, review-itemized-pricing]
+tags: [Financial people, How-to, financials, review-itemized-pricing]
 faq:
   - q: "Where does Spec QTY come from?"
     a: "It comes from the quantities in Specifications."
@@ -100,4 +100,4 @@ Self-check: Deployed-code trace only. [NEEDS VERIFICATION: Check the pricing tab
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

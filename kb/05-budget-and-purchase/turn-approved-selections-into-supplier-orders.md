@@ -11,8 +11,8 @@ roles: ["Project access and permission to create and issue orders; issue require
 status: In Review
 last_verified: null
 related: [budget-purchase-project-purchasing-overview, budget-purchase-create-draft-purchase-orders, budget-purchase-issue-purchase-order, budget-purchase-record-goods-receipt]
-prev: budget-purchase-project-purchasing-overview
-next: budget-purchase-vendor-contacts-overview
+prev: budget-purchase-request-supplier-quotes
+next: budget-purchase-create-draft-purchase-orders
 tags: [Procurement agents, Use-case guide, purchase orders]
 faq:
   - q: "Can I select lines from more than one supplier?"
@@ -20,7 +20,7 @@ faq:
   - q: "Do I order the full specified quantity again?"
     a: "Check To purchase for the remaining quantity before you create a draft."
   - q: "Is issuing an order the same as sending it?"
-    a: "No. Issue the order in SpeCurate, then download the PDF and share it separately."
+    a: "No. Issue the order in SpeCurate, save a PDF from Preview, and share it separately."
 ---
 
 # Turn approved selections into supplier orders
@@ -60,8 +60,8 @@ Prepare orders from the quantities you still need rather than starting again fro
 1. Identify what is left to buy. In **Purchasing** → **Spec approved**, select the lines for this order and check **To purchase**.
 2. Check which supplier gets each line. Select **Create PO** and review the groups before you [create the drafts](create-draft-purchase-orders.md).
 3. Confirm what each supplier should fulfill. Open the draft in **Purchase orders**, then check the lines, delivery details, and payment terms using [Issue a purchase order](issue-purchase-order.md).
-4. Make the reviewed order official. Select **Issue** and confirm.
-5. Prepare the supplier's copy. Select **PDF** and share the downloaded document separately.
+4. Make the reviewed order official. Select **Issue** when ready; the draft issues without a separate confirmation.
+5. Prepare the supplier's copy. Open **Preview**, select **Print or save as PDF**, and save a PDF in your print dialog to share separately.
 
 [NEEDS VERIFICATION: walk approval eligibility, remaining quantities, multi-supplier grouping, issuing, and PDF output on a populated production project.]
 
@@ -72,7 +72,7 @@ Prepare orders from the quantities you still need rather than starting again fro
 
 ## Expected result
 
-You have an issued order for each draft you confirmed and a PDF you can share with that supplier.
+Each draft you issue becomes an issued order. The PDF you save is the copy you can share with that supplier.
 
 ### Things to know
 
@@ -94,7 +94,7 @@ Check **To purchase** for the remaining quantity before you create a draft.
 
 ### Is issuing an order the same as sending it?
 
-No. Issue the order in SpeCurate, then download the PDF and share it separately.
+No. Issue the order in SpeCurate, save a PDF from **Preview**, and share it separately.
 
 ## Related articles
 
@@ -115,6 +115,6 @@ Video needed
 
 Last verified in production: Not yet verified for this article. No new screenshots or end-to-end walkthrough.
 
-Reviewer: Stage 5 capability reviewer (pending).
+Reviewer: Stage 5 deployed-code review; human review pending.
 
 Human-edited sections: None.

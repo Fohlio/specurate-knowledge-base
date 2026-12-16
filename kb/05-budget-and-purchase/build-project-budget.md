@@ -5,15 +5,15 @@ title: "Build a project budget"
 meta_description: "Set a project's pre-tax client budget, target margin, and product contingency in Budget Planning so your team knows what remains for goods."
 module: Reports & Financials
 stage: 05-budget-and-purchase
-order: 1
+order: 3
 plans: ["[NEEDS VERIFICATION: which plan tiers include Budget Analysis]"]
 roles: ["Workspace members with Budget Analysis Edit access and Edit permission on budgets, supplier costs, and client prices as applicable"]
 status: In Review
 last_verified: null
-related: [budget-purchase-allocate-goods-budget, budget-purchase-budget-for-soft-costs, budget-purchase-release-project-budget]
-prev: review-manage-public-item-pages
-next: budget-purchase-allocate-goods-budget
-tags: [financials, build-project-budget, budget-planning]
+related: [budget-purchase-check-specified-costs, budget-purchase-allocate-goods-budget, budget-purchase-budget-for-soft-costs, budget-purchase-release-project-budget]
+prev: budget-purchase-check-specified-costs
+next: budget-purchase-budget-for-soft-costs
+tags: [Financial people, How-to, financials, build-project-budget, budget-planning]
 faq:
   - q: "Can I enter a project budget without setting up areas first?"
     a: "Yes. Under Budget source, choose Manual budget and enter the pre-tax total in Manual budget, pre-tax."
@@ -103,6 +103,7 @@ No. Every edit saves automatically to the working draft and leaves released vers
 
 ## Related articles
 
+- [Check your specified costs against the budget before buying](check-your-specified-costs-against-the-budget-before-buying.md).
 - [Budget and purchase](README.md) maps how budget planning connects to pricing, analysis, and purchasing.
 - [Allocate the goods budget by category](allocate-goods-budget.md) to split the **Goods budget** across FF&E categories.
 - [Budget for soft costs](budget-for-soft-costs.md) to set project-wide soft-cost allowances before finalizing category shares.
@@ -128,4 +129,4 @@ Self-check: Deployed-code trace only. [NEEDS VERIFICATION: Walk the Specs menu, 
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

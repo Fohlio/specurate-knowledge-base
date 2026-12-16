@@ -5,14 +5,14 @@ title: "Prepare the supplier contacts for a quote request"
 meta_description: "Check your suppliers' reps and email addresses before choosing recipients for a project quote request."
 module: Vendor & Contacts
 stage: 05-budget-and-purchase
-order: 16
+order: 12
 plans: ["Contact Book access does not require a feature seat; RFQ draft edits use Collaboration and Specifications. [NEEDS VERIFICATION: confirm named production tiers.]"]
 roles: ["Contact Book edit access to change contacts; project Edit and Specifications Edit to update the RFQ draft. [NEEDS VERIFICATION: confirm effective production roles.]"]
 status: In Review
 last_verified: null
 related: [budget-purchase-vendor-contacts-overview, budget-purchase-request-supplier-quotes, budget-purchase-turn-approved-selections-into-supplier-orders]
 prev: budget-purchase-vendor-contacts-overview
-next: admin-review-workspace-details
+next: budget-purchase-request-supplier-quotes
 tags: [Procurement agents, Use-case guide, vendors, rfq]
 faq:
   - q: "Do I choose a company or a person in Add vendor?"
@@ -115,6 +115,6 @@ Video needed
 
 Last verified in production: Not yet verified. No new walkthrough, screenshots, or supplier messages.
 
-Reviewer: Stage 5 capability reviewer (pending).
+Reviewer: Stage 5 deployed-code review; human review pending.
 
 Human-edited sections: None.

@@ -5,14 +5,14 @@ title: "Check your specified costs against the budget before buying"
 meta_description: "Find which FF&E selections exceed their allowances before purchasing, and check the line prices behind the difference."
 module: "Reports & Financials"
 stage: 05-budget-and-purchase
-order: 14
+order: 2
 plans: ["[NEEDS VERIFICATION: plan tiers for Budget Analysis and pricing access]"]
 roles: ["Project access, Budget Analysis access, and permission to view supplier costs; budget release requires additional access"]
 status: In Review
 last_verified: null
 related: [budget-purchase-project-financials-overview, budget-purchase-build-project-budget, budget-purchase-allocate-goods-budget, budget-purchase-release-project-budget, budget-purchase-review-budget-analysis, budget-purchase-review-itemized-pricing, budget-purchase-create-draft-purchase-orders]
 prev: budget-purchase-project-financials-overview
-next: budget-purchase-check-supplier-invoice
+next: budget-purchase-build-project-budget
 tags: [Financial people, Use-case guide, financials, budget]
 faq:
   - q: "Do I need a released budget to compare costs?"

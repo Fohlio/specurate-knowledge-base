@@ -5,15 +5,15 @@ title: "Release a project budget"
 meta_description: "Publish your working budget draft as an active baseline version for Financials, add a version note, and track past releases in Budget history."
 module: Reports & Financials
 stage: 05-budget-and-purchase
-order: 4
+order: 6
 plans: ["[NEEDS VERIFICATION: which plan tiers include Budget Analysis]"]
 roles: ["Workspace members with Budget Analysis Edit access and Edit permission on budgets, supplier costs, and (where enabled) client prices"]
 status: In Review
 last_verified: null
-related: [budget-purchase-build-project-budget, budget-purchase-budget-for-soft-costs, budget-purchase-review-itemized-pricing, budget-purchase-review-budget-analysis]
-prev: budget-purchase-budget-for-soft-costs
+related: [budget-purchase-check-specified-costs, budget-purchase-build-project-budget, budget-purchase-budget-for-soft-costs, budget-purchase-review-itemized-pricing, budget-purchase-review-budget-analysis]
+prev: budget-purchase-allocate-goods-budget
 next: budget-purchase-review-itemized-pricing
-tags: [financials, release-project-budget, budget-history]
+tags: [Financial people, How-to, financials, release-project-budget, budget-history]
 faq:
   - q: "Is a version note required to release a budget?"
     a: "No. Version note is optional, and you can also edit a version's note later in Budget history."
@@ -62,7 +62,7 @@ Releasing does not block you for incomplete inputs or over-allocations; instead,
 
 ## Expected result
 
-SpeCurate creates the new numbered version, switches **Financials** to use it, and marks it **Active** under **Version history** in **Budget history**. You can continue editing the live draft without altering the released snapshot.
+SpeCurate creates a numbered version and marks it **Active** under **Version history** in **Budget history**. The active version is the default planning comparison in **Budget Analysis**. You can continue editing the live draft without altering the released snapshot.
 
 ### Tips and variations
 
@@ -97,6 +97,7 @@ Open **Budget history** and look under **Version history** to inspect any versio
 
 ## Related articles
 
+- [Check your specified costs against the budget before buying](check-your-specified-costs-against-the-budget-before-buying.md).
 - [Budget and purchase](README.md) maps how budget releases connect to pricing, analysis, and purchasing.
 - [Review itemized pricing](review-itemized-pricing.md) to inspect item-level pricing next.
 - [Compare planned and specified costs](review-budget-analysis.md) to measure live specifications against your active budget release.
@@ -112,6 +113,7 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
+| Default Budget Analysis baseline | Deployed [version selection](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/budget-analysis/api/useBudgetAnalysisVersions.ts) uses the most recent non-archived release, or the live draft if there isn't one. |
 | Release confirmation dialog, active-vs-draft comparison, What changed diff, item values preview, warnings, and version note | Deployed [budget-release-modal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/budget-release-modal.tsx), [planning labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/planning.json), and [ProjectBudgetVersionsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/project-budget-versions.controller.ts). |
 | Version history sheet, read-only version view, Edit note, and permanent Archive action | Deployed [BudgetHistorySheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/ui/BudgetHistorySheet.tsx) and [ProjectBudgetVersionsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/project-budget-versions.controller.ts). |
 | Full pricing-group Edit requirement for releasing and archiving | Deployed [budget-pricing-access](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-planning/model/budget-pricing-access.ts) and [ProjectBudgetVersionsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-budgets/project-budget-versions.controller.ts). |
@@ -122,4 +124,4 @@ Self-check: Deployed-code trace only. [NEEDS VERIFICATION: Check empty and popul
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

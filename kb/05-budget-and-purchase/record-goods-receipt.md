@@ -5,15 +5,15 @@ title: "Record a goods receipt"
 meta_description: "Record accepted and rejected quantities for one delivery against an issued purchase order."
 module: "Procurement"
 stage: 05-budget-and-purchase
-order: 11
+order: 17
 plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
 roles: ["Workspace members with Edit access to Financial & Procurement"]
 status: In Review
 last_verified: '2026-12-15'
-related: [budget-purchase-issue-purchase-order, budget-purchase-match-supplier-invoice]
+related: [budget-purchase-check-supplier-invoice, budget-purchase-issue-purchase-order, budget-purchase-match-supplier-invoice]
 prev: budget-purchase-issue-purchase-order
-next: budget-purchase-match-supplier-invoice
-tags: [procurement, record-goods-receipt, How-to, Procurement agents]
+next: budget-purchase-check-supplier-invoice
+tags: [Procurement agents, How-to, procurement, record-goods-receipt]
 faq:
   - q: "Can I save a receipt without posting it?"
     a: "Yes. Select Save draft."
@@ -83,6 +83,7 @@ No. The receipt check uses accepted quantities.
 
 ## Related articles
 
+- [Check a supplier invoice against the order and delivery](check-a-supplier-invoice-against-the-order-and-delivery.md).
 - [Issue a purchase order](issue-purchase-order.md).
 - [Match a supplier invoice](match-supplier-invoice.md).
 
@@ -107,6 +108,6 @@ Self-check: Workspace list and entry button observed. [NEEDS VERIFICATION: captu
 
 Human-edited sections: None.
 
-Reviewer: Stage 5 capability reviewer (pending); human review remains pending.
+Reviewer: Stage 5 deployed-code review; human review pending.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

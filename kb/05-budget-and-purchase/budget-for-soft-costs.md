@@ -5,15 +5,15 @@ title: "Budget for soft costs"
 meta_description: "Set project-wide soft-cost allowances in Budget build so freight, installation, or storage come out of your cost budget before category allocations."
 module: Reports & Financials
 stage: 05-budget-and-purchase
-order: 3
+order: 4
 plans: ["[NEEDS VERIFICATION: which plan tiers include Budget Analysis]"]
 roles: ["Workspace members with Budget Analysis Edit access and Edit permission on budgets"]
 status: In Review
 last_verified: null
-related: [budget-purchase-build-project-budget, budget-purchase-allocate-goods-budget, budget-purchase-release-project-budget]
-prev: budget-purchase-allocate-goods-budget
-next: budget-purchase-release-project-budget
-tags: [financials, budget-for-soft-costs, soft-costs]
+related: [budget-purchase-check-specified-costs, budget-purchase-build-project-budget, budget-purchase-allocate-goods-budget, budget-purchase-release-project-budget]
+prev: budget-purchase-build-project-budget
+next: budget-purchase-allocate-goods-budget
+tags: [Financial people, How-to, financials, budget-for-soft-costs, soft-costs]
 faq:
   - q: "Does Soft cost allocation split soft costs by area?"
     a: "No. Each line in Soft cost allocation sets a project-wide allowance."
@@ -99,6 +99,7 @@ No. Every edit saves to the working draft and leaves released versions unchanged
 
 ## Related articles
 
+- [Check your specified costs against the budget before buying](check-your-specified-costs-against-the-budget-before-buying.md).
 - [Budget and purchase](README.md) shows how soft-cost allowances fit into the financial workflow.
 - [Build a project budget](build-project-budget.md) if you still need to set the client budget.
 - [Allocate the goods budget by category](allocate-goods-budget.md) to divide the revised **Goods budget** across FF&E categories.
@@ -124,4 +125,4 @@ Self-check: Deployed-code trace only. [NEEDS VERIFICATION: Check that the worksp
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
