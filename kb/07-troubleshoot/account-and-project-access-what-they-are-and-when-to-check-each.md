@@ -5,14 +5,14 @@ title: "Account and project access: what they are and when to check each"
 meta_description: Identify whether sign-in, the active workspace, or project access is keeping you from your SpeCurate specification.
 module: Troubleshooting & FAQ
 stage: 07-troubleshoot
-order: 4
+order: 2
 plans: ["[NEEDS VERIFICATION: named plan tiers for Project list and project access]"]
 roles: [SpeCurate account holders; signed-in workspace members with access to the project to open it]
 status: In Review
 last_verified: null
 related: [troubleshoot-get-back-to-your-project, troubleshoot-get-a-new-sign-in-link, troubleshoot-reset-your-password, troubleshoot-open-an-unavailable-project, onboarding-find-your-workspace]
-prev: troubleshoot-open-an-unavailable-project
-next: troubleshoot-get-back-to-your-project
+prev: troubleshoot-get-back-to-your-project
+next: troubleshoot-get-a-new-sign-in-link
 tags: [Designers, feature-overview, sign-in, workspace, project-access]
 faq:
   - q: Does signing in mean I can open any project in my workspace?
@@ -37,6 +37,8 @@ Use the screen you can reach to decide what to check next. If you can't get past
 
 This overview is for designers with a SpeCurate account. To open the job, you need to be signed in, be a member of the workspace that holds it, and have access to the project.
 
+If your workspace enforces licensing, you also need Specifications access to see **Project list** in the sidebar.
+
 - Article type: Feature overview
 - Persona: Designers
 - Plan: [NEEDS VERIFICATION: confirm named plan tiers for **Project list** and project access.]
@@ -58,7 +60,7 @@ You can tell which problem to address: signing in, looking in the right workspac
 
 ## Troubleshooting
 
-If the project page says **Couldn’t load this project**, select **Retry** to try loading it again. If it says **This project isn’t available**, check the workspace and ask the project lead to confirm that the project is there and that you have access.
+If the project page says **Couldn’t load this project**, select **Retry** to repeat the failed request. If it says **This project isn’t available**, check the workspace and ask the project lead to confirm that the project is there and that you have access. Retrying doesn't change your access.
 
 ## FAQ
 
@@ -78,7 +80,8 @@ Not necessarily. It can also mean you're in a different workspace or don't have 
 
 ## Related articles
 
-Use [Get back to the project you were specifying](get-back-to-the-project-you-were-specifying.md) to work through the checks in order.
+- Use [Get back to the project you were specifying](get-back-to-the-project-you-were-specifying.md) to work through the checks in order.
+- Next: [Get a new sign-in link](get-a-new-sign-in-link.md) if you can't get into SpeCurate.
 
 ## Video
 
@@ -94,7 +97,9 @@ Video needed
 | The active workspace scopes the project list and details; switching requires membership and does not change project access. | Deployed frontend [Project list label](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json#L91), [list query](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/api/useProjectsApi.ts#L40-L72), and [detail query](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/layout.tsx#L34-L45); deployed backend [workspace switch](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspaces/workspaces.service.ts#L705-L728) and [project lookup](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts#L527-L546), which calls [the project access rule](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/project-access-rule.ts#L49-L74). |
 | The project page offers **Retry** on the load-error path, not on the unavailable path. | Deployed [project recovery branches](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/layout.tsx#L75-L128) and [English copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L549-L554). Prior production evidence for the load-error path is in [What to do when a project won't open](open-an-unavailable-project.md#evidence-log); a 403 or 404 detail response selects the unavailable branch in code. |
 
-Last verified in prod: not independently exercised for this draft. See the linked task articles for prior production observations.
+Last verified in prod: not independently exercised for this draft. See the linked task articles for production observations.
+
+Code review: [The sidebar lists Project list under Specifications](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts#L140-L151) and [applies that check when licensing is enforced](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts#L393-L401). This is separate from the backend's check for access to an individual project.
 
 Human-edited sections: None.
 

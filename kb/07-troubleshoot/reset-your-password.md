@@ -5,12 +5,12 @@ title: I forgot my SpeCurate password
 meta_description: Choose a new SpeCurate password and get back to your FF&E spec, even if your original reset link has expired.
 module: Troubleshooting & FAQ
 stage: 07-troubleshoot
-order: 2
+order: 4
 plans: ["[NEEDS VERIFICATION: plan coverage was not assessed]"]
 roles: [Active SpeCurate account holders]
 status: In Review
-last_verified: '2026-12-15'
-related: [onboarding-find-your-studios-project, troubleshoot-get-a-new-sign-in-link, troubleshoot-open-an-unavailable-project]
+last_verified: '2026-12-16'
+related: [troubleshoot-get-back-to-your-project, onboarding-find-your-studios-project, troubleshoot-get-a-new-sign-in-link, troubleshoot-open-an-unavailable-project]
 prev: troubleshoot-get-a-new-sign-in-link
 next: troubleshoot-open-an-unavailable-project
 tags: [Designers, Troubleshooting, sign-in, password, password-reset]
@@ -39,7 +39,7 @@ use a [sign-in link](get-a-new-sign-in-link.md) without changing your password.
 
 ## Before you start
 
-You need an active SpeCurate account and access to its email inbox.
+You need an active SpeCurate account and access to its email inbox. You can use the reset request page even if you've never set a password.
 
 - Persona: Designers
 - Plan: [NEEDS VERIFICATION: availability by plan tier.]
@@ -75,7 +75,7 @@ If you use a password manager, update the saved password after the reset.
 
 ## Troubleshooting
 
-### You can't get past the sign-in screen
+### You can't get past the password step
 
 - **Invalid email or password. Please try again.** Check your SpeCurate address. If you
   don't know the password, select **Forgot password?**.
@@ -122,9 +122,10 @@ Select **Request new link**, then enter your account email and select **Send res
 
 ## Related articles
 
-- Next: [Find the project your studio asked you to work on](../01-getting-started/find-the-project-your-studio-asked-you-to-work-on.md).
+- [Get back to the project you were specifying](get-back-to-the-project-you-were-specifying.md) for the full recovery guide.
+- Once you're signed in, [find the project your studio asked you to work on](../01-getting-started/find-the-project-your-studio-asked-you-to-work-on.md).
 - To sign in without a password: [My SpeCurate sign-in link is missing or doesn't work](get-a-new-sign-in-link.md).
-- Signed in but still blocked? [My project won't open in SpeCurate](open-an-unavailable-project.md).
+- Next: [My project won't open in SpeCurate](open-an-unavailable-project.md) if you're signed in but still blocked.
 
 ## Video
 
@@ -136,7 +137,7 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
-| Password step, **Forgot password?**, and the reset request form | Production [/login](https://app.specurate.com/login) and [/forgot-password](https://app.specurate.com/forgot-password); [password step](../../assets/troubleshoot/password-sign-in.png) and [request form](../../assets/troubleshoot/request-password-reset.png). Test address masked in both captures. Deployed [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L338-L365) and [ForgotPasswordForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/ForgotPasswordForm.tsx#L32-L149). |
+| Password step, **Forgot password?**, and the reset request form | Production [/login](https://app.specurate.com/login) and [/forgot-password](https://app.specurate.com/forgot-password); [password step](../../assets/troubleshoot/password-sign-in.png) (test address masked) and [request form](../../assets/troubleshoot/request-password-reset.png) (empty form). Deployed [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L338-L365) and [ForgotPasswordForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/ForgotPasswordForm.tsx#L32-L149). |
 | Sign-in refusals and exact copy | Deployed [LoginForm status mapping](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L137-L157), [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/auth.json#L19-L28), [password check](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L127-L170), and [lockout check](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L1278-L1290). |
 | **Continue** shows the password field for active accounts with a password | [Identifier-first dispatch](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.service.ts#L85-L108) and [LoginForm transition](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L116-L130). The [lockout service call](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L1293-L1306) records failed attempts against the configured threshold. |
 | **Check your email**, **Click to resend**, and delivery caveat | Deployed [request form confirmation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/ForgotPasswordForm.tsx#L32-L87), [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/auth.json#L50-L65), and [reset mail logic](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L266-L314). |
@@ -144,16 +145,15 @@ Video needed
 | Requesting a reset doesn't change the password; a link can expire after the form opens | Deployed [request and reset service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L266-L346) changes the password only on a successful reset. The deployed [reset form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/ResetPasswordForm.tsx#L50-L102) verifies the link on open and returns to the recovery screen if it is rejected on submit. |
 | Reset links are single-use | The [reset service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L316-L333) uses [single-use redemption](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/single-use-token.service.ts#L54-L63). |
 
-Last verified in prod: 2026-12-15 by Devin (password sign-in, reset request form, and missing-token recovery).
+Last verified in prod: 2026-12-16 UTC by Devin. Checked the public missing-token recovery screen and followed **Request new link** to the reset request form, then recaptured those two screenshots. No reset email was requested. The public screenshots are cropped to the relevant controls; the masked password-step screenshot is from 2026-12-15.
 
 Code review: Rechecked sign-in routing, reset request, form validation, and session
-establishment against frontend and backend `origin/main` at the SHAs above. Screenshots
-are from the prior production check; this rewrite did not sign in or send reset mail in production.
+establishment against frontend and backend `origin/main` at the SHAs above.
 
 Human-edited sections: None.
 
 Gap classification: CHANGED — existing Troubleshooting article rewritten for Designers.
 
-[NEEDS VERIFICATION: Confirm current screenshots, the confirmation/resend and new-password
+[NEEDS VERIFICATION: Refresh the password-step screenshot and confirm the confirmation/resend and new-password
 forms, reset email delivery, and successful reset on a dedicated active account. Confirm
 invalid credentials, temporary lockout, and plan coverage in production.]

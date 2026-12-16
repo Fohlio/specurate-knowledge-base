@@ -18,7 +18,7 @@ Give your team the project access and licenses they need, review workspace usage
 
 For project geography, see [Set up regions](../02-set-up-a-project/set-up-regions.md) and [Add and manage locations](../02-set-up-a-project/add-a-location.md).
 
-Previous: [Match a supplier invoice](../05-budget-and-purchase/match-supplier-invoice.md). Next: [Get a new SpeCurate sign-in link](../07-troubleshoot/get-a-new-sign-in-link.md) in [Troubleshoot](../07-troubleshoot/).
+Previous: [Match a supplier invoice](../05-budget-and-purchase/match-supplier-invoice.md). Next: [Get back to the project you were specifying](../07-troubleshoot/get-back-to-the-project-you-were-specifying.md) in [Troubleshoot](../07-troubleshoot/).
 
 [Journey map](../../README.md)
 

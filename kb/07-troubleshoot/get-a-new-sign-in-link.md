@@ -5,13 +5,13 @@ title: My SpeCurate sign-in link is missing or doesn't work
 meta_description: Get back to your FF&E spec without changing your password if your SpeCurate sign-in email is missing or its link no longer works.
 module: Troubleshooting & FAQ
 stage: 07-troubleshoot
-order: 1
+order: 3
 plans: ["[NEEDS VERIFICATION: plan coverage was not assessed]"]
 roles: [Active SpeCurate account holders]
 status: In Review
-last_verified: '2026-12-15'
-related: [onboarding-find-your-studios-project, onboarding-start-signing-in-with-email, troubleshoot-reset-your-password]
-prev: admin-connect-autodesk
+last_verified: '2026-12-16'
+related: [troubleshoot-get-back-to-your-project, onboarding-find-your-studios-project, onboarding-start-signing-in-with-email, troubleshoot-reset-your-password]
+prev: troubleshoot-account-and-project-access-overview
 next: troubleshoot-reset-your-password
 tags: [Designers, Troubleshooting, sign-in, email, magic-link]
 faq:
@@ -64,8 +64,8 @@ yet and the sign-in page says access is invite-only, ask your team for an invita
 
 ## Expected result
 
-Opening a valid, unused sign-in link signs you in without changing your password.
-**Check your email** means the request was accepted, not that the email arrived.
+Opening a valid, unused sign-in link for your active SpeCurate account signs you in without changing your password.
+**Check your email** confirms the request, not that an email was sent or delivered.
 
 ## Troubleshooting
 
@@ -74,7 +74,7 @@ Opening a valid, unused sign-in link signs you in without changing your password
 If you see **This sign-in link is invalid or has expired. Please request a new one.**,
 select **Request new link** and open the email from that request.
 
-Why this happens: Sign-in links expire and stop working after one use.
+Why this happens: A link can expire or already have been used.
 
 If a fresh link also fails, contact support with the exact message. Don't share the link.
 
@@ -109,9 +109,10 @@ No. A sign-in link opens SpeCurate without a password. A reset link lets you cho
 
 ## Related articles
 
-- Next: [Find the project your studio asked you to work on](../01-getting-started/find-the-project-your-studio-asked-you-to-work-on.md).
+- [Get back to the project you were specifying](get-back-to-the-project-you-were-specifying.md) for the full recovery guide.
+- Once you're signed in, [find the project your studio asked you to work on](../01-getting-started/find-the-project-your-studio-asked-you-to-work-on.md).
 - [Sign in to SpeCurate with your email](../01-getting-started/start-signing-in-with-email.md).
-- To change your password instead: [I forgot my SpeCurate password](reset-your-password.md).
+- Next: [Reset your password](reset-your-password.md) if you want to change it instead of signing in with a link.
 
 ## Video
 
@@ -129,15 +130,14 @@ Video needed
 | **Continue** confirmation, countdown, address correction, invite-only prompt | Prior production evidence in [Sign in to SpeCurate with your email](../01-getting-started/start-signing-in-with-email.md); deployed [email confirmation UI](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L214-L253), [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/auth.json#L32-L38), and [email dispatch](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.service.ts#L79-L147). |
 | Choose the right email: a sign-in link opens a session, while a reset link lets you choose a password | Deployed [sign-in verification](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L768-L792) and [password reset](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts#L316-L346) use different link types and perform different actions. |
 
-Last verified in prod: 2026-12-15 by Devin (error and recovery form).
+Last verified in prod: 2026-12-16 UTC by Devin. Checked the public sign-in and missing-token recovery controls, followed **Request new link**, and recaptured the two screenshots. No email was requested. Screenshots are cropped to the relevant controls.
 
 Code review: Rechecked the request, address correction, resend, verification, and session
-paths against frontend and backend `origin/main` at the SHAs above. Screenshots are from
-the prior production check; this rewrite did not sign in or request an email in production.
+paths against frontend and backend `origin/main` at the SHAs above.
 
 Human-edited sections: None.
 
 Gap classification: CHANGED — existing Troubleshooting article rewritten for Designers.
 
 [NEEDS VERIFICATION: Verify the live confirmation and resend paths, email delivery, and
-redemption on a dedicated active account. Confirm current screenshots and plan coverage.]
+redemption on a dedicated active account. Confirm plan coverage.]

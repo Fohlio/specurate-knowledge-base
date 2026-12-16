@@ -5,14 +5,14 @@ title: Get back to the project you were specifying
 meta_description: Get back to an existing SpeCurate specification by recovering sign-in, checking your workspace, or confirming project access.
 module: Troubleshooting & FAQ
 stage: 07-troubleshoot
-order: 5
+order: 1
 plans: ["[NEEDS VERIFICATION: named plan tiers for Project list and project access]"]
 roles: [SpeCurate account holders; signed-in workspace members with access to the project to open it]
 status: In Review
 last_verified: null
 related: [troubleshoot-account-and-project-access-overview, troubleshoot-get-a-new-sign-in-link, troubleshoot-reset-your-password, troubleshoot-open-an-unavailable-project, onboarding-find-your-workspace, onboarding-find-your-studios-project, specifications-edit-a-project-item]
-prev: troubleshoot-account-and-project-access-overview
-next: null
+prev: admin-connect-autodesk
+next: troubleshoot-account-and-project-access-overview
 tags: [Designers, use-case-guide, project-access, account-recovery]
 faq:
   - q: Do I need to reset my password if I'm already signed in but can't open the project?
@@ -49,6 +49,8 @@ If the studio's workspace is already active, send the lead the job name and mess
 
 This guide is for designers returning to an existing project. If you're signed out, use the email address you use for SpeCurate and have access to its inbox. To open the project, you need access to both its workspace and the project itself.
 
+If your workspace enforces licensing, you need Specifications access to find **Project list** in the sidebar.
+
 - Article type: Use-case guide
 - Persona: Designers
 - Plan: [NEEDS VERIFICATION: confirm named plan tiers for **Project list** and project access.]
@@ -58,9 +60,10 @@ This guide is for designers returning to an existing project. If you're signed o
 
 Start at the first check that matches where you're blocked.
 
-1. Get back into SpeCurate. If you can't sign in, [get a new sign-in link](get-a-new-sign-in-link.md). If you reach the password step and want to set a new password, use **Forgot password?** and [follow the reset guide](reset-your-password.md).
-2. Look in the team space that holds the job. [Check the active workspace](../01-getting-started/find-your-workspace.md). If the intended workspace is listed but isn't active, select it. Then look for the existing job in **Project list** using the [project-finding guide](../01-getting-started/find-the-project-your-studio-asked-you-to-work-on.md).
-3. Use the page message to choose a next step. If you see **Couldn’t load this project**, select **Retry**. If you see **This project isn’t available**, check that you're in the intended workspace and ask the project lead to confirm that the job is there and that you have access. See [what to do when a project won't open](open-an-unavailable-project.md).
+1. Get back into SpeCurate. If you can't sign in, [get a new sign-in link](get-a-new-sign-in-link.md). If you reach the password step and want a new password, use **Forgot password?** and [follow the reset guide](reset-your-password.md).
+2. [Switch to the workspace](../01-getting-started/find-your-workspace.md) that holds the job if it isn't already active.
+3. [Find the job in **Project list**](../01-getting-started/find-the-project-your-studio-asked-you-to-work-on.md). If it isn't listed, ask the lead to confirm the project name and check your access.
+4. If the project page shows **Couldn’t load this project**, select **Retry**. If it says **This project isn’t available**, [check the workspace and project access](open-an-unavailable-project.md) instead.
 
 ### Tips from the team
 
@@ -93,7 +96,8 @@ Share the workspace name, project name or code, and the message you see. Ask the
 
 ## Related articles
 
-Once the project opens, [return to editing an item in your specification](../03-build-specifications/edit-a-project-item.md) if you have edit access. If you're still deciding which check to make, see [Account and project access](account-and-project-access-what-they-are-and-when-to-check-each.md).
+- Next: [Account and project access](account-and-project-access-what-they-are-and-when-to-check-each.md) explains what each check tells you.
+- Once the project opens, [return to editing an item in your specification](../03-build-specifications/edit-a-project-item.md) if you have edit access.
 
 ## Video
 
@@ -111,6 +115,8 @@ Video needed
 | **Retry** repeats the failed load check; **This project isn’t available** calls for a workspace or access check instead. | Deployed [recovery conditions and retry actions](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/layout.tsx#L75-L128), [English error labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L549-L554), and [backend access check](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts#L527-L546). The [project recovery Evidence Log](open-an-unavailable-project.md#evidence-log) records the prior production **Retry** observation, not a successful recovery after retry. |
 
 Last verified in prod: not independently exercised for this draft. The example is fictional.
+
+Code review: The [access overview](account-and-project-access-what-they-are-and-when-to-check-each.md#evidence-log) records the sidebar licensing check. The sign-in and reset task articles record the public recovery screens rechecked on 2026-12-16.
 
 Human-edited sections: None.
 

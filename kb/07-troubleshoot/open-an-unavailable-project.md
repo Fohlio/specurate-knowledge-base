@@ -20,7 +20,7 @@ faq:
   - q: When should I select Retry?
     a: Select Retry when SpeCurate shows “Couldn’t load this project.” If the project is unavailable instead, check the workspace and ask the project lead for help.
   - q: Who should I ask if I still can't open the project?
-    a: Ask the project lead to confirm the project is in your workspace and add you if you need access.
+    a: Ask the project lead to confirm the project is in your workspace and help you get access if you need it.
 ---
 
 # My project won't open in SpeCurate
@@ -43,7 +43,7 @@ Sign in with the account you use for the project. You'll need access to the proj
 the right workspace. If you belong to more than one, [find your workspace](../01-getting-started/find-your-workspace.md).
 
 - Persona: Designers
-- Plan: [NEEDS VERIFICATION: availability by plan tier.]
+- Plan: If your workspace enforces licensing, you need Specifications access to see **Project list** in the sidebar. [NEEDS VERIFICATION: named plan tiers.]
 
 ## Steps
 
@@ -68,8 +68,7 @@ Why this happens: The project may not be in the active workspace, may be gone, o
 1. Select **Back to projects**.
 2. Check that you're in the workspace where the project belongs.
 3. Open the project from that workspace's **Project list** if you can see it.
-4. If you still can't open it, ask the project lead to confirm it's available and give
-   you access if needed.
+4. If you still can't open it, ask the project lead to confirm it's available and help you get access if needed.
 
 ## Expected result
 
@@ -104,7 +103,7 @@ Select **Retry** when SpeCurate shows **Couldn’t load this project**. If the p
 
 ### Who should I ask if I still can't open the project?
 
-Ask the project lead to confirm the project is in your workspace and add you if you need access.
+Ask the project lead to confirm the project is in your workspace and help you get access if you need it.
 
 ## Related articles
 
@@ -129,6 +128,8 @@ Video needed
 | Check the active workspace and access to the specific project before escalating | Deployed [project detail query](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/layout.tsx#L34-L45) looks up the project in the active workspace; deployed [project lookup and access check](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts#L527-L546) apply to the requested project. See [Find your workspace](../01-getting-started/find-your-workspace.md) for evidence of the workspace switcher. |
 
 Last verified in prod: 2026-12-15 by Devin (signed-in project load error and **Retry**).
+
+The [access overview Evidence Log](account-and-project-access-what-they-are-and-when-to-check-each.md#evidence-log) documents the sidebar licensing check.
 
 Code review: Rechecked project detail and access loading, retry, and return navigation
 against frontend and backend `origin/main` at the SHAs above. The screenshot is from
