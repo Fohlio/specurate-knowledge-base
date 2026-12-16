@@ -7,16 +7,16 @@ module: Reports & Financials
 stage: 05-budget-and-purchase
 order: 6
 plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
-roles: ["Workspace members with permission to use this financial view"]
+roles: ["Project members with Budget Analysis view access and access to the relevant pricing groups"]
 status: In Review
 last_verified: null
 related: [budget-purchase-review-itemized-pricing, budget-purchase-record-project-funding]
 prev: budget-purchase-review-itemized-pricing
 next: budget-purchase-record-project-funding
-tags: [financials, review-budget-analysis]
+tags: [Financial people, financials, review-budget-analysis]
 faq:
   - q: "Do all comparisons use the same budget?"
-    a: "Yes. The analysis compares each track against the same budget."
+    a: "Yes, when you compare against Planning. Specified and Planned purchasing are separate comparisons against the same allowance."
   - q: "Can I group the comparison by supplier?"
     a: "Yes. Select Supplier under Group by when it is available."
   - q: "Does choosing a released budget freeze the figures from my current specifications?"
@@ -27,31 +27,37 @@ faq:
 
 ## Summary
 
-Use **Budget Analysis** to compare the same budget with what you specified and what you plan to buy. Use **Overview** for a summary and **Budget Analysis** to inspect groups.
+See where the project's specified costs or planned purchases differ from the budget allowance. Start in **Overview** for a project summary, then use **Budget Analysis** to inspect the groups behind it.
+
+### Why/when
+
+If a hotel's released lighting allowance is $20,000 and **Specified** shows $23,000, the selections are $3,000 over that allowance. Check **Planned purchasing** separately against the same $20,000; don't add the two tracks together.
 
 ## Before you start
 
-For a meaningful comparison, set up a budget and add specification lines. You need access to **Budget Analysis**.
+Set up a budget and add specification lines. If you need a fixed allowance for comparison, [release a project budget](release-project-budget.md) first.
 
-### Pick the right comparison
+- Article type: How-to
+- Persona: Financial people
+- Plan: [NEEDS VERIFICATION: exact plan tiers with Budget Analysis.]
+- Role: You need project access and **Budget Analysis** at **View** or higher. Which figures you see also depends on your pricing access.
 
-Use **Live draft** to see how your current budget edits compare with the project. Choose a released version when you want to measure against a fixed allowance. A released version freezes the budget side of the comparison, not the current specification or purchasing figures.
-
-**Example:** Say a released budget allows $20,000 for lighting and **Specified** shows $23,000. The current selection is $3,000 above that allowance. Look at **Planned purchasing** separately to see how the purchase plan compares with the same $20,000. You don't add the two figures together: they answer different questions about the same budget.
-
-Start in **Overview** if you're looking for which part of the project needs attention. In **Budget Analysis**, group by **Category** to find the allowance in question, then expand it to see what contributes to the difference.
+[NEEDS VERIFICATION: Verify the live and released comparisons, available groups, and pricing-access combinations in a populated production project; capture the key views.]
 
 ## Steps
 
-1. Open your project’s **Financials** section.
-2. Select **Overview** for a project summary, then open **Budget Analysis** to inspect the details.
-3. Open **Planning** and choose **Live draft** or a released version, if available.
-4. Open **Group by** and select a grouping, such as **Category**.
-5. Expand a group and compare **Budget**, **Specified**, and **Planned purchasing**.
+1. Open **Financials** in the project you want to check.
+2. To get a project summary first, select **Overview**.
+3. To inspect groups, select **Budget Analysis**.
+4. Open **Planning** to pick your baseline.
+5. Choose **Live draft** to use the current allowance or select a released version to use a fixed allowance.
+6. Open **Group by** to change how lines are organized.
+7. Choose a group type, such as **Category**.
+8. Expand a group to see its items and inspect the **Budget**, **Specified**, and **Planned purchasing** figures you can access.
 
 ## Expected result
 
-You can see which groups differ from the budget. Released Planning figures are frozen, but specified amounts and planned purchasing remain live.
+You can see which groups differ from the budget. A released version fixes the Planning allowance, but item budgets, specified amounts, and planned purchasing still reflect current project data.
 
 ## Troubleshooting
 
@@ -60,22 +66,23 @@ You can see which groups differ from the budget. Released Planning figures are f
 
 ## FAQ
 
-**Do all comparisons use the same budget?**
+### Do all comparisons use the same budget?
 
-Yes. The analysis compares each track against the same budget.
+Yes, when you compare against Planning. **Specified** and **Planned purchasing** are separate comparisons against the same allowance.
 
-**Can I group the comparison by supplier?**
+### Can I group the comparison by supplier?
 
-Yes. Select Supplier under Group by when it is available.
+Yes. Select **Supplier** under **Group by** when it is available.
 
-**Does choosing a released budget freeze the figures from my current specifications?**
+### Does choosing a released budget freeze the figures from my current specifications?
 
 No. Released Planning figures stay fixed, while specified amounts and planned purchasing remain live.
 
 ## Related articles
 
-- [Review itemized pricing](review-itemized-pricing.md).
-- [Record project funding](record-project-funding.md).
+- [Check your specified costs against the budget before buying](check-your-specified-costs-against-the-budget-before-buying.md).
+- To investigate a missing amount on a specific line, [review itemized pricing](review-itemized-pricing.md).
+- To track money already received separately from planned costs, [record project funding](record-project-funding.md).
 
 ## Video
 
