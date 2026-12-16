@@ -9,7 +9,9 @@ Manage workspace access, plans, and connections. Start with the workspace detail
 5. [Review license seats](review-license-seats.md) — In Review.
 6. [Check AI credit usage](check-ai-credit-usage.md) — In Review.
 7. [Create a sandbox](create-a-sandbox.md) — In Review.
-8. [Connect Autodesk to your workspace](connect-autodesk.md) — In Review.
+8. [Autodesk connection: what it is and when to use it](autodesk-connection-what-it-is-and-when-to-use-it.md) — In Review.
+9. [Check whether your workspace is connected to the right Autodesk hub](check-whether-your-workspace-is-connected-to-the-right-autodesk-hub.md) — In Review.
+10. [Connect Autodesk to your workspace](connect-autodesk.md) — In Review.
 
 Previous: [Match a supplier invoice](../05-budget-and-purchase/match-supplier-invoice.md). Next: [Troubleshoot](../07-troubleshoot/).
 
