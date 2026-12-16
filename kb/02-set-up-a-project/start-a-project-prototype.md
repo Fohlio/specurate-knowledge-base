@@ -5,7 +5,7 @@ title: Start a project prototype
 meta_description: Create a project prototype from scratch, from an existing project, or from a Fohlio preset to reuse a standard project structure.
 module: Standards
 stage: 02-set-up-a-project
-order: 5
+order: 6
 plans: ["[NEEDS VERIFICATION: plan tiers that include Brand Standards]"]
 roles: [Members with Brand Standards access above View and a Specifications seat]
 status: In Review

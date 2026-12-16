@@ -2,90 +2,95 @@
 id: project-setup-review-project-settings
 slug: review-project-settings
 title: Review project settings
-meta_description: Find a project's settings for project info, documents, areas, user access, and billing and tax after you create the project.
+meta_description: Find where to check a project's location, schedule, documents, areas, team access, and billing and tax details in SpeCurate.
 module: Projects & Properties
 stage: 02-set-up-a-project
-order: 6
+order: 7
 plans: ["[NEEDS VERIFICATION: plan tiers for each settings section]"]
 roles: ["[NEEDS VERIFICATION: roles that can view and change project settings]"]
 status: In Review
 last_verified: null
-related: [project-setup-add-a-location, project-setup-give-a-team-project-access]
+related: [project-setup-add-a-location, project-setup-manage-project-fields, project-setup-give-a-team-project-access]
 prev: project-setup-start-a-project-prototype
 next: specifications-find-products-and-materials-in-catalog
-tags: [project-settings, areas, user-access, billing-and-tax, project-setup]
+tags: [project-settings, areas, user-access, billing-and-tax, project-setup, owner-leaders]
 faq:
   - q: Where do I change a project's location?
-    a: "[NEEDS VERIFICATION: expected in Project info, Location & schedule.]"
+    a: Look for Location under Location & schedule on the Project info tab.
   - q: Why can't I change anything in project settings?
-    a: You see Your team's license allows viewing only. or You can view this project but not change it. Ask a workspace Owner or Admin.
+    a: Your team's license or your access to this project may allow viewing only. Ask a workspace Owner or Admin to check which applies.
   - q: Where do I add the project's rooms and spaces?
-    a: "[NEEDS VERIFICATION: expected in Areas.]"
+    a: Use Add Areas on the Areas tab when you have edit access.
 ---
 
 # Review project settings
 
 ## Summary
 
-Use **Project settings** to check the details your team needs before specifying: which site the project uses, how its spaces are organized, and who can work on it. Return to settings when the site, team, or billing details change.
+Check whether your project is ready for the specifications team. **Project settings** is where you look up the project's site, schedule, documents, areas, access, and billing and tax details.
 
-[NEEDS VERIFICATION: this whole article is drafted from deployed code. No project could be created in the production test workspace, so none of these steps were walked.]
+### When to use this reference
+
+Use this reference before handing off a project or when something changes. For a hotel lobby renovation, check that the project points to the right property, that the lobby and reception are listed in **Areas**, and that the team can access the project and find its drawings.
+
+[NEEDS VERIFICATION: the settings route, tabs, and controls were traced in deployed code but have not been walked in production. Project creation in the test workspace was blocked in the previous walkthrough.]
 
 ## Before you start
 
-- Create the project first. See [Create your first project](../01-getting-started/create-your-first-project.md).
-- Add its location first. See [Add and manage locations](add-a-location.md).
-- Have the site name, the spaces your team will work on, and the names of people who need project access ready. If you're reviewing someone else's setup, you can use the checklist below without changing it.
+Open an existing project that you can access. If you don't have one yet, see [Create your first project](../01-getting-started/create-your-first-project.md).
+
+- Article type: Reference
+- Persona: Owner (leaders)
+- Plan: [NEEDS VERIFICATION: plan tiers for each settings tab.]
+- Role: You need access to the project. A view-only team license or view-only access to the project can prevent changes. [NEEDS VERIFICATION: exact access requirements for each tab and action.]
 
 ## Steps
 
-1. Open the project.
-2. Open the project section menu and select **Project settings**. [NEEDS VERIFICATION: opening this menu from an existing project was traced in code but not walked in production.]
-3. Select the tab for what you want to review:
+Find **Project settings** in the project section menu. Use the table to look up the tab for the detail you need.
 
-   | Tab | What to check |
-   | --- | --- |
-   | **Project info** | Check the project name, site, and schedule first. **Location & schedule** contains the **Location** field. This tab also covers client and billing details, classification, and ownership. |
-   | **Documents** | Check whether the project has the reference files your team needs. Select **Add document** to add one. |
-   | **Areas** | Check whether the project's spaces reflect how your team will specify. Select **Add Areas** to build them. |
-   | **User access** | Review the people and teams on the project. |
-   | **Billing & tax** | Review the project's billing and tax details with the person responsible for them. |
+### Project settings tabs
 
-4. Make any changes you have permission to make. [NEEDS VERIFICATION: save behavior for each section.]
-
-### Example: Review a hotel renovation
-
-Suppose you're setting up a lobby renovation. Start in **Project info** and confirm that it points to the right property. In **Areas**, check that the lobby and reception have a place in the structure. Review **User access** before handing the project to the specifications team, and use **Documents** to check for the drawings the team will refer to.
+| If you need to check… | Look in… | What you'll find |
+| --- | --- | --- |
+| The project name, property, schedule, or classification | **Project info** | Find **Location** under **Location & schedule**. This tab also covers client details, classification, and ownership. |
+| Drawings or other project references | **Documents** | Find the project's document list and the **Add document** control. |
+| Rooms and other spaces | **Areas** | Find the project's area structure and **Add Areas**. |
+| Who can work on the project | **User access** | Find the people and teams with access to the project. |
+| Project billing or tax details | **Billing & tax** | Find project billing and tax settings. Review these with the person responsible for them. |
 
 ## Expected result
 
-By the end of the review, you should know which details are ready for your team and which ones still need input. If a detail belongs to the workspace rather than this project, such as a location that hasn't been added yet, ask the person who maintains that workspace information to help.
+The information in **Project settings** is for the project you opened. If the detail you need is shared across projects, manage it in the workspace instead—for example, [add a missing office or site](add-a-location.md) or [update the shared classification options](manage-project-fields.md).
 
-[NEEDS VERIFICATION: what the user sees after saving each section.]
+[NEEDS VERIFICATION: save behavior and confirmation or error states in each settings tab.]
 
 ## Troubleshooting
 
-- **The fields are read-only.** You see **Your team's license allows viewing only.** or **You can view this project but not change it.** Ask a workspace Owner or Admin for edit access.
-- **Areas won't load.** You see **Areas couldn’t be loaded. Use Retry.** Select **Retry**.
+A read-only message tells you why you can't change some settings on the project.
+
+- **Your team's license allows viewing only.** Ask a workspace Owner or Admin to check your team's license. It doesn't allow editing.
+- **You can view this project but not change it.** Ask a workspace Owner or Admin to check your access. You have view access to this project.
+- If **Areas** shows **Areas couldn’t be loaded. Use Retry.**, select **Retry**. SpeCurate couldn't load the area structure.
 
 ## FAQ
 
 ### Where do I change a project's location?
 
-[NEEDS VERIFICATION: expected in Project info, Location & schedule.]
+Look for **Location** under **Location & schedule** on the **Project info** tab.
 
 ### Why can't I change anything in project settings?
 
-You see Your team's license allows viewing only. or You can view this project but not change it. Ask a workspace Owner or Admin.
+Your team's license or your access to this project may allow viewing only. Ask a workspace Owner or Admin to check which applies.
 
 ### Where do I add the project's rooms and spaces?
 
-[NEEDS VERIFICATION: expected in Areas.]
+Use **Add Areas** on the **Areas** tab when you have edit access.
 
 ## Related articles
 
-- [Add and manage locations](add-a-location.md)
+- [Set up a project](README.md)
 - [Give a team access to projects by region or location](give-a-team-project-access.md)
+- [Find products and materials in Catalog](../03-build-specifications/find-products-and-materials-in-catalog.md)
 
 ## Video
 
@@ -102,6 +107,7 @@ Video needed.
 | Areas **Add Areas** and load errors | Deployed [English Areas copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/areas.json#L1-L20). Code-traced only. |
 | Project creation blocked in production | Production 2026-12-15: `POST /api/v1/workspaces/34/projects` returned 422 `INVALID_SPEC_DISCIPLINE` for `ffe` and `architectural`; the UI shows **Couldn't create project. Please try again.** ([screenshot](../../assets/project-setup/project-create-error.png)). Deployed [ProjectsService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts#L1665-L1675) rejects keys missing from the segments table ([SegmentRepository](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/segments/repositories/segment.repository.ts#L13-L16)), which [segment.seeder](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/database/seeders/segment.seeder.ts) fills. Inference, not confirmed: production is missing the segment rows. |
 | Project section menu routes to settings; Project info contains the Location picker in Location & schedule | Deployed [ProjectSectionSwitcher](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/ProjectSectionSwitcher.tsx#L43-L94) and [ProjectInfoSection](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/ProjectInfoSection.tsx#L1173-L1196). Code-traced only; the hotel review is illustrative. |
+| Team license and project view-only reasons; settings tab contents | Deployed [ProjectDetailPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/settings/_components/ProjectDetailPage.tsx#L420-L439) and [tab contents](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/settings/_components/ProjectDetailPage.tsx#L556-L647). Code-traced only. |
 
 Last verified in prod: not verified.
 

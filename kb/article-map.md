@@ -15,7 +15,7 @@ The current types are inferred from the articles' purpose; the existing metadata
 | [Create your first project](01-getting-started/create-your-first-project.md) | How-to | How-to | Owner (leaders) | Get started | Rewrite |
 | [Set up regions](02-set-up-a-project/set-up-regions.md) | How-to | How-to | Owner (leaders) | Set up a project | Rewrite |
 | [Add and manage locations](02-set-up-a-project/add-a-location.md) | How-to | How-to | Owner (leaders) | Set up a project | Rewrite |
-| [Manage project fields and tags](02-set-up-a-project/manage-project-fields-and-tags.md) | How-to | How-to | Owner (leaders) | Set up a project | Split |
+| [Manage project fields](02-set-up-a-project/manage-project-fields.md) and [Manage project tags](02-set-up-a-project/manage-project-tags.md) | How-to | How-to | Owner (leaders) | Set up a project | Split |
 | [Give a team access to projects by region or location](02-set-up-a-project/give-a-team-project-access.md) | How-to | How-to | Owner (leaders) | Set up a project | Rewrite |
 | [Review project settings](02-set-up-a-project/review-project-settings.md) | How-to | Reference | Owner (leaders) | Set up a project | Rewrite |
 | [Start a project prototype](02-set-up-a-project/start-a-project-prototype.md) | How-to | How-to | Owner (leaders) | Set up a project | Rewrite |

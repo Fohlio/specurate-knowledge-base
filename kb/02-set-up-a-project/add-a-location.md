@@ -12,7 +12,7 @@ status: In Review
 last_verified: '2026-12-15'
 related: [project-setup-set-up-regions, onboarding-create-your-first-project]
 prev: project-setup-set-up-regions
-next: project-setup-manage-project-fields-and-tags
+next: project-setup-manage-project-fields
 tags: [locations, regions, workspace-settings, project-setup]
 faq:
   - q: Does every project need a location?

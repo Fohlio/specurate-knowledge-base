@@ -5,13 +5,13 @@ title: Give a team access to projects by region or location
 meta_description: Create a team and choose whether it reaches all projects, projects in chosen regions and locations, or specific projects.
 module: Users & Permissions
 stage: 02-set-up-a-project
-order: 4
+order: 5
 plans: ["[NEEDS VERIFICATION: plan tiers that include teams]"]
 roles: [Workspace Owner, Workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
 related: [project-setup-set-up-regions, project-setup-add-a-location]
-prev: project-setup-manage-project-fields-and-tags
+prev: project-setup-manage-project-tags
 next: project-setup-start-a-project-prototype
 tags: [teams, project-access, regions, locations, project-setup]
 faq:
