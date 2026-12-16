@@ -6,8 +6,8 @@ meta_description: Send selected specification items for internal approval and tr
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
 order: 2
-plans: ["[NEEDS VERIFICATION: availability by plan]"]
-roles: [Project members with permission to edit Collaboration]
+plans: ["[NEEDS VERIFICATION: which plan tiers include Collaboration Edit]"]
+roles: [Workspace members with Collaboration Edit on a writable project]
 status: In Review
 last_verified: null
 related: [review-discuss-specification-items, review-create-presentation-board]
@@ -16,99 +16,80 @@ next: review-create-presentation-board
 tags: [approvals, internal review, specifications]
 faq:
   - q: "Where can I see a request I sent?"
-    a: "Open Approvals and use Approval cards."
+    a: "Open the project’s Approvals view and select Approval cards."
   - q: "Can I look up an individual item?"
-    a: "Yes. In Approvals, select All items."
+    a: "Yes. In the project’s Approvals view, select All items."
   - q: "Is internal approval the same as client review?"
-    a: "No. Approvals route work to the project team; Client review sends a proposal to recipients."
+    a: "No. Approvals route sign-off to the project team. Client review sends a proposal to recipients."
 ---
 
 # Request internal approval for specification items
 
 ## Summary
 
-Use **Request for approvals** to ask your project team to sign off on selected specification items. Track the request on **Approvals**, separate from a proposal you send to a client.
+Get a recorded sign-off from your project team on the FF&E items you’re ready to move forward. Send the selected items for internal approval in review order, then track the request or an individual item in **Approvals**.
 
-Use a request when the project's design team needs a clear review order and a recorded result. An **item decision** is what an approver decides about an individual specification item. **Sign-off** closes that approver's work on the current step; it isn't the same as deciding one item.
+### Why request internal approval?
 
-| What you need | Where to do it |
-| --- | --- |
-| Clarify a detail with a teammate | [Comments](discuss-specification-items.md). |
-| Get the design team to check and sign off on selected items | **Approvals**. |
-| Send a proposal to a client and track their decisions | [Client review](send-client-review.md). |
+Use internal approval when one person needs to finish a check before the next reviewer acts. On a hotel refresh, have the designer check guest-room casegoods dimensions against the floor plan before the project lead signs off. Use [item comments](discuss-specification-items.md) for open questions or [client review](send-client-review.md) for decisions from a client.
 
 ## Before you start
 
-Open a project with specification items. You need Collaboration access and permission to edit to send a request.
+You need **Collaboration** Edit access, a writable project rather than a prototype, and items in **Specifications**. Each approver also needs **Collaboration** Edit and permission to edit that project.
 
-### Plan the order of review
+- Article type: How-to
+- Persona: Owner (leaders)
+- Plan: [NEEDS VERIFICATION: which plan tiers include Collaboration Edit.]
 
-An approval request groups the items you want checked. Its steps determine who reviews first and who reviews next. Put checks that depend on each other in separate steps. For example, ask the designer to check the selected guest-room fixtures before asking the project lead to sign off. If you're still trying to resolve a question about one item, use [Comments](discuss-specification-items.md) first.
+[NEEDS VERIFICATION: Confirm the selection menu, request and tracking labels, and reviewer actions in production; screenshots are pending.]
 
 ## Steps
 
-1. In **Specifications**, select the items that need approval.
-2. Select **Request for approvals**.
-3. In **Request approval**, enter an **Approval name** that identifies the scope, such as “Guest-room fixtures.”
-4. Set up the steps in review order and add an approver to each one.
-
-### Fill in the request
-
-| Field | How to use it |
-| --- | --- |
-| **Approval name** | Name the set of items and the milestone so the request is easy to recognize later. |
-| **Approval due date** | Set a date if there's a handoff the review needs to meet. Leave it empty if there isn't one. |
-| **Approval type** | Add context about the kind of approval. Use **No type** if a type isn't useful. |
-| **Revision name** | Identify the issue under review, such as “90% Construction Documents.” |
-| **Message** and **Attachments** | Explain what reviewers should check and attach any supporting files they need to make the decision. |
-| **Approvers** | Put the people who need to decide in the right step. Use separate steps when the second reviewer should wait for the first. |
-
-If you're still preparing the request, select **Save as draft**. When the selection, context, and approvers are ready, select **Send request**.
-
-### What reviewers do
-
-Approvers decide the items in the current step before signing off. If a step has several approvers, one person's sign-off doesn't advance it by itself. On the final step, a fully approved request can be completed; if items are refused, the review can return them to the owner. Use the request card to check who is waiting before asking the next reviewer to act.
-
-### Example: Check casegoods before project-lead sign-off
-
-For a hotel refresh, select the guest-room nightstands and desks and name the request “Guest-room casegoods — design sign-off.” In **Message**, ask the designer to check dimensions against the floor plan; attach the relevant plan if the approver needs it. Put the designer on the first step and the project lead on the next. After sending, use **Approval cards** to check the whole request or **All items** to track a particular desk.
-
-### Follow the request
-
-Open **Approvals** and choose **Approval cards** when you know the name of the request. Use **All items** when you're starting with a particular item and need to see where it stands.
+1. Define what needs sign-off: select the items in **Specifications**.
+2. Open the request menu: select **Request**.
+3. Start the internal review: select **Request for approvals**.
+4. Name the work to review: in **Request approval**, enter an **Approval name**, such as “Guest-room casegoods — design sign-off.”
+5. Set the review order: under **Approvers**, select **Add step** for each check that should wait for the one before it.
+6. Assign the review: pick at least one approver for each step.
+7. Start the review: select **Send request**.
 
 ## Expected result
 
-The request appears on **Approvals**. Approvers on the current step can make decisions. If a step has more than one approver, it waits for the others to sign off before it advances. Approvers on later steps see **Waiting for the previous step** until their turn.
+The request appears in the project's **Approvals** view. Approvers on the current step can decide each item and then sign off on the step. If several people share a step, it waits for all of them to sign off before advancing. Later approvers see **Waiting for the previous step** until it's their turn.
+
+### Tips and variations
+
+- Use **Message** to tell reviewers what to check. If they need a floor plan or another document, add it under **Attachments**.
+- Use **Save as draft** if the context or review order isn’t ready. It doesn’t send the request.
+- In **Approvals**, use **Approval cards** to track a request by name or **All items** to look up a particular item.
 
 ## Troubleshooting
 
-- If **Approvals** is missing, confirm you're in a project rather than a prototype and check your Collaboration access.
-- If an item is already in review, open its existing request before trying to send it again.
-- **Add an approver to every step**: Assign someone to any empty step or remove the step before sending.
-- **An approver must be able to edit this project**: Confirm their access or select another approver who already has edit access.
-- **Saved as a draft but not sent**: Check the reason shown, open the draft, and fix it before sending. Don't create another request just because the first didn't send.
+- **Enter an approval name.** Fill in **Approval name** before sending.
+- **Add an approver to every step** → Assign someone to each empty step or remove the step.
+- **An approver must be able to edit this project** → Check that person’s project and **Collaboration** Edit access, or choose another eligible approver.
+- **Saved as a draft but not sent:** Read the reason shown, open the saved draft, and fix the issue before sending. You don’t need to create another request.
+- If **Approvals** is missing, confirm you’re in a project, not a prototype, and check your **Collaboration** access.
 
 ## FAQ
 
-**Where can I see a request I sent?**
+### Where can I see a request I sent?
 
-Open Approvals and use Approval cards.
+Open the project’s **Approvals** view and select **Approval cards**.
 
-**Can I look up an individual item?**
+### Can I look up an individual item?
 
-Yes. In Approvals, select All items.
+Yes. In the project’s **Approvals** view, select **All items**.
 
-Start there when you know the item but not the request name. Use **Approval cards** when you want the broader review and its approvers.
+### Is internal approval the same as client review?
 
-**Is internal approval the same as client review?**
-
-No. Approvals route work to the project team; Client review sends a proposal to recipients.
+No. **Approvals** route sign-off to the project team. **Client review** sends a proposal to recipients.
 
 ## Related articles
 
-- Previous: [Discuss an item in Specifications](discuss-specification-items.md).
-- Next: [Start a presentation board](create-presentation-board.md).
+- [Review and share](README.md#choose-a-starting-point) compares internal approval, item comments, and client review.
+- [Start a presentation board](create-presentation-board.md) to show how selections work together.
+- [Prepare and send a client review](send-client-review.md) if you need an external decision.
 
 ## Video
 
@@ -123,10 +104,13 @@ Video needed
 | Optional request fields, draft/send actions, and recovery after send failure | [Approval request fields](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/approvals/ui/ApprovalRequestFields.tsx) and [request sheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/approvals/ui/ApprovalRequestSheet.tsx). |
 | Current-step decisions and sign-off order | [Approval review service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/approvals/approval-review.service.ts) and the approval labels below. |
 | Workflow, access gates, and labels | [Approvals project tab](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/%28dashboard%29/projects/%5Bid%5D/specifications/_components/ProjectApprovals.tsx), [approval labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/approvals.json), and [licensed approval endpoints](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/approvals/approvals.controller.ts). |
+| The selection toolbar's Request menu opens Request approval; Add step builds the review sequence; approvers need project write access and Collaboration Edit | [Selection request action](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/%28dashboard%29/_components/specifications/useSpecificationsRequestAction.tsx), [selection labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/project-items.json), [approval chain editor](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/approval-chain/ui/ApprovalChainEditor.tsx), and [approver eligibility](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/approvals/approvals.service.ts). |
 
 Last verified in prod: Not yet verified end to end.
 
 [NEEDS VERIFICATION: Confirm exact selection menu and request fields, sending and reviewer decisions, plan/role variants, and capture screenshots.]
+
+[NEEDS VERIFICATION: The pinned source places Approvals directly in Specifications. A newer source checkout says Reviews → Approvals; verify the deployed location before publishing.]
 
 Human-edited sections: None.
 
