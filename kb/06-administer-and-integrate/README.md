@@ -15,7 +15,12 @@ Manage workspace access, plans, and connections. Start with your workspace detai
 3. [Review license seats](review-license-seats.md) — In Review.
 4. [Check AI credit usage](check-ai-credit-usage.md) — In Review.
 5. [Create a sandbox](create-a-sandbox.md) — In Review.
-6. [Connect Autodesk to your workspace](connect-autodesk.md) — In Review.
+
+## Autodesk
+
+- [Autodesk connection: what it is and when to use it](autodesk-connection-what-it-is-and-when-to-use-it.md) — In Review.
+- [Check whether your workspace is connected to the right Autodesk hub](check-whether-your-workspace-is-connected-to-the-right-autodesk-hub.md) — In Review.
+- [Connect Autodesk to your workspace](connect-autodesk.md) — In Review.
 
 For project geography, see [Set up regions](../02-set-up-a-project/set-up-regions.md) and [Add and manage locations](../02-set-up-a-project/add-a-location.md).
 

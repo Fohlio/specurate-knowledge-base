@@ -12,7 +12,7 @@ status: In Review
 last_verified: '2026-12-15'
 related: [admin-check-ai-credit-usage, admin-connect-autodesk]
 prev: admin-check-ai-credit-usage
-next: admin-connect-autodesk
+next: admin-autodesk-connection-overview
 tags: [sandbox, workspace-settings, api]
 faq:
   - q: "Can I create a sandbox inside another sandbox?"
