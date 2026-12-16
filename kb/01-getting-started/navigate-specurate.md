@@ -16,11 +16,11 @@ next: onboarding-take-the-workspace-tour
 tags: [navigation, sidebar, home, projects, designers]
 faq:
   - q: Where do I find my workspace's projects?
-    a: Projects in the sidebar opens Project list for the active workspace.
+    a: If you have access to Projects, select it in the sidebar to open Project list for the active workspace.
   - q: How do I get back to Home?
     a: Home is the house icon in the sidebar.
   - q: Where is the Account control?
-    a: Account is the profile icon at the bottom of the sidebar.
+    a: Account is the profile button at the bottom of the sidebar.
   - q: Does Projects show work from every workspace?
     a: No. Project list is for the active workspace shown at the top of the sidebar.
   - q: Do I need to create a project to learn the sidebar?
@@ -31,7 +31,9 @@ faq:
 
 ## Summary
 
-You can tell where to look for your design project by checking the SpeCurate desktop sidebar: **Projects** opens **Project list** for the workspace shown at the top. **Home** is the starting page, and **Account** at the bottom holds your account controls.
+Find where to work on your design project from the SpeCurate desktop sidebar.
+If you have access, **Projects** opens **Project list** for the active workspace.
+**Home** opens the starting page, and **Account** opens your account menu.
 
 ### Why and when to use this reference
 
@@ -44,7 +46,7 @@ This reference covers the desktop sidebar for signed-in workspace members.
 - Article type: Reference
 - Persona: Designers
 - Plan: Sidebar availability across plan tiers was not verified.
-- Role: Signed-in workspace members. Menu variants by workspace permissions were not tested.
+- Role: Signed-in workspace members. Access to **Projects** depends on your workspace's feature access.
 
 ## Steps
 
@@ -56,8 +58,8 @@ The workspace switcher shows where you're working. **Home**, **Projects**, and *
 | --- | --- | --- |
 | Workspace switcher | Workspace icon at the top of the sidebar | The **Workspaces** menu marks the active workspace with a check mark. See [Find your workspace](find-your-workspace.md). |
 | **Home** | House icon in the sidebar | The starting page, including **Learn**. See [Take the workspace tour](take-the-workspace-tour.md). |
-| **Projects** | Below **Home** | Opens **Project list** for the active workspace. The list is not a view of projects from every workspace. |
-| **Account** | Profile icon at the bottom of the sidebar | Account controls, separate from the workspace switcher. |
+| **Projects** | Sidebar navigation | Opens **Project list** for the active workspace if your feature access allows it. |
+| **Account** | Profile button at the bottom of the sidebar | Account controls, separate from the workspace switcher. |
 
 ![Sidebar with Projects selected below the Home icon](../../assets/onboarding/navigation-projects.png)
 
@@ -69,7 +71,8 @@ The **Project list** heading and the highlighted **Projects** icon identify the 
 
 If an existing project is missing from **Project list**, [check the active workspace](find-your-workspace.md) first. The list is scoped to that workspace.
 
-If you're in the right workspace, ask your team to confirm the project's name and your access. If you're starting new work instead, see [Create your first project](create-your-first-project.md).
+If you're in the right workspace, ask your team to confirm the project's name and your access.
+If you're starting new work instead, see [Create your first project](create-your-first-project.md).
 
 ## FAQ
 
@@ -77,7 +80,7 @@ If you're in the right workspace, ask your team to confirm the project's name an
 
 ### Where do I find my workspace's projects?
 
-**Projects** in the sidebar opens **Project list** for the active workspace.
+If you have access to **Projects**, select it in the sidebar to open **Project list** for the active workspace.
 
 ### How do I get back to Home?
 
@@ -85,7 +88,7 @@ If you're in the right workspace, ask your team to confirm the project's name an
 
 ### Where is the Account control?
 
-**Account** is the profile icon at the bottom of the sidebar.
+**Account** is the profile button at the bottom of the sidebar.
 
 ### Does Projects show work from every workspace?
 
@@ -99,7 +102,8 @@ No. The **Around your workspace** tour is available from **Learn** on **Home** w
 
 For a guided introduction to the sidebar, [take the workspace tour](take-the-workspace-tour.md).
 
-- Parent guide: [Get started](README.md).
+- Use-case guide: [Find the project your studio asked you to work on](find-the-project-your-studio-asked-you-to-work-on.md).
+- Stage index: [Get started](README.md).
 - Previous: [Find your workspace](find-your-workspace.md).
 
 ## Video
@@ -114,6 +118,7 @@ Video needed
 | --- | --- |
 | **Home** and **Projects** controls, **Projects** selection, and **Project list** heading | Production [Home](https://app.specurate.com/) and [Project list](https://app.specurate.com/projects), [sidebar screenshot](../../assets/onboarding/navigation-projects.png). Deployed [AppShell](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/AppShell.tsx) and [navigation configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts). |
 | **Account** at the bottom of the sidebar | Observed in the production sidebar. Deployed [SidebarProfileMenu](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/SidebarProfileMenu.tsx). |
+| **Projects** is a direct link when available; the list is scoped to workspace and project access | Deployed [SidebarNavGroup](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/SidebarNavGroup.tsx) and [English navigation labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). Backend [ProjectsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.controller.ts) requests the workspace list, and [ProjectsService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts) scopes by the caller's project access. |
 | No-projects entry | Production [Project list](https://app.specurate.com/projects), [empty-state button screenshot](../../assets/onboarding/project-create-entry.png), and deployed [ProjectsListStates](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/project-list/ProjectsListStates.tsx). |
 
 Last verified in prod: 2026-12-15 by Devin.

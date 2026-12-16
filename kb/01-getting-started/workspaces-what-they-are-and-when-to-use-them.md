@@ -27,7 +27,8 @@ faq:
 
 ## Summary
 
-To find the right team's projects, start with its workspace: the space where that team keeps its jobs. Check which workspace is active before you look for a project.
+Find the right team's projects by starting in its workspace, the space where that team keeps its jobs.
+Use **Workspaces** to check or switch workspaces and **Project list** to find a job in the active workspace.
 
 ### What a workspace is
 
@@ -43,13 +44,17 @@ Knowing which workspace is active helps you look in the right place before chang
 
 ### When to use a workspace and when not to
 
-Use **Workspaces** when you need to check or change the team space. Use **Project list** when you need to find another job in the active workspace. Switching workspaces doesn't move a project or grant access to it.
+Use **Workspaces** to check or change the active workspace. If you're already in the right
+workspace, use **Project list** instead. Switching workspaces doesn't move a project or grant access to it.
 
 ## Before you start
 
 Signed-in workspace members can check their active workspace. You can only switch to another workspace listed for your account. Access to individual projects is separate.
 
-Plans: [NEEDS VERIFICATION: confirm whether workspace switching differs by plan tier.]
+- Article type: Feature overview
+- Persona: Designers
+- Role: Signed-in workspace members
+- Plan: [NEEDS VERIFICATION: confirm whether workspace switching differs by plan tier.]
 
 ## Steps
 
@@ -65,13 +70,16 @@ Check the workspace when you join a team, look for an assigned job, or switch be
 
 ## Expected result
 
-The check mark in **Workspaces** confirms which team's space is active. **Project list** shows jobs you can access in that space.
+The check mark in **Workspaces** confirms which team's space is active.
+If you can open **Project list**, it shows the jobs visible to you in that workspace.
 
 ## Troubleshooting
 
 If the correct workspace is active but you can't open the project, [check your project access](../07-troubleshoot/open-an-unavailable-project.md) rather than looking for the job in a different workspace.
 
 ## FAQ
+
+The active workspace determines where you look for a project, not which projects you have permission to open.
 
 ### How do I tell which workspace I'm in?
 
@@ -87,7 +95,9 @@ Switching changes where you look. You still need access to the specific project.
 
 ## Related articles
 
-Once you're in the right workspace, [find the project your studio asked you to work on](find-the-project-your-studio-asked-you-to-work-on.md).
+Once you're in the right workspace, use the [guide to finding your assigned project](find-the-project-your-studio-asked-you-to-work-on.md) to look up the job by name or code.
+
+- Stage index: [Get started](README.md).
 
 ## Video
 
@@ -102,6 +112,7 @@ Video needed
 | The workspace menu lists workspaces for the signed-in account, identifies the active workspace, and switches to an alternate listed workspace | [Production Home](https://app.specurate.com/) and [recorded menu screenshot](../../assets/onboarding/workspace-menu.png) show the active check mark. Deployed [SidebarWorkspaceSwitcher](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/SidebarWorkspaceSwitcher.tsx) passes the current workspace and the account's workspaces to the switcher; [useSwitchToWorkspace](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/useSwitchToWorkspace.ts) changes workspace context, not project ownership. |
 | Project list uses the active workspace, and individual project access is separate | [Production Project list](https://app.specurate.com/projects) and [sidebar screenshot](../../assets/onboarding/navigation-projects.png) show the destination. Deployed [useProjectsApi](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/api/useProjectsApi.ts#L40-L70) scopes the query to the active workspace; backend [project access rule](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/project-access-rule.ts#L49-L74) checks access to the individual project. |
 | Members can orient themselves via the workspace tour | [Workspace tour Evidence Log](take-the-workspace-tour.md#evidence-log) records the tour entry points, completion, and access-dependent stops. |
+| Workspace membership and project access are separate | Deployed backend [AuthService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.service.ts) loads account workspaces and issues the new workspace context; [WorkspacesService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspaces/workspaces.service.ts) requires membership to switch. |
 
 Last verified in prod: not independently exercised for this draft. The [workspace](find-your-workspace.md#evidence-log) and [navigation](navigate-specurate.md#evidence-log) articles record observations from 2026-12-15.
 

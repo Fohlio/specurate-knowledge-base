@@ -31,11 +31,15 @@ faq:
 
 ## Summary
 
-You can make sure you're looking for your design project in the right workspace. The check mark in **Workspaces** identifies your active workspace; select another listed workspace only if you need to work there.
+Make sure you're looking for your design project in the right workspace.
+Open the workspace icon at the top of the sidebar to find the check mark in **Workspaces**,
+or select another listed workspace to switch.
 
 ### Why and when to check your workspace
 
-A workspace is where a team keeps its projects. If a client asks you to revise the lobby finish schedule, check that the client's workspace is active before looking for the project in **Project list**.
+A workspace is where a team keeps its projects. If your studio asks you to revise a hotel's
+lobby finish schedule, check that your studio's workspace is active before looking for the
+project in **Project list**.
 
 ## Before you start
 
@@ -52,19 +56,20 @@ The check mark in **Workspaces** shows where you're working. Leave the workspace
 
 ### Confirm where you're working
 
-1. Select the workspace icon at the top of the sidebar.
-2. Under **Workspaces**, find the name with the check mark.
+1. Open the workspace menu: Select the workspace icon at the top of the sidebar.
+2. Identify the active workspace: Under **Workspaces**, find the name with the check mark.
 
    ![Workspaces menu with a check mark beside the active workspace](../../assets/onboarding/workspace-menu.png)
 
 ### Switch to the workspace you need
 
-1. Select the other workspace's name under **Workspaces**, if it's listed.
-2. Reopen the switcher to confirm the check mark is beside the workspace you selected.
+1. Switch workspaces: Select the other workspace's name under **Workspaces**, if it's listed.
+2. Confirm the switch: Reopen the workspace menu and look for the check mark beside the selected workspace.
 
 ## Expected result
 
-The workspace you want has the check mark in **Workspaces**. **Project list** shows projects for that active workspace; switching changes where you're looking, not where a project is stored.
+The workspace you want has the check mark in **Workspaces**. **Project list** shows the projects
+you can see in that workspace. Switching changes where you look, not where a project is stored.
 
 ## Troubleshooting
 
@@ -102,7 +107,8 @@ Ask your team to confirm the project's name and whether you can open it. Being i
 
 With the right workspace active, use [Navigate SpeCurate](navigate-specurate.md) to find **Project list** and other sidebar destinations.
 
-- Parent guide: [Get started](README.md).
+- Use-case guide: [Find the project your studio asked you to work on](find-the-project-your-studio-asked-you-to-work-on.md).
+- Stage index: [Get started](README.md).
 - Previous: [Sign in to SpeCurate with your email](start-signing-in-with-email.md).
 
 ## Video
@@ -117,6 +123,7 @@ Video needed
 | --- | --- |
 | Sidebar switcher, **Workspaces** menu, and current workspace check mark | Production [app root](https://app.specurate.com/), [workspace menu screenshot](../../assets/onboarding/workspace-menu.png). The name was replaced with “Example workspace” before capture to protect private data. Deployed [SidebarWorkspaceSwitcher](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/SidebarWorkspaceSwitcher.tsx). |
 | Selecting another listed workspace switches to it; selecting the current one does not switch | Deployed [SidebarWorkspaceSwitcher](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/SidebarWorkspaceSwitcher.tsx) and [useSwitchToWorkspace](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/useSwitchToWorkspace.ts). The production test account listed only one workspace. |
+| Switching requires workspace membership and does not grant project access | Deployed backend [AuthController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.controller.ts), [WorkspacesService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspaces/workspaces.service.ts), and [ProjectsService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts). |
 
 Last verified in prod: 2026-12-15 by Devin.
 

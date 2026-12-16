@@ -24,18 +24,22 @@ faq:
   - q: Do I have to finish the tour before I can create a project?
     a: No. The tour introduces the sidebar. Use Create your first project for the separate project setup workflow.
   - q: Which button marks the tour as finished?
-    a: Select Done on the last step. Learn counts Around your workspace as finished.
+    a: Select Done on the last step. Learn shows Around your workspace as finished in the browser where you took the tour.
 ---
 
 # Take the workspace tour
 
 ## Summary
 
-Find where to work on a job or look for your team's product library before you start specifying. On **Home**, open **Learn** and select **Around your workspace** for a tour of the sidebar; choose **Done** at the last stop to mark it finished.
+Find where to work on a job or look for your team's product library before you start specifying.
+On **Home**, open **Learn** and select **Around your workspace** to tour the sidebar.
+Choose **Done** at the last stop to mark it finished in that browser.
 
 ### Why take the tour?
 
-Take the tour when you're new to a studio: for a hotel lobby refresh, the **Projects** stop shows where you'd look for the job, and **Catalog** points to the library where you'd look for an existing lounge chair.
+Take the tour when you're new to a studio. On a hotel lobby refresh, look for the **Projects** stop
+to find where jobs live and the **Catalog** stop to see where you'd look for a lounge chair,
+if those stops are available to you.
 
 Use the tour to get oriented; if you already know where to go and need to set up a job, go straight to [Create your first project](create-your-first-project.md).
 
@@ -43,7 +47,12 @@ Use the tour to get oriented; if you already know where to go and need to set up
 
 You can take the tour as a signed-in workspace member, even if you don't have a project. Open [the workspace you want to explore](find-your-workspace.md).
 
-The tour shows stops based on your feature access, so you may not see both **Projects** and **Catalog**. [NEEDS VERIFICATION: confirm which stops appear on each plan tier.]
+The tour shows stops based on your feature access, so you may not see both **Projects** and **Catalog**.
+
+- Article type: How-to
+- Persona: Designers
+- Plan: Tour stops across plan tiers were not verified.
+- Role: Signed-in workspace members.
 
 ## Steps
 
@@ -52,7 +61,7 @@ Start the sidebar tour from **Home** and follow the stops available to you.
 1. Return to your workspace home: select **Home** in the sidebar.
 2. Open the guides: select **Learn**.
 3. Start the sidebar tour: select **Around your workspace**.
-4. Explore the sidebar: select **Next** after reading each stop.
+4. Move through the sidebar: select **Next** until you reach the last stop.
 
    ![A workspace tour step with a Next button](../../assets/onboarding/workspace-tour-step.png)
 
@@ -66,7 +75,8 @@ If **Home** shows a welcome card, **Take the tour** starts the same tour without
 
 ## Expected result
 
-The tour closes and **Learn** counts **Around your workspace** as finished. The tour doesn't create a project or change the team's library.
+The tour closes and returns you to **Home** with **Learn** open. **Around your workspace** is marked
+finished in the browser where you took the tour. The tour doesn't create a project or change the team's library.
 
 ![Around your workspace marked as finished in Learn](../../assets/onboarding/workspace-tour-learn.png)
 
@@ -77,6 +87,8 @@ Use **Learn** on **Home** to start the tour if the welcome card isn't there or y
 If a stop you expected is missing, it may not be available with your feature access. Ask your workspace admin to check your access to that feature.
 
 ## FAQ
+
+You can take the workspace tour without a project and reopen it any time from **Learn**.
 
 ### Can I take the tour without a project?
 
@@ -96,11 +108,15 @@ No. The tour introduces the sidebar. Use [Create your first project](create-your
 
 ### Which button marks the tour as finished?
 
-Select **Done** on the last step. **Learn** counts **Around your workspace** as finished.
+Select **Done** on the last step. **Learn** shows **Around your workspace** as finished in the browser where you took the tour.
 
 ## Related articles
 
-Use [Navigate SpeCurate](navigate-specurate.md) as a reference when you need to find a sidebar section. If you're ready to set up a new job and have permission to do so, [create your first project](create-your-first-project.md).
+If you're ready to set up a new job and have permission to do so, [create your first project](create-your-first-project.md).
+
+- Use-case guide: [Find the project your studio asked you to work on](find-the-project-your-studio-asked-you-to-work-on.md).
+- Sidebar reference: [Navigate SpeCurate](navigate-specurate.md).
+- Stage index: [Get started](README.md).
 
 ## Video
 
@@ -116,6 +132,7 @@ Video needed
 | **Next**, **Done**, finished count, and the ability to reopen the guide | Production [Home](https://app.specurate.com/) and [tour step](../../assets/onboarding/workspace-tour-step.png). Deployed [GuideRunner](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/guides/ui/GuideRunner.tsx#L243-L274) and [GuidesCard](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/guides/ui/GuidesCard.tsx). |
 | No project required; available steps depend on access | Completed the tour in an empty workspace. Deployed [guide configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/guides/model/guides.ts) and [guide step filtering](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/guides/model/select-guides.ts). |
 | The tour points designers to the job and library entry points without changing project or library records | Deployed [tour stops and guide contract](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/guides/model/guides.ts#L71-L121) and [completion handler](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/guides/model/journey-end.ts#L8-L14). The hotel refresh and lounge chair are fictional. |
+| **Learn** uses workspace feature access; tour completion is stored in the current browser | Deployed [HomePage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/home/ui/HomePage.tsx), [useLearnGuides](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/guides/api/useLearnGuides.ts), [guide progress](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/guides/model/guide-progress.ts), and backend [LicenseSeatsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-licenses/license-seats.controller.ts). |
 
 Last verified in prod: 2026-12-15 by Devin.
 
