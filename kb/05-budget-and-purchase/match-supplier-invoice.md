@@ -12,7 +12,7 @@ status: In Review
 last_verified: '2026-12-15'
 related: [budget-purchase-issue-purchase-order, budget-purchase-record-goods-receipt]
 prev: budget-purchase-record-goods-receipt
-next: admin-review-workspace-details
+next: budget-purchase-project-purchasing-overview
 tags: [procurement, match-supplier-invoice]
 faq:
   - q: "What does three-way matching compare?"
