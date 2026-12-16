@@ -24,6 +24,6 @@ Turn your selections into an FF&E specification that tells the project team what
 
 All articles in this stage are **In Review**. Production evidence covers Catalog navigation and draft collection creation. Populated Catalog search, collection release and reuse, project item changes, and saved quantities still need production walkthroughs.
 
-Previous: [Review project settings](../02-set-up-a-project/review-project-settings.md). Next: [Discuss an item in Specifications](../04-review-and-share/discuss-specification-items.md).
+Previous: [Review project settings](../02-set-up-a-project/review-project-settings.md). Next: [Review and sharing options](../04-review-and-share/review-and-sharing-options-what-they-are-and-when-to-use-them.md).
 
 [Journey map](../../README.md)

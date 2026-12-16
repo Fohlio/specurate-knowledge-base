@@ -2,103 +2,98 @@
 id: review-start-collaboration-draft
 slug: start-collaboration-draft
 title: Start a collaboration draft
-meta_description: Open Collaborations and start a draft without adding recipients or sending invitations.
+meta_description: Prepare for a project handoff by naming a collaboration draft without adding projects or sending invitations.
 module: Presentations, Sharing & Collaboration
 stage: 04-review-and-share
-order: 8
+order: 11
 plans: ["[NEEDS VERIFICATION: availability by plan]"]
-roles: [Workspace members with permission to manage the collaboration]
+roles: [Workspace members with a licensed seat that includes Collaboration]
 status: In Review
 last_verified: null
-related: [review-share-a-report-link, review-manage-public-item-pages]
+related: [review-and-sharing-options-overview, review-share-specification-without-a-decision, review-share-a-report-link, review-send-client-review, review-manage-public-item-pages]
 prev: review-share-a-report-link
 next: review-manage-public-item-pages
-tags: [collaboration, invite, sharing]
+tags: [Designers, collaboration, invite, sharing]
 faq:
   - q: "Does creating a draft add recipients?"
-    a: "No. Create only starts the draft."
+    a: "No. Creating the draft doesn't add recipients or send invitations."
   - q: "Does naming the collaboration share any project data?"
     a: "No. A new draft created here has no projects attached."
   - q: "Is this the same as a public report link?"
-    a: "No. A collaboration has invitees; a person with an active public report link can open that report."
+    a: "No. Creating a draft doesn't make a report available. Anyone with an active report link can open that report."
 ---
 
 # Start a collaboration draft
 
 ## Summary
 
-Use **Collaborations** to start a draft. Creating the draft here does not attach project data or add recipients.
+Prepare for a project handoff without giving anyone access yet. Name and save a draft in **Collaborations**;
+it has no projects or recipients attached, and no invitations go out.
 
-Use this draft when you're preparing a collaboration but aren't ready to involve anyone outside the studio. A **draft** is the named collaboration record you start in the workspace. An **invitee** is a person added separately, not someone inferred from the draft's name. Creating the record and deciding what people should receive are separate tasks.
+### Why/when
 
-| What you need right now | Use |
-| --- | --- |
-| Start organizing a future collaboration without sharing yet | **Create collaboration**. |
-| Give a vendor a specification report to read now | [Share a report link](share-a-report-link.md). |
-| Get a decision on a selection from the client | [Client review](send-client-review.md). |
+Start a draft for courtyard furniture coordination while the purchasing lead is confirming which suppliers need to be involved.
+If a supplier only needs a schedule to read now, [share a specification report](share-a-report-link.md) instead.
 
 ## Before you start
 
-Check that you're in the intended workspace. You need permission to create collaborations.
+Check that you're in the workspace where you want to keep the draft.
 
-### When to start with a draft
+- Article type: How-to
+- Persona: Designers
+- Plan: [NEEDS VERIFICATION: which plans include Collaboration.]
+- Role: You need a workspace seat with Collaboration enabled. [NEEDS VERIFICATION: effective access combinations in production.]
 
-Use a draft when you know the purpose of a collaboration but aren't ready to invite anyone. For example, you could name a draft “Lobby lighting coordination” while you're still deciding who needs to be involved. If you already know you want a client to accept or refuse items, go straight to [client review](send-client-review.md).
+[NEEDS VERIFICATION: The empty list and creation dialog were observed in production.
+Navigation through the workspace and saving the draft still need a production check.]
 
 ## Steps
 
-1. Open [Collaborations](https://app.specurate.com/collaborations) and select **Create collaboration**.
-2. Enter a **Name** that describes the purpose of the draft.
+1. Open the workspace's [**Collaborations**](https://app.specurate.com/collaborations) list.
+2. Start a new draft: select **Create collaboration**.
+3. Name the handoff: enter a **Name** such as “Courtyard furniture coordination.”
 
    ![Create collaboration dialog with the Name field](../../assets/review-and-share/collaboration-form.png)
 
-3. Select **Create**.
-
-### Choose a name your team can recognize
-
-Use **Name** to describe the purpose, not to identify recipients or grant access. A project area plus the task usually works, such as “Courtyard furniture coordination.” Check the workspace and name before selecting **Create**. If you're not yet sure which people or information belong in the collaboration, it's fine to stop at the draft.
+4. Save the draft: select **Create**.
 
 ## Expected result
 
-The new collaboration starts in **Draft** status. It has no projects or invitees attached. There's nothing for a recipient to open as a result of creating the draft.
+The collaboration starts in **Draft** with no projects attached and no entries under **Invitees**.
+No one receives an invitation or has a draft to open as a result of this step.
 
-### What to check when you come back
+### Tips
 
-Reopen the record in **Collaborations** and check its status and **Invitees**. A newly created draft has no invitees, so there is no invitation to track and no recipient view to inspect. Keep this separate from a draft client proposal: naming a collaboration doesn't put selected specification items into a proposal or make a report available.
-
-### Example: Plan a procurement coordination handoff
-
-You're preparing a furniture coordination handoff for a hotel courtyard, but the purchasing lead hasn't confirmed which suppliers should be involved. Create a draft named “Courtyard furniture coordination” and verify that **Invitees** is empty. When you need to deliver something specific, choose the workflow by the job: share a scoped report for pricing or use client review for an item decision. Don't assume the name of your draft gives either person access.
+- Name the draft after the area and task so it's easy to find later.
+- Adding a project or supplier name to the title doesn't attach that project or add that supplier.
 
 ## Troubleshooting
 
-- If the dialog says **Enter a name.**, give the draft a name before selecting **Create**.
-- If you meant to give someone a specification report to read now, [share a report link](share-a-report-link.md) instead. Starting a collaboration draft doesn't create a report link.
-
-- **Could not create the collaboration.** Check you are in the intended workspace and can create collaborations. Look for the record in the list before trying again.
-- **No invitees yet.** That is expected for a draft you just created. Creating it did not choose or contact recipients.
-- **What if the draft name contains a project name?** It's still a name. This form doesn't attach that project.
+- **Enter a name.** Fill in **Name** before selecting **Create**.
+- **Could not create the collaboration.** Check that you're in the intended workspace and can create collaborations. Look for the draft in the list before trying again.
+- **No invitees yet.** This is expected for a new draft. Saving it doesn't add recipients.
 
 ## FAQ
 
-**Does creating a draft add recipients?**
+### Does creating a draft add recipients?
 
-No. **Create** only starts the draft.
+No. Creating the draft doesn't add recipients or send invitations.
 
-**Does naming the collaboration share any project data?**
+### Does naming the collaboration share any project data?
 
 No. A new draft created here has no projects attached.
 
-A descriptive name helps you find the draft later. It is not a project selection or an invitation.
+### Is this the same as a public report link?
 
-**Is this the same as a public report link?**
-
-No. A collaboration has invitees; a person with an active public report link can open that report.
+No. Creating a draft doesn't make a report available. Anyone with an active report link can open that report.
 
 ## Related articles
 
-- Previous: [Share a specification report by link](share-a-report-link.md).
-- Next: [Manage public item pages](manage-public-item-pages.md).
+- Feature overview: [Review and sharing options](review-and-sharing-options-what-they-are-and-when-to-use-them.md) to compare drafts with other ways to share.
+- Use-case guide: [Give a stakeholder a specification to read without requesting a decision](give-a-stakeholder-a-specification-to-read-without-requesting-a-decision.md) if you already know what they need to read.
+- [Share a specification report by link](share-a-report-link.md) when a supplier needs a report to read.
+- [Prepare and send a client review](send-client-review.md) when a client needs to respond to selections.
+- Next: [Manage public item pages](manage-public-item-pages.md) if people on site need individual item details.
 
 ## Video
 
@@ -108,10 +103,13 @@ Video needed
 
 ### Evidence Log
 
+Capability review: Save and send are distinct routes. The creation form doesn't submit projects or invitees. [Create dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collaborations/ui/CreateCollaborationModal.tsx); [collaboration routes](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/collaborations/collaborations.controller.ts).
+
 | Claim | Source |
 | --- | --- |
 | Name-only creation, empty invitee state, and draft errors | [Create collaboration modal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collaborations/ui/CreateCollaborationModal.tsx), [details page](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collaborations/ui/CollaborationDetailPage.tsx), and [collaboration labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/collaborations.json). |
 | Workflow, access gates, and labels | Production [Collaborations](https://app.specurate.com/collaborations) and [creation dialog](../../assets/review-and-share/collaboration-form.png); deployed [create payload](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collaborations/ui/CreateCollaborationModal.tsx), [collaboration details](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collaborations/ui/CollaborationDetailPage.tsx), and [collaboration endpoints](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/collaborations/collaborations.controller.ts). |
+| Starting a name-only draft uses the Collaboration licensed feature; the form sends no project IDs or invitees. | Deployed [create endpoint and license gate](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/collaborations/collaborations.controller.ts#L72-L89) and [create form payload](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/collaborations/ui/CreateCollaborationModal.tsx#L29-L46). |
 
 Last verified in prod: 2026-12-15: Opened Collaborations by direct route and opened Create collaboration. The list was empty. Did not create a collaboration or send an invitation.
 

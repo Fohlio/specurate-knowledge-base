@@ -10,9 +10,9 @@ plans: ["[NEEDS VERIFICATION: availability by plan tier was not assessed]"]
 roles: [Workspace members with Specifications Edit on a writable project]
 status: In Review
 last_verified: null
-related: [specifications-project-specifications-overview, specifications-reuse-a-finish-in-a-new-room, review-discuss-specification-items]
+related: [specifications-project-specifications-overview, specifications-reuse-a-finish-in-a-new-room, review-and-sharing-options-overview, review-discuss-specification-items]
 prev: specifications-edit-a-project-item
-next: review-discuss-specification-items
+next: review-and-sharing-options-overview
 tags: [specifications, quantity matrix, allocations, areas]
 faq:
   - q: Do I enter the quantity in Project total?
@@ -99,7 +99,7 @@ A repeated area or parent area can multiply the entered quantity.
 ## Related articles
 
 - [Project Specifications overview](project-specifications-what-they-are-and-when-to-use-them.md) and [Reuse a finish in a new room specification](reuse-a-finish-in-a-new-room-specification.md) show how adding selections and assigning quantities fit together.
-- [Discuss an item in Specifications](../04-review-and-share/discuss-specification-items.md) if a count needs a teammate's input.
+- [Choose a review or sharing option](../04-review-and-share/review-and-sharing-options-what-they-are-and-when-to-use-them.md) once your schedule is ready, or [discuss an item in Specifications](../04-review-and-share/discuss-specification-items.md) if a count needs a teammate's input.
 - [Add a Catalog item to a project specification](add-a-catalog-item-to-a-project.md)
 
 ## Video

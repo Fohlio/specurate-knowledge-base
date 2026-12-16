@@ -30,7 +30,7 @@ The current types are inferred from the articles' purpose; the existing metadata
 | [Start a presentation board](04-review-and-share/create-presentation-board.md) | How-to | How-to | Designers | Review and share | Rewrite |
 | [Find a client review template](04-review-and-share/find-client-review-templates.md) | How-to | How-to | Designers | Review and share | Rewrite |
 | [Prepare and send a client review](04-review-and-share/send-client-review.md) | How-to | How-to | Designers | Review and share | Rewrite |
-| [Respond to a client review](04-review-and-share/respond-to-client-review.md) | How-to | Reference | Designers | Review and share | Rewrite |
+| [What clients see when you send a review](04-review-and-share/respond-to-client-review.md) | How-to | Reference | Designers | Review and share | Rewrite |
 | [Share a specification report by link](04-review-and-share/share-a-report-link.md) | How-to | How-to | Designers | Review and share | Rewrite |
 | [Manage public item pages](04-review-and-share/manage-public-item-pages.md) | How-to | How-to | Owner (leaders) | Review and share | Rewrite |
 | [Start a collaboration draft](04-review-and-share/start-collaboration-draft.md) | How-to | How-to | Designers | Review and share | Rewrite |
