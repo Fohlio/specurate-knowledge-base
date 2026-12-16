@@ -1,6 +1,13 @@
 # Get started
 
-Start here to sign in, find your workspace, learn the sidebar, and open the first-project setup.
+Start here to sign in, find your workspace, and open an existing project or start a new one.
+
+## Start with a guide
+
+- [Workspaces: what they are and when to use them](workspaces-what-they-are-and-when-to-use-them.md) — In Review.
+- [Find the project your studio asked you to work on](find-the-project-your-studio-asked-you-to-work-on.md) — In Review.
+
+## Tasks and reference
 
 1. [Sign in to SpeCurate with your email](start-signing-in-with-email.md) — In Review.
 2. [Find your workspace](find-your-workspace.md) — In Review.
