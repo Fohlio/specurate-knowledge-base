@@ -2,6 +2,14 @@
 
 Manage workspace access, plans, and connections. Start with the workspace details, then set up the people and places your workspace needs.
 
+## Access and billing guides
+
+- [Workspace and project access: what they are and when to use them](workspace-and-project-access-what-they-are-and-when-to-use-them.md) — In Review.
+- [Licenses, seats, and billing: what they are and when to use them](licenses-seats-and-billing-what-they-are-and-when-to-use-them.md) — In Review.
+- [Check seat coverage before staffing a specification project](check-seat-coverage-before-staffing-a-specification-project.md) — In Review.
+
+## Workspace tasks
+
 1. [Review your workspace details](review-workspace-details.md) — In Review.
 2. [Invite someone to your workspace](invite-a-workspace-member.md) — In Review.
 3. [Add a workspace region](add-a-workspace-region.md) — In Review.
