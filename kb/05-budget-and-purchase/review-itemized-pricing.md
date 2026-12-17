@@ -5,15 +5,15 @@ title: "Review itemized pricing"
 meta_description: "Find pricing gaps on a project’s specification lines in Itemized Pricing."
 module: Reports & Financials
 stage: 05-budget-and-purchase
-order: 5
+order: 7
 plans: ["[NEEDS VERIFICATION: exact plan tiers]"]
-roles: ["Workspace members with permission to use this financial view"]
+roles: ["Project members with at least View access to one pricing group: Budgets, Supplier costs, or Client prices"]
 status: In Review
 last_verified: null
-related: [budget-purchase-release-project-budget, budget-purchase-review-budget-analysis]
+related: [budget-purchase-check-specified-costs, budget-purchase-release-project-budget, budget-purchase-review-budget-analysis]
 prev: budget-purchase-release-project-budget
 next: budget-purchase-review-budget-analysis
-tags: [financials, review-itemized-pricing]
+tags: [Financial people, How-to, financials, review-itemized-pricing]
 faq:
   - q: "Where does Spec QTY come from?"
     a: "It comes from the quantities in Specifications."
@@ -27,28 +27,34 @@ faq:
 
 ## Summary
 
-Open **Itemized Pricing** to review the estimate, cost, and sell figures for your specification lines. Use **Issues** to focus on lines that need attention.
+Find specification lines with incomplete pricing before you review project costs. In **Itemized Pricing**, use **Issues** to narrow the table to gaps you can investigate, such as missing supplier costs.
+
+### Why/when
+
+Before you review the furniture estimate for a hotel lobby, use **Missing cost** to find chairs that still need supplier pricing. Treat a missing amount as unknown, not zero.
 
 ## Before you start
 
-Your project needs specification lines for the table to show values. Which estimates, costs, and sell figures you can see or edit depends on your access.
+Use a project with specification lines. The table only shows the pricing groups you can access.
 
-### Start with the question you need to answer
+- Article type: How-to
+- Persona: Financial people
+- Plan: [NEEDS VERIFICATION: exact plan tiers.]
+- Role: You need project access and at least View access to one pricing group: **Budgets**, **Supplier costs**, or **Client prices**. You need **Supplier costs** access to use **Missing cost**.
 
-Use **Estimate** to review what you're planning for each specification line, **Cost** to review the supplier side, and **Sell** to review pricing on the client side. If you need to compare a whole category to its budget allowance, use [Budget Analysis](review-budget-analysis.md) instead.
-
-For example, before you review furniture pricing with your team, try **Missing cost** under **Issues**. If a chair appears there, start by checking its supplier pricing rather than treating the blank as a zero cost. When you're done, clear the filter before reviewing other lines so you don't mistake the filtered results for the full project.
+[NEEDS VERIFICATION: Verify the table and issue filters on a populated production project and capture screenshots.]
 
 ## Steps
 
-1. Open your project’s **Financials** section.
-2. Select **Itemized Pricing**.
-3. Review the **Estimate**, **Cost**, and **Sell** column groups.
-4. Open **Issues** and select the issue you want to investigate, such as **Missing cost**.
+1. Open **Financials** in the project you want to check.
+2. To review individual lines, select **Itemized Pricing**.
+3. Read the column group that answers your question: **Estimate** for line estimates, **Cost** for supplier costs, or **Sell** for client prices.
+4. To narrow the table to lines that need attention, open **Issues**.
+5. Select a filter such as **Missing cost**.
 
 ## Expected result
 
-The table shows the lines that match the issue you selected. Clear the filter to return to all lines.
+The filtered table shows the lines that match the selected issue. Clear the filter before reviewing the full project again.
 
 ## Troubleshooting
 
@@ -57,22 +63,22 @@ The table shows the lines that match the issue you selected. Clear the filter to
 
 ## FAQ
 
-**Where does Spec QTY come from?**
+### Where does Spec QTY come from?
 
 It comes from the quantities in Specifications.
 
-**Why are some values read-only?**
+### Why are some values read-only?
 
 Some values are calculated, and some inputs require edit access to the relevant pricing group.
 
-**Can I look for missing supplier costs?**
+### Can I look for missing supplier costs?
 
-Yes. Use Missing cost under Issues when your access includes cost details.
+Yes. Use **Missing cost** under **Issues** when your access includes cost details.
 
 ## Related articles
 
-- [Release a project budget](release-project-budget.md).
-- [Compare planned and specified costs](review-budget-analysis.md).
+- [Check your specified costs against the budget before buying](check-your-specified-costs-against-the-budget-before-buying.md).
+- To compare a whole category with its allowance, [compare planned and specified costs](review-budget-analysis.md).
 
 ## Video
 
@@ -86,6 +92,7 @@ Video needed
 | --- | --- |
 | Pricing tab, columns, pricing issue filters, and empty states | Deployed [PricingPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/financials/pricing/_components/PricingPage.tsx) and [pricing labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/pricing.json). |
 | Estimate, cost, and sell groups; reviewing gaps with the issue filter | Deployed [PricingPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/financials/pricing/_components/PricingPage.tsx) and [pricing labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/pricing.json). |
+| Pricing groups are filtered by access; the pricing query requires at least one group | Deployed [ProjectPricingController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/pricing/project-pricing.controller.ts). |
 
 Last verified in prod: Not yet verified.
 
@@ -93,4 +100,4 @@ Self-check: Deployed-code trace only. [NEEDS VERIFICATION: Check the pricing tab
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center and check role and plan variants.]

@@ -2,25 +2,25 @@
 id: admin-create-a-sandbox
 slug: create-a-sandbox
 title: Create a sandbox
-meta_description: "Create a separate sandbox from a live workspace to try the API without making changes to the live workspace."
+meta_description: "Create a separate sandbox to rehearse a workflow with test data without changing your live projects."
 module: Users & Permissions
 stage: 06-administer-and-integrate
-order: 7
+order: 8
 plans: ["[NEEDS VERIFICATION: sandbox availability and allowances by plan]"]
 roles: [Account Owner or workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
-related: [admin-check-ai-credit-usage, admin-connect-autodesk]
+related: [onboarding-find-your-workspace, onboarding-workspaces-overview, admin-invite-a-workspace-member, admin-autodesk-connection-overview]
 prev: admin-check-ai-credit-usage
-next: admin-connect-autodesk
-tags: [sandbox, workspace-settings, api]
+next: admin-autodesk-connection-overview
+tags: [Owner (leaders), How-to, sandbox, workspace-settings]
 faq:
   - q: "Can I create a sandbox inside another sandbox?"
     a: "No. Create it from the live workspace."
   - q: "Does the sandbox start with my live workspace’s projects?"
-    a: "No. It starts empty."
+    a: "No. The sandbox starts without a copy of your live projects."
   - q: "Do I need to invite the same people again?"
-    a: "No. Everyone in the live workspace joins the sandbox with the same access."
+    a: "No. Sandbox membership and workspace roles come from the live workspace, but individual live project restrictions aren't copied."
   - q: "Where do I manage sandbox membership?"
     a: "Manage people in the live workspace. The sandbox gets its membership from there."
 ---
@@ -29,62 +29,46 @@ faq:
 
 ## Summary
 
-Create an empty sandbox from **Workspace settings → Sandboxes** to try the API in a separate workspace. People in the live workspace have the same access in the sandbox.
+Create a sandbox to try a workflow without changing your live projects. The sandbox is a separate workspace that doesn't start with a copy of those projects.
 
-A sandbox gives your team a separate workspace for a test run. If you’re preparing an integration for hotel FF&E work, use a small fictional project to check the integration without making the live specification your test data.
+### When to create a sandbox
+
+If you're preparing for a hotel rollout, rehearse the setup with a fictional guest-room spec instead of the project's live specification. Use fictional records even if a live project has restricted access: the sandbox isn't private to its creator.
 
 ## Before you start
 
-You need to be the Account Owner or a workspace Admin. Start in the live workspace, not another sandbox.
+Start in the live workspace, not in another sandbox. Pick a name that tells teammates what you're testing, such as “Guest-room spec rehearsal.”
 
-### How a sandbox differs from the live workspace
-
-- **Project data is separate.** A sandbox is set up as a new workspace. It doesn’t start with a copy of your live projects, so plan to prepare your own sample data.
-- **People come from the live workspace.** The sandbox gets its members and workspace roles from the live workspace. If you need to manage its membership, do that in the live workspace. Separate project data does not mean a private workspace for the person who created it.
-- **Access isn’t a copy of each live project’s restrictions.** The sandbox has its own projects. Don’t assume that limiting access on a live project makes a test copy of its data private in the sandbox. Use fictional data for your test.
-- **Creation starts in the live workspace.** You can’t create a sandbox from inside another sandbox.
-
-### When to use a sandbox
-
-- **Before connecting an API workflow to live FF&E work.** Prepare sample data for one small case so your team can agree on the expected result before using it in the live workspace.
-- **When a teammate needs to rehearse an integration handoff.** Use an identified test workspace and explain which sample data belongs there so no one mistakes it for project work.
-- **When you need to repeat a test with different inputs.** Keep the trial data separate and change one input at a time, rather than changing a live project to see what happens.
+- Article type: How-to
+- Persona: Owner (leaders)
+- Plan: [NEEDS VERIFICATION: sandbox availability and allowances by plan.]
+- Role: Account Owner or workspace Admin.
 
 ## Steps
 
-1. Open **Settings → Workspace settings → Sandboxes**.
-2. Select **Create sandbox**.
-3. Enter a **Name**.
+1. Open the settings menu: select **Settings** in the sidebar.
+2. Open the workspace controls: select **Workspace settings**.
+3. Find the live workspace's test spaces: select **Sandboxes**.
+4. Start a new test space: select **Create sandbox**.
+5. Identify the rehearsal: enter a **Name**.
 
    ![Sandbox name field, with the live workspace name replaced](../../assets/06-administer-and-integrate/sandbox.png)
 
-4. Select **Create sandbox** to create it.
+6. Create the test space: select **Create sandbox** in the dialog.
 
 ## Expected result
 
-The new sandbox appears in the list. It starts empty; creating it doesn’t copy your live workspace’s project data.
+The new sandbox appears in **Sandboxes**. Your teammates don't need a separate invitation: membership and workspace roles come from the live workspace. Individual live project restrictions aren't copied.
 
-### What happens next
-
-Look for the sandbox name in **Sandboxes** after creation. Before running your test, confirm that the workspace you intend to use is the sandbox and that you have the sample data you planned. If your test needs teammates, coordinate with the people already in the live workspace instead of expecting to invite people directly into the sandbox.
-
-### Tips and best practices
-
-- Name the sandbox after its purpose so teammates can recognize it at a glance.
-- Keep the first trial small: pick one workflow, one fictional project, and a clear expected result.
-- Use fictional project and contact details. Your live workspace teammates may be able to see sandbox data.
-- Check the workspace before any API write. Stop if you aren’t sure whether your test is pointed at the sandbox or the live workspace.
-
-### Example: Rehearse an API handoff for a hotel rollout
-
-A hotel operator’s integration lead, Sam, wants to rehearse a workflow before connecting it to an active guestroom specification. Sam plans one test case with a fictional property and no client data. From the live workspace, Sam opens **Sandboxes** and enters “Guestroom API rehearsal.” After submitting, Sam looks for that name in the list. Before any test write, Sam checks the workspace the integration will use and tells the team which project details are fictional. The live specification stays out of the rehearsal.
+Before entering test data, confirm the sandbox is the active workspace.
 
 ## Troubleshooting
 
 - If you see **Enter a name.**, fill in **Name**.
 - If you see **Use 200 characters or fewer.**, shorten the sandbox name.
 - If you’re in a sandbox, switch back to the live workspace before creating one.
-- If you need to add or remove someone from the sandbox, make the membership change in the live workspace. Do not treat the sandbox as a separate place to manage who belongs to the team.
+- If you see **Sandboxes didn't load.**, select **Retry**.
+- If SpeCurate says your workspace has reached its sandbox limit, ask your account team whether it can raise the limit.
 
 ## FAQ
 
@@ -94,11 +78,11 @@ No. Create it from the live workspace.
 
 **Does the sandbox start with my live workspace’s projects?**
 
-No. It starts empty.
+No. The sandbox starts without a copy of your live projects.
 
 **Do I need to invite the same people again?**
 
-No. Everyone in the live workspace joins the sandbox with the same access.
+No. Sandbox membership and workspace roles come from the live workspace, but individual live project restrictions aren't copied.
 
 **Where do I manage sandbox membership?**
 
@@ -106,8 +90,10 @@ Manage people in the live workspace. The sandbox gets its membership from there.
 
 ## Related articles
 
-- [Check AI credit usage](check-ai-credit-usage.md)
-- [Connect Autodesk to your workspace](connect-autodesk.md)
+- [Find and switch workspaces](../01-getting-started/find-your-workspace.md) before entering test data.
+- [Workspaces: what they are and when to use them](../01-getting-started/workspaces-what-they-are-and-when-to-use-them.md)
+- [Invite someone to your live workspace](invite-a-workspace-member.md) if they need to join your team.
+- [Autodesk connection: what it is and when to use it](autodesk-connection-what-it-is-and-when-to-use-it.md)
 
 ## Video
 
@@ -121,15 +107,17 @@ Video needed
 | --- | --- |
 | Entry point and labels, access, and expected workflow | Production [screen](https://app.specurate.com/settings/sandboxes). Observed the empty list and Create sandbox form with an Admin. The screenshot replaces only the private workspace name. Deployed SandboxesView and SandboxNameDialog define the controls and outcome; the backend requires Admin governance for creation. Deployed [frontend](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/workspace-sandboxes/ui/SandboxesView.tsx) and [backend](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-sandboxes/workspace-sandboxes.controller.ts). |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
-| The sandbox is for testing the API in a separate workspace with the same people and access. The example suggests a name and fictional data, not a verified API run or workspace switch. | Production [create form](../../assets/06-administer-and-integrate/sandbox.png); deployed [sandbox UI copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/workspaceUsers.json#L1865) and [workspace sandbox service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspaces/workspace-sandboxes.service.ts). |
-| A sandbox is created as a new workspace with defaults rather than copied projects; its members and governance come from the live workspace. Membership management in the sandbox is refused, and sandbox project access is not a clone of live project restrictions. | [Sandbox creation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspaces/workspace-sandboxes.service.ts) and [membership rules](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspaces/sandbox-memberships.service.ts). The rehearsal is hypothetical; creation, switching, and API writes weren’t exercised in production. |
+| The name field and create controls were observed; validation, retry, quota feedback, and list refresh are code-verified. | Production [create form](../../assets/06-administer-and-integrate/sandbox.png); deployed [dialog](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/workspace-sandboxes/ui/SandboxNameDialog.tsx), [English UI copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/workspaceUsers.json#L1865), [list update](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/sandbox/api/useSandboxes.ts), and [quota service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/sandbox-quotas/sandbox-quota.service.ts). |
+| Creation starts in the live workspace and uses defaults, not copied projects. Membership and governance are mirrored, but individual live project restrictions are not. | Code-verified in deployed [sandbox creation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspaces/workspace-sandboxes.service.ts) and [membership rules](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspaces/sandbox-memberships.service.ts). The rehearsal is hypothetical. |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 
-Self-check: Opened Create sandbox and checked the name field. No sandbox was created.
+Self-check: Deployed-code review only for this rewrite. Retained the prior production screenshot of the form. No fresh capture, sandbox creation, workspace switch, or API write.
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
 
-[NEEDS VERIFICATION: verify creation and workspace switching with authorization; verify the workspace's sandbox allowance and Account Owner limits screen.]
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
+
+[NEEDS VERIFICATION: verify creation, workspace switching, sandbox allowances, and the Account Owner limits screen. Confirm API availability and sandbox targeting separately before documenting an API workflow.]

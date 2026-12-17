@@ -2,105 +2,89 @@
 id: admin-invite-a-workspace-member
 slug: invite-a-workspace-member
 title: Invite someone to your workspace
-meta_description: Use People to invite a teammate, choose their workspace role, and review their proposed access before sending.
+meta_description: Invite a teammate with the workspace role and project access they need. Review proposed access before sending the email.
 module: Users & Permissions
 stage: 06-administer-and-integrate
-order: 2
+order: 3
 plans: ["[NEEDS VERIFICATION: invitation options and seat behavior across plan variants]"]
 roles: [Account Owner or workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
-related: [admin-review-workspace-details, admin-add-a-workspace-region]
+related: [admin-review-workspace-details, project-setup-set-up-regions, project-setup-team-site-access, admin-review-license-seats, admin-workspace-and-project-access-overview, admin-licenses-seats-and-billing-overview]
 prev: admin-review-workspace-details
-next: admin-add-a-workspace-region
-tags: [workspace-settings, invitations, roles]
+next: admin-licenses-seats-and-billing-overview
+tags: [Owner (leaders), How-to, workspace-settings, invitations, roles]
 faq:
   - q: "Who can send workspace invitations?"
-    a: "The Account Owner and workspace Admins can send invitations."
+    a: "The Account Owner and workspace Admins can send invitations from the live workspace."
   - q: "What can an Admin manage?"
-    a: "An Admin can manage members, teams, and seats. Billing stays with the Account Owner."
+    a: "An Admin can manage members, teams, and seats and review AI credit usage. Only the Account Owner can open Plan in Billing and manage payments."
   - q: "Does the first Send invitation button send the email?"
     a: "No. It opens a confirmation where you review the proposed access before sending."
   - q: "Does the workspace role tell me which projects the person can access?"
-    a: "No. Check the project access summary in the invitation confirmation separately from the role."
+    a: "Admin includes access to all projects. For a Member invitation, check the project access summary in the confirmation."
 ---
 
 # Invite someone to your workspace
 
 ## Summary
 
-Open **People** in **Workspace settings** and select **Invite**. Choose the teammate’s role and review the access they’ll get before sending the invitation.
-
-Inviting someone to your workspace lets you decide what access to propose before they receive the email. That distinction matters on an FF&E project: a designer may need to edit a specification, while the person who manages your workspace needs a different role.
-
-## Before you start
-
-You need to be the Account Owner or a workspace Admin. Have your teammate’s email address and know whether they need member or admin access.
-
-### How roles, teams, and seats fit together
-
-| Decision | What to check |
-| --- | --- |
-| **Workspace role** | Choose **Member** for day-to-day work on assigned projects. Use **Admin** only when the person needs to administer the workspace. Billing stays with the Account Owner. |
-| **Team** | Check which teams, if any, you propose to add the person to. A team can be a source of license access; check the result rather than assuming a role grants it. |
-| **License seat** | Check which licenses appear in the proposed access. A seat is tied to a license; it is not the person’s workspace role. |
-| **Project access** | Read the project access summary in the confirmation. If the review lists view-only projects, check those separately from projects the person needs to work on. |
+Bring a teammate into the workspace with access that fits their assignment. In **People**, choose their role and review the proposed access before sending the invitation.
 
 ### When to invite someone
 
-- **A specification writer joins a hotel project.** Start with **Member** and review the access to the project where they will write specifications.
-- **A reviewer needs to see a project but not edit it.** If view-only project access is offered, check that the project appears in the review with the intended access.
-- **You’re handing off workspace administration.** If managing members, teams, or seats is part of the new hire’s job, consider **Admin** rather than trying to meet that need with project access alone.
+If a designer joins the team to write the guest-room FF&E specification, choose **Member** and check access to the hotel project. Choose **Admin** only when the teammate needs to manage the workspace, not just to edit a spec.
+
+## Before you start
+
+Have the teammate's email address and decide which projects they need. Start in the live workspace; you can't invite directly into a sandbox.
+
+- Article type: How-to
+- Persona: Owner (leaders)
+- Plan: [NEEDS VERIFICATION: invitation options and seat behavior across plan variants.]
+- Role: Account Owner or workspace Admin.
 
 ## Steps
 
-1. Open **Settings → Workspace settings** and select **People**.
-2. Select **Invite**.
+1. Open the settings menu: select **Settings** in the sidebar.
+2. Open the workspace controls: select **Workspace settings**.
+3. Find the roster: select **People**.
+4. Start the invitation: select **Invite**.
 
    ![Invite to workspace drawer with the role controls](../../assets/06-administer-and-integrate/invite.png)
 
-3. Enter the address in **Team member email**. Press Enter to add it.
-4. Under **Role**, choose **Member** for someone who works in assigned projects and teams, or **Admin** for someone who manages members, teams, and seats. Billing stays with the Account Owner.
-5. Review the teams, license seats, and access offered in the form. Select **Send invitation** to open the confirmation.
-6. Check the proposed access, then select **Send invitation** in the confirmation to send the email.
+5. Identify the teammate: enter their address in **Team member email**.
+6. Set workspace authority: under **Role**, choose **Member** or **Admin**.
+7. Check team membership: use **Team** if the teammate should join a team.
+8. Check licensed access: review **License seats** if it's shown. A team can already include a seat, so check what's proposed.
+9. Scope the assignment: set **Project access** for a **Member** invitation. **Admin** already includes all projects.
+10. Open the review: select **Send invitation**. This first action doesn't send an email.
 
    ![Invitation confirmation with proposed access and the final Send invitation button](../../assets/06-administer-and-integrate/invite-review.png)
 
+11. Check the project scope: under **Project access**, make sure it matches the teammate's assignment. If the review lists **View only** projects, check whether the teammate needs to edit any of them.
+12. Send the invitation: select **Send invitation** in the confirmation.
+
 ## Expected result
 
-The teammate receives an email to join the workspace. SpeCurate shows when the invitation link expires after it sends the invitation.
-
-### What happens next
-
-The first **Send invitation** opens the review. Only the final confirmation sends the invitation. Use the review to catch a misspelled email or access that’s broader than planned. After sending, note the invitation expiry shown by SpeCurate if you need to follow up. Don’t use the confirmation itself as evidence that someone has joined.
-
-### Tips and best practices
-
-- Verify the active workspace and use the email address the person expects to use.
-- Begin with **Member** unless workspace administration is an explicit part of the job.
-- Review the role, license access, teams, and project scope separately. If a choice differs from what you planned, return to the form before sending.
-- If the invitation already exists, use the resend option rather than creating a second one.
-
-### Example: Onboard a guestroom specification writer
-
-Leah manages a hospitality studio’s workspace. A new designer, Omar, will work on the guestroom FF&E specification, but another team already handles workspace administration. Leah enters Omar’s work email, chooses **Member**, and reviews the team and license options presented for the workspace. At confirmation, she checks the project summary against Omar’s assignment. If his project is listed as view-only and he needs to edit it, she goes back rather than sending. Once the proposed access matches the work, she uses the final **Send invitation**.
+Find the invitation under **People → Invitations** and check **Expires** if you need to follow up. The email contains a link the teammate can use to join. A record in **Invitations** isn't proof that the email arrived or that the teammate accepted.
 
 ## Troubleshooting
 
 - If you see **Enter a valid email address.**, check the address and try again.
-- If SpeCurate says the person has already been invited, use resend rather than creating another invitation.
-- If **Invite** isn’t available, check the active workspace and ask your Account Owner or Admin to check your access.
+- If you see “[email] has already been invited. Use resend instead.”, open the existing invitation under **Invitations** and select **Resend invitation**.
+- If **Invite** isn't available, check that you're in the live workspace and on **Members** or **Invitations**, not **Teams**. If you're not an Account Owner or workspace Admin, ask one of them to send it.
 - If the review doesn’t match the access you meant to offer, close the confirmation and revise the invitation. Don’t send it to test what the recipient might receive.
 
 ## FAQ
 
 **Who can send workspace invitations?**
 
-The Account Owner and workspace Admins can send invitations.
+The Account Owner and workspace Admins can send invitations from the live workspace.
 
 **What can an Admin manage?**
 
-An Admin can manage members, teams, and seats. Billing stays with the Account Owner.
+An Admin can manage members, teams, and seats and review AI credit usage. Only the Account Owner can open **Plan** in **Billing** and manage payments.
 
 **Does the first Send invitation button send the email?**
 
@@ -108,13 +92,16 @@ No. It opens a confirmation where you review the proposed access before sending.
 
 **Does the workspace role tell me which projects the person can access?**
 
-No. Check the project access summary in the invitation confirmation separately from the role.
+Admin includes access to all projects. For a Member invitation, check the project access summary in the confirmation.
 
 ## Related articles
 
 - [Review your workspace details](review-workspace-details.md)
-- [Add a workspace region](add-a-workspace-region.md)
+- [Set up regions](../02-set-up-a-project/set-up-regions.md)
+- Use-case guide: [Give a project team access to the sites it works on](../02-set-up-a-project/give-a-project-team-access-to-the-sites-it-works-on.md).
 - [Review license seats](review-license-seats.md)
+- [Workspace and project access: what they are and when to use them](workspace-and-project-access-what-they-are-and-when-to-use-them.md)
+- [Licenses, seats, and billing: what they are and when to use them](licenses-seats-and-billing-what-they-are-and-when-to-use-them.md)
 
 ## Video
 
@@ -126,18 +113,22 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
+| Admins can view AI credit usage; the Account Owner alone sees **Plan** and can start checkout or open the payment portal. | Deployed [BillingView](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/%28dashboard%29/settings/%28people-licenses%29/billing/_components/BillingView.tsx#L54-L67), [AI usage controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/assistant-usage/assistant-usage.controller.ts#L54-L83), and [billing controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/billing/billing.controller.ts#L55-L110). |
 | **People**, **Invite**, role choices, and the confirmation | Production [People](https://app.specurate.com/settings/users), [invitation form](../../assets/06-administer-and-integrate/invite.png), and [confirmation](../../assets/06-administer-and-integrate/invite-review.png). The confirmation was opened with a reserved example address; workspace seat counts are redacted. |
 | Permission, send vs. review, and invitation messages | Deployed [InviteDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteDrawer.tsx), [InviteConfirmModal](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteConfirmModal.tsx), [English invitation labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/workspaceUsers.json#L1357), and [InvitationsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/invitations/invitations.controller.ts#L73-L121). The controller separates the read-only quote from sending and requires Admin governance for both. |
 | Sidebar path and access | Deployed [sidebar configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts) and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). |
-| Role guidance and the example refer to choices and proposed access shown before sending, not to delivery or acceptance. | Production [invite form](../../assets/06-administer-and-integrate/invite.png) and [review screen](../../assets/06-administer-and-integrate/invite-review.png); deployed [invite drawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteDrawer.tsx) and [confirmation](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteConfirmModal.tsx). |
-| Roles, license seats, team-derived access, and project access are separate invitation decisions; the review summarizes project and view-only access when present, and the first action is not a send. | Production [form](../../assets/06-administer-and-integrate/invite.png) and [confirmation](../../assets/06-administer-and-integrate/invite-review.png), deployed [review UI](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteConfirmModal.tsx#L55-L122), [seat sources](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/model/seat-provenance.ts), and [invitation routes](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/invitations/invitations.controller.ts#L73-L121). |
+| Role, team-derived and direct seats, and project scope are separate; the confirmation names view-only projects where present. | Production form and confirmation above; deployed [review UI](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteConfirmModal.tsx#L55-L122), [seat sources](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/model/seat-provenance.ts), and [proposal validation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/invitations/invitation-proposal.service.ts). |
+| Admin already has all projects; existing pending invitations can be resent. | Code-verified in deployed [project scope in the invitation review](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InviteDrawer.tsx#L856-L878) and [invitation details drawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InvitationDrawer.tsx). |
+| Live workspace only; Invite visibility, expiration, and best-effort email after record creation | Code-verified in deployed [People view](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/PeopleAccessView.tsx#L466-L487), [invitation list](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/people-licenses/ui/invitations/InvitationsTable.tsx), and [invitation service](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/invitations/invitations.service.ts). Send, expiry display, delivery, and acceptance weren't exercised in production. |
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 
-Self-check: Opened the invitation drawer, entered a reserved example address, and verified that the first Send invitation button opened a separate confirmation. Did not confirm or send an invitation.
+Self-check: Deployed-code review only for this rewrite. The prior production walkthrough used a reserved address and stopped at confirmation; its screenshots were retained. No fresh capture or send.
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
+Reviewer: Independent Stage 6 capability review against production-branch code complete; fresh production walkthrough and human approval pending.
+
+Gap classification: CHANGED in this repo. [NEEDS VERIFICATION: compare against the previous Help Center when available.]
 
 [NEEDS VERIFICATION: verify invitation delivery and acceptance with authorized test data, and compare the choices offered to Owners and Admins on different plans.]

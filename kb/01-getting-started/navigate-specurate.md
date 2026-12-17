@@ -2,7 +2,7 @@
 id: onboarding-navigate-specurate
 slug: navigate-specurate
 title: Navigate SpeCurate
-meta_description: Use the SpeCurate sidebar to move between Home and Project list and find the workspace and account controls.
+meta_description: Find Home, your active workspace's Project list, the workspace switcher, and Account in the SpeCurate desktop sidebar.
 module: Onboarding & Account Setup
 stage: 01-getting-started
 order: 3
@@ -13,113 +13,98 @@ last_verified: '2026-12-15'
 related: [onboarding-find-your-workspace, onboarding-take-the-workspace-tour, onboarding-create-your-first-project]
 prev: onboarding-find-your-workspace
 next: onboarding-take-the-workspace-tour
-tags: [navigation, sidebar, home, projects]
+tags: [navigation, sidebar, home, projects, designers]
 faq:
   - q: Where do I find my workspace's projects?
-    a: Select Projects in the sidebar to open Project list.
+    a: If you have access to Projects, select it in the sidebar to open Project list for the active workspace.
   - q: How do I get back to Home?
-    a: Select the house icon in the sidebar, labeled Home.
+    a: Home is the house icon in the sidebar.
   - q: Where is the Account control?
-    a: Select the profile icon at the bottom of the sidebar, labeled Account.
+    a: Account is the profile button at the bottom of the sidebar.
   - q: Does Projects show work from every workspace?
-    a: No. Project list is for the active workspace. Check the workspace switcher if you need to look in a different one.
+    a: No. Project list is for the active workspace shown at the top of the sidebar.
   - q: Do I need to create a project to learn the sidebar?
-    a: No. Open Learn on Home and choose Around your workspace for a tour.
+    a: No. The Around your workspace tour is available from Learn on Home without a project.
 ---
 
 # Navigate SpeCurate
 
 ## Summary
 
-Use the sidebar to move around SpeCurate. Select **Home** to return to your starting page or **Projects** to open **Project list** for the active workspace.
+Find where to work on your design project from the SpeCurate desktop sidebar.
+If you have access, **Projects** opens **Project list** for the active workspace.
+**Home** opens the starting page, and **Account** opens your account menu.
 
-### How the sidebar works
+### Why and when to use this reference
 
-The sidebar helps you choose both where you're working and what you want to do. The workspace switcher at the top shows which workspace is active. **Home** and **Projects** take you to different pages, while **Account**, at the bottom, is for your account rather than a specific project. When you're new, start by learning those four landmarks instead of trying to memorize every menu.
+Check the sidebar when switching between onboarding and project work. For example, **Home** is where you'll find **Learn** for a tour, but **Projects** is where you'd look for a hotel renovation before revising its finish schedule.
 
 ## Before you start
 
-Sign in and [check which workspace is active](find-your-workspace.md).
+This reference covers the desktop sidebar for signed-in workspace members.
 
-### When to use each destination
-
-If you're following an onboarding checklist, start from **Home**. If a teammate asked you to look up a project, start from **Projects** once you've confirmed the workspace. A missing project is a reason to check your workspace and access, not necessarily a reason to create a new one.
-
-| What you want to do | Where to go |
-| --- | --- |
-| Get your bearings or open the workspace tour | Select **Home**. Open **Learn** when you're ready to [take the tour](take-the-workspace-tour.md). |
-| Find work you're doing with your team | Select **Projects** to open **Project list** for the active workspace. |
-| Check which workspace you're in | Open the workspace switcher at the top of the sidebar. Look for the check mark under **Workspaces**. |
-| Find your account controls | Select **Account** at the bottom of the sidebar. |
+- Article type: Reference
+- Persona: Designers
+- Plan: Sidebar availability across plan tiers was not verified.
+- Role: Signed-in workspace members. Access to **Projects** depends on your workspace's feature access.
 
 ## Steps
 
-### Start from Home
+The workspace switcher shows where you're working. **Home**, **Projects**, and **Account** serve different purposes within the app.
 
-1. In the sidebar, select the house icon labeled **Home**. This is your starting point when you're not trying to open a specific project.
-2. If you want a guided introduction, open **Learn**. Look for **Around your workspace**. You can leave the tour for later if you already know which project you need.
+### Desktop sidebar destinations
 
-### Open Project list
+| Destination | Where to find it | What it's for |
+| --- | --- | --- |
+| Workspace switcher | Workspace icon at the top of the sidebar | The **Workspaces** menu marks the active workspace with a check mark. See [Find your workspace](find-your-workspace.md). |
+| **Home** | House icon in the sidebar | The starting page, including **Learn**. See [Take the workspace tour](take-the-workspace-tour.md). |
+| **Projects** | Sidebar navigation | Opens **Project list** for the active workspace if your feature access allows it. |
+| **Account** | Profile button at the bottom of the sidebar | Account controls, separate from the workspace switcher. |
 
-1. Check the workspace name using the [workspace switcher](find-your-workspace.md). For example, if a teammate says “the Harbor Hotel lobby renovation is in the client workspace,” confirm the client workspace before navigating to the list.
-2. Select **Projects**. Look for **Project list** at the top of the page and for **Projects** to be highlighted in the sidebar.
-
-   ![Sidebar with Projects selected below the Home icon](../../assets/onboarding/navigation-projects.png)
-
-3. Look for the project name your teammate gave you. If the list is empty or the project isn't there, check the troubleshooting notes below before starting a new project.
-
-### Find your account controls
-
-1. Look for the profile icon at the bottom of the sidebar.
-2. Select **Account**. Use this control for your account, not to change the active workspace. To check the workspace instead, go back to the switcher at the top.
+![Sidebar with Projects selected below the Home icon](../../assets/onboarding/navigation-projects.png)
 
 ## Expected result
 
-**Projects** is highlighted in the sidebar, and the page heading is **Project list**.
-
-Use the page heading to tell where you landed. **Project list** tells you that you're at the list, not inside a particular project. If the task is “find the project,” that's the right starting point; if the task is “learn where things are,” return to **Home**.
+The **Project list** heading and the highlighted **Projects** icon identify the workspace's project list, not an individual project.
 
 ## Troubleshooting
 
-- **You're looking for an existing project.** [Check the active workspace](find-your-workspace.md) first. If you're in the right place but still can't find the project, ask your team which project you should open and whether you have access.
-- **You're starting new work.** If the workspace has no projects yet and you can create one, see [Create your first project](create-your-first-project.md).
+If an existing project is missing from **Project list**, [check the active workspace](find-your-workspace.md) first. The list is scoped to that workspace.
 
-### Tips for finding your place
-
-- **Name the destination when you ask for help.** “I'm on **Project list** in the client workspace” is a better starting point than “I can't find it.” Include the project name if you know it.
-- **Use a familiar page to reorient yourself.** If you're not sure what to open next, return to **Home**. Choose **Projects** again when you want the list.
-- **Don't use the sidebar as an access checklist.** If your sidebar doesn't match someone else's, ask your workspace admin to check what you can access instead of assuming a feature is missing for everybody.
+If you're in the right workspace, ask your team to confirm the project's name and your access.
+If you're starting new work instead, see [Create your first project](create-your-first-project.md).
 
 ## FAQ
 
+**Home** is the starting page; **Projects** is where you look for projects in the active workspace.
+
 ### Where do I find my workspace's projects?
 
-Select **Projects** in the sidebar to open **Project list**.
+If you have access to **Projects**, select it in the sidebar to open **Project list** for the active workspace.
 
 ### How do I get back to Home?
 
-Select the house icon in the sidebar, labeled **Home**.
+**Home** is the house icon in the sidebar.
 
 ### Where is the Account control?
 
-Select the profile icon at the bottom of the sidebar, labeled **Account**.
+**Account** is the profile button at the bottom of the sidebar.
 
 ### Does Projects show work from every workspace?
 
-No. **Project list** is for the active workspace. Check the workspace switcher if you need to look in a different one.
+No. **Project list** is for the active workspace shown at the top of the sidebar.
 
 ### Do I need to create a project to learn the sidebar?
 
-No. Open **Learn** on **Home** and choose **Around your workspace** for a tour.
+No. The **Around your workspace** tour is available from **Learn** on **Home** without a project.
 
 ## Related articles
 
+For a guided introduction to the sidebar, [take the workspace tour](take-the-workspace-tour.md).
+
+- Use-case guide: [Find the project your studio asked you to work on](find-the-project-your-studio-asked-you-to-work-on.md).
+- Stage index: [Get started](README.md).
 - Previous: [Find your workspace](find-your-workspace.md).
-- Also see: [Create your first project](create-your-first-project.md).
-
-### What's next
-
-Continue to [Take the workspace tour](take-the-workspace-tour.md). Now that you know how to get to **Home**, you can open **Learn** and see what the sidebar destinations are for.
 
 ## Video
 
@@ -133,6 +118,7 @@ Video needed
 | --- | --- |
 | **Home** and **Projects** controls, **Projects** selection, and **Project list** heading | Production [Home](https://app.specurate.com/) and [Project list](https://app.specurate.com/projects), [sidebar screenshot](../../assets/onboarding/navigation-projects.png). Deployed [AppShell](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/AppShell.tsx) and [navigation configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts). |
 | **Account** at the bottom of the sidebar | Observed in the production sidebar. Deployed [SidebarProfileMenu](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/SidebarProfileMenu.tsx). |
+| **Projects** is a direct link when available; the list is scoped to workspace and project access | Deployed [SidebarNavGroup](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/SidebarNavGroup.tsx) and [English navigation labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). Backend [ProjectsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.controller.ts) requests the workspace list, and [ProjectsService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts) scopes by the caller's project access. |
 | No-projects entry | Production [Project list](https://app.specurate.com/projects), [empty-state button screenshot](../../assets/onboarding/project-create-entry.png), and deployed [ProjectsListStates](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/project-list/ProjectsListStates.tsx). |
 
 Last verified in prod: 2026-12-15 by Devin.

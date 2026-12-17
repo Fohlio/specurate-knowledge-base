@@ -5,20 +5,20 @@ title: Give a team access to projects by region or location
 meta_description: Create a team and choose whether it reaches all projects, projects in chosen regions and locations, or specific projects.
 module: Users & Permissions
 stage: 02-set-up-a-project
-order: 4
+order: 10
 plans: ["[NEEDS VERIFICATION: plan tiers that include teams]"]
 roles: [Workspace Owner, Workspace Admin]
 status: In Review
 last_verified: '2026-12-15'
-related: [project-setup-set-up-regions, project-setup-add-a-location]
-prev: project-setup-manage-project-fields-and-tags
+related: [project-setup-team-site-access, project-setup-set-up-regions, project-setup-add-a-location]
+prev: project-setup-manage-project-tags
 next: project-setup-start-a-project-prototype
-tags: [teams, project-access, regions, locations, project-setup]
+tags: [Owner (leaders), teams, project-access, regions, locations, project-setup]
 faq:
   - q: What does Regions and locations do?
     a: The team reaches the projects in the regions and locations you choose.
   - q: What about projects without a location?
-    a: Only their region, or adding them by name, reaches them.
+    a: In Regions and locations, include their region or add them by name.
   - q: Can a team lead change project access?
     a: A lead manages members and projects, but only an Owner or Admin can change how the team reaches projects.
 ---
@@ -27,52 +27,61 @@ faq:
 
 ## Summary
 
-Use a team to give people access to the same group of projects. When the group is defined by an office, site, or region, choose **Regions and locations** rather than adding each project by name.
+Give teammates access to the projects they work on by choosing **Regions and locations**
+under the team's **Project access**. Add a specific project by name if the team also needs
+one outside that area.
 
-### Choose the scope that fits the team's work
+### Why scope access by region or location?
 
-| Project access | When to use it |
-| --- | --- |
-| **All projects** | The team needs to work across the whole workspace, regardless of location. |
-| **Regions and locations** | The team covers a region or individual sites, such as a specifications team that works on projects across the East coast. |
-| **Specific projects** | The team needs a short, named list, such as two pilot renovations, rather than every project at those sites. |
-
-Start with the scope that matches the work the team actually does. For example, if the New York team also needs one hotel project in Miami, choose the New York location and use **Add a specific project** for that hotel. You don't need to choose the entire Miami location just for one project.
+Use **Regions and locations** when the team works across a set of sites. For example, give
+a New York FF&E team access to its local projects and add one Miami hotel renovation by name
+instead of granting access to every project at the Miami site.
 
 ## Before you start
 
-- You need the Owner or Admin role in the workspace.
-- Set up your regions and locations first. See [Set up regions](set-up-regions.md) and [Add and manage locations](add-a-location.md).
-- For licenses and members, see the Administer and integrate stage. [NEEDS VERIFICATION: link the team licenses article once Stage 6 is reviewed.]
+You need the Owner or Admin role in the workspace. [Set up regions](set-up-regions.md)
+and [add locations](add-a-location.md) before using them to scope access.
+
+- Article type: How-to
+- Persona: Owner (leaders)
+- Plan: [NEEDS VERIFICATION: which plan tiers include teams.]
 
 ## Steps
 
-1. Select **Settings** in the sidebar.
-2. Select the **People** tab.
-3. Select **Teams**.
-4. Select **New team**. If the workspace has no teams yet, select **Create your first team**.
-5. Enter a **Team name**.
-6. Under **Licenses**, choose **Yes, everyone gets the same licenses** or **No, members keep their own**.
-7. Under **Project access**, choose one:
-   - **All projects**
-   - **Regions and locations**
-   - **Specific projects**
+1. Open workspace controls: select **Settings** in the sidebar.
+2. Open **Workspace settings**.
+3. Open people settings: select **People**.
+4. Find team settings: select **Teams**.
+5. Start a team: select **New team**, or **Create your first team** if the list is empty.
+6. Identify the team: enter a **Team name**.
+7. Set the licensing approach: under **Licenses**, choose **Yes, everyone gets the same licenses** or **No, members keep their own**.
+8. If the team assigns licenses, choose at least one license.
+9. Limit access by geography: under **Project access**, choose **Regions and locations**.
 
-   ![Create a team drawer with Team name, Licenses, Project access set to All projects, and Members](../../assets/project-setup/team-project-access.png)
+   ![Create a team drawer showing Team name, Licenses, the three Project access options, and Members; All projects is selected in the screenshot](../../assets/project-setup/team-project-access.png)
 
-8. If you chose **Regions and locations**, pick the **Regions** and **Locations** the team reaches. [NEEDS VERIFICATION: the pickers were traced in code, not opened in production.]
-   - If the team also needs a project outside that scope, select **Add a specific project** and choose the project by name. [NEEDS VERIFICATION: adding an exception and saving it were not walked in production.]
-9. If you chose **Specific projects**, search for and add each project in **Add a project**.
-10. Under **Members**, select **Add member** and add people.
-11. Select **Create team**.
-
-[NEEDS VERIFICATION: saving a team was not run in production. It changes seats and access, and the test workspace has no projects to reach.]
+10. Include the team's markets: choose any applicable entries in **Regions**.
+11. Include any individual sites: choose them in **Locations**.
+12. Open the project picker for a named exception (optional): select **Add a specific project**.
+13. Include the exception if needed: choose the project by name.
+14. Open the member picker: under **Members**, select **Add member**.
+15. Staff the team: choose its members.
+16. Save the team and its scope: select **Create team**.
 
 ## Expected result
 
-The team appears on the **Teams** tab. With **Regions and locations**, SpeCurate shows how many projects the team reaches today, such as **Reaches 3 projects today.** [NEEDS VERIFICATION: reach count copy traced in code only.]
+The team appears under **Teams**. With **Regions and locations**, the reach count, such as
+**Reaches 3 projects today.**, counts active projects in scope. The team scope covers
+the selected regions, locations, and projects added by name. Check the team's
+Specifications access as well as its project scope if members can't see those projects.
+The reach count describes the rule, not every project an individual can open through
+other grants.
 
-Check that the chosen regions, locations, and named exceptions reflect the team's responsibilities. If the count is lower than you expected, check whether the projects you had in mind have a location before widening access for the whole team.
+### Tips and variations
+
+- Choose **All projects** only when the team needs access across the workspace.
+- Choose **Specific projects** for a short list of named jobs, such as two pilot renovations. Find each job in **Add a project**.
+- If the reach count is lower than expected, check whether those projects have a location before widening access.
 
 ## Troubleshooting
 
@@ -88,7 +97,7 @@ The team reaches the projects in the regions and locations you choose.
 
 ### What about projects without a location?
 
-Only their region, or adding them by name, reaches them.
+In **Regions and locations**, include their region or add them by name.
 
 ### Can a team lead change project access?
 
@@ -96,8 +105,10 @@ A lead manages members and projects, but only an Owner or Admin can change how t
 
 ## Related articles
 
+- Use-case guide: [Give a project team access to the sites it works on](give-a-project-team-access-to-the-sites-it-works-on.md).
 - [Set up regions](set-up-regions.md)
-- [Add and manage locations](add-a-location.md)
+- [Add and manage locations](add-a-location.md) if a site is missing from the picker.
+- [Review license seats](../06-administer-and-integrate/review-license-seats.md) to check how seats are granted.
 
 ## Video
 
@@ -117,7 +128,13 @@ Video needed.
 
 Last verified in prod: 2026-12-15 by Devin (empty Teams tab and Create a team drawer only).
 
-Self-check: opened **Create a team** in production and confirmed steps 1 to 7 and the labels in steps 10 and 11. Cancelled without saving.
+Self-check: opened **Create a team** in production and confirmed the navigation, team form, and **Project access**, **Add member**, and **Create team** labels. Cancelled without saving.
+
+[NEEDS VERIFICATION: walk the Regions and Locations pickers, add a named exception, and save the team in production with approved test data. Confirm the reach count and the included and excluded projects as a team member. The source walkthrough did not save because the action changes seats and access, and the workspace had no projects to test.]
+
+[NEEDS VERIFICATION: capture the geography pickers and result in production after an approved walkthrough, and confirm whether Stage 6 will have a dedicated team licensing how-to.]
+
+Independent review: [TeamsService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/workspace-licenses/teams.service.ts#L1552-L1573) resolves the live scope; [project access](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/project-access-rule.ts#L12-L24) combines it with personal and direct grants.
 
 Human-edited sections: None.
 
