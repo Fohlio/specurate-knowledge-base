@@ -36,7 +36,9 @@ for (const stage of stages) {
     const meta = parse(m[1]);
     if (!SHOWN.has(meta.status)) continue;
     const body = m[2].split(/^<!-- INTERNAL -->[ \t]*$/m)[0]
-      .replaceAll(/<!-- HUMAN-EDITED: [^\n]* -->/g, '').trim();
+      .replaceAll(/<!-- HUMAN-EDITED: [^\n]* -->/g, '')
+      // Article type and persona are editorial tags for the KB team, not reader guidance.
+      .replaceAll(/^- (Article type|Persona): .*\n/gm, '').trim();
     articles.push({ meta, body, stage: stage.id, file: name.replace(/\.md$/, '') });
   }
 }
@@ -122,8 +124,8 @@ function shell({ title, description, depth, body, jsonld = '', current = '' }) {
 ${PREVIEW ? '<meta name="robots" content="noindex, nofollow">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&display=swap" rel="stylesheet">
-<link rel="icon" type="image/svg+xml" href="${up}brand/specurate-icon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="${up}brand/specurate-icon-on-light.svg">
 <link rel="stylesheet" href="${up}styles.css?v=${V}">
 ${jsonld}
 </head>
@@ -133,12 +135,13 @@ ${PREVIEW ? `<div class="preview-bar" role="note">Concept preview. These article
 <header class="top">
   <div class="top-inner">
     <a class="brand" href="${up}index.html" aria-label="SpeCurate Help Center home">
-      <img class="brand-logo" src="${up}brand/specurate-logo-light-bg.svg" alt="SpeCurate" width="122" height="29">
+      <img class="brand-logo" src="${up}brand/specurate-horizontal-on-light.svg" alt="SpeCurate" width="119" height="28">
       <span class="brand-sub">Help Center</span>
     </a>
     <nav class="top-nav" aria-label="Journey">
       <a href="${up}index.html#journey-h">All topics</a>
       <a href="${up}07-troubleshoot/index.html"${current === '07-troubleshoot' ? ' class="is-current"' : ''}>Troubleshoot</a>
+      <a href="https://www.specurate.com/">specurate.com</a>
     </nav>
     <button class="search-open" type="button" data-search-open aria-label="Search the Help Center">
       <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -150,20 +153,25 @@ ${PREVIEW ? `<div class="preview-bar" role="note">Concept preview. These article
 ${body}
 </main>
 <footer class="foot">
+  <div class="foot-shape" aria-hidden="true"></div>
   <div class="foot-inner">
     <section class="still-stuck" aria-labelledby="stuck-h">
-      <div class="lio">
-        <span class="lio-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" fill="currentColor"/></svg></span>
-        <div>
-          <h2 id="stuck-h">Still stuck?</h2>
-          <p>Ask Lio, the SpeCurate assistant, for a quick answer. If Lio can't solve it, chat with our support team or book a help session.</p>
-          ${PREVIEW ? '<p class="concept-note">Lio and live chat will connect here.</p>' : ''}
-        </div>
+      <span class="lio-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" fill="currentColor"/></svg></span>
+      <div>
+        <p class="eyebrow">Support</p>
+        <h2 id="stuck-h">Still stuck? <span class="accent">Ask Lio.</span></h2>
+        <p>Ask Lio, the SpeCurate assistant, for a quick answer. If Lio can't solve it, chat with our support team or book a help session.</p>
+        ${PREVIEW ? '<p class="concept-note">Lio and live chat will connect here.</p>' : ''}
       </div>
     </section>
     <div class="foot-row">
-      <img src="${up}brand/specurate-logo-light-bg.svg" alt="SpeCurate" width="100" height="24">
-      <p class="fine">© ${new Date().getUTCFullYear()} SpeCurate. Built from the SpeCurate knowledge base on GitHub.</p>
+      <a href="https://www.specurate.com/" class="foot-logo"><img src="${up}brand/specurate-horizontal-on-dark.svg" alt="SpeCurate" width="119" height="28"></a>
+      <nav class="foot-links" aria-label="SpeCurate">
+        <a href="https://www.specurate.com/">specurate.com</a>
+        <a href="https://www.specurate.com/company/contact">Contact</a>
+        <a href="${up}index.html">Help Center</a>
+      </nav>
+      <p class="fine">© ${new Date().getUTCFullYear()} SpeCurate by Fohlio</p>
     </div>
   </div>
 </footer>
@@ -208,7 +216,8 @@ function homePage() {
   const body = `
 <section class="hero">
   <div class="hero-inner">
-    <h1>How can we help?</h1>
+    <p class="eyebrow">SpeCurate Help Center</p>
+    <h1 class="display">How can we <span class="accent">help?</span></h1>
     <p class="lede">Step-by-step guides for every part of SpeCurate, from your first sign-in to the purchase order.</p>
     ${searchHero('')}
     <p class="quick">Try: ${['sign in link', 'invite a member', 'client review', 'purchase order', 'reset password']
@@ -219,7 +228,8 @@ function homePage() {
 <section class="journey" aria-labelledby="journey-h">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="journey-h">Follow the project journey</h2>
+      <p class="eyebrow">Browse by stage</p>
+      <h2 id="journey-h" class="display">Follow the project <span class="accent">journey</span></h2>
       <p>Seven stages, in the order most teams work. Start at the beginning or jump to where you are.</p>
     </div>
     <ol class="swatches">
@@ -227,8 +237,8 @@ function homePage() {
         const list = byStage(s.id);
         return `<li class="swatch ${swatch(s.id)}">
         <a href="${s.id}/index.html">
-          <span class="swatch-chip" aria-hidden="true"><span class="swatch-no">${stageNo(s.id)}</span></span>
           <span class="swatch-body">
+            <span class="eyebrow">Stage ${String(stageNo(s.id)).padStart(2, '0')}</span>
             <span class="swatch-title">${esc(s.title)}</span>
             <span class="swatch-intro">${esc(s.intro)}</span>
             <span class="swatch-count">${list.length} ${list.length === 1 ? 'guide' : 'guides'}</span>
@@ -243,7 +253,8 @@ function homePage() {
 <section class="starters" aria-labelledby="start-h">
   <div class="wrap">
     <div class="section-head">
-      <h2 id="start-h">Good places to start</h2>
+      <p class="eyebrow">New to SpeCurate?</p>
+      <h2 id="start-h" class="display">Good places <span class="accent">to start</span></h2>
     </div>
     <ul class="rows">
       ${picks.map(a => articleRow(a, '')).join('')}
@@ -268,9 +279,9 @@ function stagePage(stage) {
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Help Center</a><span aria-hidden="true">/</span><span>Stage ${stageNo(stage.id)} of ${stages.length}</span></nav>
     <div class="stage-hero-row">
-      <span class="swatch-chip big" aria-hidden="true"><span class="swatch-no">${stageNo(stage.id)}</span></span>
       <div>
-        <h1>${esc(stage.title)}</h1>
+        <p class="eyebrow">Stage ${String(stageNo(stage.id)).padStart(2, '0')} of ${String(stages.length).padStart(2, '0')}</p>
+        <h1 class="display">${esc(stage.title)}</h1>
         <p class="lede">${esc(stage.intro)}</p>
       </div>
     </div>
@@ -308,7 +319,7 @@ function articlePage(a) {
   const body = `
 <div class="article-layout wrap">
   <aside class="side" aria-label="${esc(stage.title)} guides">
-    <a class="side-stage ${swatch(a.stage)}" href="index.html"><span class="swatch-chip small" aria-hidden="true"><span class="swatch-no">${stageNo(a.stage)}</span></span>${esc(stage.title)}</a>
+    <a class="side-stage ${swatch(a.stage)}" href="index.html"><span class="eyebrow">Stage ${String(stageNo(a.stage)).padStart(2, '0')}</span>${esc(stage.title)}</a>
     <ol class="side-list">
       ${siblings.map(s => `<li><a href="${s.file}.html"${s === a ? ' aria-current="page"' : ''}>${esc(s.meta.title)}</a></li>`).join('')}
     </ol>

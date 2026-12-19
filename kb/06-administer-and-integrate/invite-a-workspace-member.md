@@ -60,7 +60,7 @@ Have the teammate's email address and decide which projects they need. Start in 
 9. Scope the assignment: set **Project access** for a **Member** invitation. **Admin** already includes all projects.
 10. Open the review: select **Send invitation**. This first action doesn't send an email.
 
-   ![Invitation confirmation with proposed access and the final Send invitation button](../../assets/06-administer-and-integrate/invite-review.png)
+    ![Invitation confirmation with proposed access and the final Send invitation button](../../assets/06-administer-and-integrate/invite-review.png)
 
 11. Check the project scope: under **Project access**, make sure it matches the teammate's assignment. If the review lists **View only** projects, check whether the teammate needs to edit any of them.
 12. Send the invitation: select **Send invitation** in the confirmation.
