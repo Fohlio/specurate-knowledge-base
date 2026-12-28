@@ -45,7 +45,7 @@ Use a floor-and-space structure when the same job covers multiple spaces at one 
 
 A small design studio receives drawings for a hotel lobby and two guest floors. Its lead plans a Floor level above a Room level, with Lobby under Ground floor and Room 201 under Level 2, before the team begins the lighting and furniture schedule.
 
-[NEEDS VERIFICATION: walk project creation and save this area structure in production. The existing test encountered a project-creation error, so the settings path and area saves are code-traced.]
+[NEEDS VERIFICATION: set up and save this area structure in production. Blank project creation and entry to Project settings were rechecked; the area saves are code-traced.]
 
 ## Before you start
 
@@ -55,7 +55,7 @@ Have the hotel's saved workspace location and a list of the spaces from your dra
 - Persona: Owner (leaders)
 - Role: Permission to create projects if starting from scratch, plus **Specifications** Edit and permission to edit the project when adding areas. [NEEDS VERIFICATION: confirm role and license variants in production.]
 - Plans: [NEEDS VERIFICATION: confirm plan tiers with Specifications Edit and area authoring.]
-- Time to complete: [NEEDS VERIFICATION: time the workflow after the production save can be walked.]
+- Time to complete: [NEEDS VERIFICATION: time the full workflow, including the area saves, in production.]
 
 ## Steps
 
@@ -113,7 +113,7 @@ Video needed
 
 | Claim | Source |
 | --- | --- |
-| Select an existing property in the new project and review it later in Project settings | [Project creation Evidence Log](../01-getting-started/create-your-first-project.md#evidence-log) and [project settings Evidence Log](review-project-settings.md#evidence-log), including the reported `INVALID_SPEC_DISCIPLINE` blocker. |
+| Select an existing property in the new project and open Project settings | [Project creation Evidence Log](../01-getting-started/create-your-first-project.md#evidence-log) and [project settings Evidence Log](review-project-settings.md#evidence-log). The 2026-12-28 walkthrough saved a blank project with an existing location and opened its settings. |
 | The Areas tab opens the area list; an unconfigured list offers hierarchy setup before area creation | Deployed [ProjectSettingsAreasTab](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/[id]/settings/_components/ProjectSettingsAreasTab.tsx) and [ProjectAreaList](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/project-area-list/ui/ProjectAreaList.tsx#L516-L544). |
 | The hierarchy form saves level names; the area form uses levels, parents, and names | Deployed [hierarchy form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-areas/ui/modals/ManageAreaHierarchyModal.tsx), [add area form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-areas/ui/modals/AddAreaModal.tsx), and [English labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/areas.json#L245-L310). |
 | Hierarchy and area writes require Specifications access and a writable project | Deployed [ProjectAreasController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-areas/project-areas.controller.ts#L185-L211) and [ProjectAreasService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/project-areas/project-areas.service.ts#L1390-L1465). Item quantities are a separate workflow in the [quantity matrix Evidence Log](../03-build-specifications/assign-item-quantities-by-area.md#evidence-log). |

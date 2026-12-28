@@ -72,6 +72,7 @@ Find the invitation under **People → Invitations** and check **Expires** if yo
 ## Troubleshooting
 
 - If you see **Enter a valid email address.**, check the address and try again.
+- If an invitation says **Not delivered**, confirm the teammate's email address before trying to send again. [NEEDS VERIFICATION: confirm this status and recovery with an authorized production test invitation.]
 - If you see “[email] has already been invited. Use resend instead.”, open the existing invitation under **Invitations** and select **Resend invitation**.
 - If **Invite** isn't available, check that you're in the live workspace and on **Members** or **Invitations**, not **Teams**. If you're not an Account Owner or workspace Admin, ask one of them to send it.
 - If the review doesn’t match the access you meant to offer, close the confirmation and revise the invitation. Don’t send it to test what the recipient might receive.
@@ -123,7 +124,7 @@ Video needed
 
 Last verified in prod: 2026-12-15 by Devin (read-only checks).
 
-Self-check: Deployed-code review only for this rewrite. The prior production walkthrough used a reserved address and stopped at confirmation; its screenshots were retained. No fresh capture or send.
+Self-check: The prior production walkthrough used a reserved address and stopped at confirmation; its screenshots were retained. The **Not delivered** status was traced to the deployed [invitation change](https://github.com/Fohlio/fohlio-spechub/commit/a2c848bf91). No invitation was sent for this audit.
 
 Human-edited sections: None.
 

@@ -9,7 +9,7 @@ order: 5
 plans: ["[NEEDS VERIFICATION: exact plan tiers that include Specifications Edit]"]
 roles: [Workspace members with Specifications Edit and permission to create projects]
 status: In Review
-last_verified: '2026-12-15'
+last_verified: '2026-12-28'
 related: [onboarding-navigate-specurate, onboarding-take-the-workspace-tour, project-setup-give-a-team-project-access]
 prev: onboarding-take-the-workspace-tour
 next: onboarding-workspaces-overview
@@ -93,8 +93,6 @@ When the save succeeds, the form closes and the new project's **Specifications**
 Opening it as the creator doesn't mean everyone can open it. [Check project access](../02-set-up-a-project/give-a-team-project-access.md)
 before handing it off.
 
-[NEEDS VERIFICATION: confirm the save and destination in production with an authorized test project.]
-
 ## Troubleshooting
 
 If you can't start or save the project, check the workspace, the project code and name, and the selected location.
@@ -153,21 +151,21 @@ Video needed
 | **New project**, **Create your first project**, and the default **Blank project** option | Production [Project list](https://app.specurate.com/projects), [empty-state entry](../../assets/onboarding/project-create-entry.png), and [blank form](../../assets/onboarding/project-create-form.png). Deployed [ProjectsListStates](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/project-list/ProjectsListStates.tsx), [ProjectsToolbar](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/project-list/ProjectsToolbar.tsx), and [CreateProjectDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/ui/CreateProjectDrawer.tsx). |
 | Required fields, uniqueness, region derivation, and validation messages | Production [blank form](../../assets/onboarding/project-create-form.png). Deployed [ProjectDetailsForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/ui/ProjectDetailsForm.tsx), [projectDetailErrors](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/model/create-project-store.ts#L520-L547), and [English validation copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L195-L225). |
 | **Add location** fields and workspace save | Production [Add location form](../../assets/onboarding/project-add-location.png). Deployed [LocationFormSheet](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/ui/LocationFormSheet.tsx) and [LocationPicker](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/ui/LocationPicker.tsx#L118-L141), which saves the location separately before project submission. |
-| Access requirements, submit, and successful blank-project destination | Deployed [ProjectsController.create](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.controller.ts#L381-L390), [CreateProjectDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/ui/CreateProjectDrawer.tsx#L195-L208), and [useCreateProjectApi](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/api/useCreateProjectApi.ts). The success path is code-traced, not observed. |
+| Access requirements, submit, and successful blank-project destination | Deployed [ProjectsController.create](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.controller.ts#L381-L390), [CreateProjectDrawer](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/ui/CreateProjectDrawer.tsx#L195-L208), and [useCreateProjectApi](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/api/useCreateProjectApi.ts). The production retest below confirms save and destination for the test account only. |
 | A successful save opens the creator's specification but does not establish a teammate's access | Deployed [create success callback](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/api/useCreateProjectApi.ts#L34-L52) and [project access check](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts#L499-L540). Teammate visibility was not tested. |
 
-Last verified in prod: 2026-12-15 by Devin (project entry and forms only).
+Last verified in prod: 2026-12-28 UTC by Devin. From [Project list](https://app.specurate.com/projects), created an authorized blank test project with **FF&E** and an existing location with a region. The save returned HTTP 201, opened the project's **Specifications**, and the project reopened from **Project list**.
 
-Self-check: opened the blank project form from both **Create your first project** and **New project**. Entered draft values for the code and name, chose a sector and discipline, and checked the **Add location** form and **Target completion** calendar. Closed the location form without saving and discarded the project draft. No project or location was created.
+Previous self-check (2026-12-15): opened the blank project form from both **Create your first project** and **New project**. Entered draft values for the code and name, chose a sector and discipline, and checked the **Add location** form and **Target completion** calendar. Closed the location form without saving and discarded the project draft. No project or location was created in that check.
 
 Human-edited sections: None.
 
 Gap classification: NEW in this repo. [NEEDS VERIFICATION: compare against the previous Help Center after its location is provided.]
 
-[NEEDS VERIFICATION: verify saving a location and submitting a blank project through the Specifications destination with authorized test data. The production test workspace did not list a selectable location, and checking the read-only entry and form did not require creating a location or project. Verify role and plan variants separately.]
+[NEEDS VERIFICATION: save a new location from the project form and verify role and plan variants separately. The 2026-12-28 check used an existing location.]
 
 Editorial expansion: the field guide uses the deployed form and validation evidence above. The naming advice comes from the deployed [first-project guide copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/guides.json#L47-L63), and **FF&E** is listed in the deployed [discipline labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L232-L237). The example is fictional. No production project or location was created for this expansion.
 
-Stage 1 review: [NEEDS VERIFICATION: re-check the retained screenshots in production and capture the successful Specifications result. Verify what a teammate with project access sees. No new production walk was run for this revision.]
+Stage 1 review: [NEEDS VERIFICATION: re-check the retained screenshots, capture the successful Specifications result, and verify what a teammate with project access sees.]
 
 Walkthrough evidence: the deployed [ProjectDetailsForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/ui/ProjectDetailsForm.tsx) maintains a list of selected disciplines and shows the region derived from the location. The [LocationPicker](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/ui/LocationPicker.tsx#L118-L141) and [creation API hook](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/create-project/api/useCreateProjectApi.ts) support the separate location and project outcomes. The expanded walkthrough does not change what was exercised in production.

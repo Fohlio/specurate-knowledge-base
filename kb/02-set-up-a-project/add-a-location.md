@@ -9,7 +9,7 @@ order: 7
 plans: ["[NEEDS VERIFICATION: which plan tiers include the required Specifications access for Regions & locations]"]
 roles: [Active workspace members (add), Account Owner or workspace Admin (edit and delete), Specifications access for the sidebar entry]
 status: In Review
-last_verified: '2026-12-15'
+last_verified: '2026-12-28'
 related: [project-setup-hotel-renovation-spaces, project-setup-set-up-regions, onboarding-create-your-first-project]
 prev: project-setup-set-up-regions
 next: project-setup-manage-project-fields
@@ -43,8 +43,8 @@ a separate location for a different hotel in the same region.
 
 ## Before you start
 
-You need active workspace membership to add a location. The **Regions & locations**
-sidebar entry requires Specifications access. Only the Account Owner or a workspace
+You need active workspace membership to add a location. Opening **Regions & locations**
+from **Workspace settings** requires Specifications access. Only the Account Owner or a workspace
 Admin can edit or delete a shared location.
 [Set up the region](set-up-regions.md) first if the location will be used on a project.
 
@@ -57,7 +57,7 @@ Admin can edit or delete a shared location.
 ### Add a location
 
 1. Open workspace controls: select **Settings** in the sidebar.
-2. Open the geography settings: select **Regions & locations**.
+2. Open the geography settings: on **Workspace settings**, select **Regions & locations**.
 3. Find saved sites: select **Locations**.
 4. Start a new site record: select **Add location**, or **Add your first location** if the list is empty.
 5. Identify the site: enter a **Name** that distinguishes it from other properties.
@@ -160,7 +160,7 @@ Video needed.
 | A location can be named and assigned a region without a street address; projects take their region from the chosen location. The Oakland example uses hypothetical workspace data. | [Location form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/ui/LocationFormSheet.tsx) and [project region validation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts#L405-L434). |
 | The optional address can suggest a region, the form permits a manual selection, and project validation rejects a location without an active region. Location creation and updates have different governance requirements. | [Location form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/ui/LocationFormSheet.tsx), [address and coverage messages](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/common.json#L1143-L1178), [project validation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts#L405-L433), and [location controller](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/locations/locations.controller.ts). |
 
-Last verified in prod: 2026-12-15 by Devin.
+Last verified in prod: 2026-12-28 UTC by Devin, for the **Settings** → **Workspace settings** → **Regions & locations** path and the **Locations** tab. No location was changed during this check.
 
 Self-check: followed the steps in production to add **KB Sample Location**, opened its edit form and delete confirmation, and cancelled both. The location remains in the KB test workspace for other stages.
 

@@ -9,7 +9,7 @@ order: 1
 plans: ["[NEEDS VERIFICATION: sign-in across plan tiers was not assessed]"]
 roles: [People with an active SpeCurate account]
 status: In Review
-last_verified: '2026-12-15'
+last_verified: '2026-12-28'
 related: [onboarding-find-your-workspace]
 prev: null
 next: onboarding-find-your-workspace
@@ -33,7 +33,7 @@ faq:
 
 You can get back to your design work in SpeCurate with your account email.
 Enter it in **Email** and select **Continue**. On **Welcome back**, enter your password and select
-**Sign in**. If you see **Check your email**, open the sign-in link if it arrives.
+**Sign in**. If you see **Check your email**, open the sign-in link if it arrives, then select **Continue** to finish signing in.
 
 ### Why and when to sign in with email
 
@@ -79,7 +79,8 @@ On **Check your email**, there's no **Password** field. Use the displayed addres
 ![Check your email screen with the entered email address redacted](../../assets/onboarding/sign-in-check-email.png)
 
 1. Find your sign-in message: Look for the SpeCurate email in that inbox.
-2. Open SpeCurate without a password: Follow the sign-in link if it arrives.
+2. Open the sign-in link if it arrives.
+3. Finish signing in: On **Sign in to SpeCurate**, select **Continue**.
 
 ## Expected result
 
@@ -142,7 +143,7 @@ Video needed
 | **Use a different email** returns to **Email**; countdown precedes **Resend link** | Observed returning to the email form and the countdown in production; enabled button text and resend behavior traced to deployed [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx) and [auth labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/auth.json). |
 | **Welcome back**, **Password**, **Sign in**, and access to the app | Production [/login](https://app.specurate.com/login) and [password screenshot](../../assets/onboarding/sign-in-password.png), with the account address redacted before capture. Password submission reached the authenticated [app root](https://app.specurate.com/). Deployed [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L116-L156) and [AuthController.signIn](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.controller.ts#L105-L109). |
 
-Last verified in prod: 2026-12-15 by Devin (email entry through both branch screens and successful password sign-in).
+Last verified in prod: 2026-12-28 UTC by Devin (password sign-in only). Both email-entry branch screens were observed on 2026-12-15.
 
 Self-check: reopened production, entered the test address, dismissed the browser's autofill popup, and submitted from the email field. `POST /api/v1/auth/continue` returned HTTP 200 with `{"next":"email_sent","retryAfterSeconds":60}`. **Check your email** appeared, with no **Password** field, and **Use a different email** returned to the form. An earlier click that did not advance had no matching request in browser resource timings; the autofill popup was observed covering **Continue** on the retry, but whether it intercepted the earlier click is unverified.
 
@@ -152,7 +153,9 @@ Password-path self-check: entered the active production test account's email, ob
 
 Gap classification: CHANGED in this repo (added the verified password path). [NEEDS VERIFICATION: compare against the previous Help Center after its location is provided.]
 
-[NEEDS VERIFICATION: enabled Resend link, email delivery, successful sign-in through a valid production link, and invitee/vendor flows were not tested in production.]
+The second **Continue** is traced to the deployed [sign-in confirmation change](https://github.com/Fohlio/fohlio-spechub/commit/b4b7d3dc591e7e1c50476985f5a5b41395f4bcb8).
+
+[NEEDS VERIFICATION: confirm the second Continue with a valid production link, enabled Resend link, email delivery and redemption, and invitee/vendor flows.]
 
 Routing evidence: [SignupController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.controller.ts#L38-L43) dispatches email submission to [SignupService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/signup/signup.service.ts#L83-L144), which returns the password step only for active accounts with a stored password hash. Several other account states return the indistinguishable email response. [LoginForm](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/auth/ui/LoginForm.tsx#L116-L156) shows that step only for `next: "password"`; [AuthController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/auth/auth.controller.ts#L310-L326) verifies the single-use token from a sign-in link, not a typed one-time code.
 

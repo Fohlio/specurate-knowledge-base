@@ -2,14 +2,14 @@
 id: onboarding-navigate-specurate
 slug: navigate-specurate
 title: Navigate SpeCurate
-meta_description: Find Home, your active workspace's Project list, the workspace switcher, and Account in the SpeCurate desktop sidebar.
+meta_description: Find Home, your active workspace's Project list, the workspace switcher, and My Profile in the SpeCurate desktop sidebar.
 module: Onboarding & Account Setup
 stage: 01-getting-started
 order: 3
 plans: ["[NEEDS VERIFICATION: sidebar availability across plan tiers was not assessed]"]
 roles: [Signed-in workspace members]
 status: In Review
-last_verified: '2026-12-15'
+last_verified: '2026-12-28'
 related: [onboarding-find-your-workspace, onboarding-take-the-workspace-tour, onboarding-create-your-first-project]
 prev: onboarding-find-your-workspace
 next: onboarding-take-the-workspace-tour
@@ -19,8 +19,8 @@ faq:
     a: If you have access to Projects, select it in the sidebar to open Project list for the active workspace.
   - q: How do I get back to Home?
     a: Home is the house icon in the sidebar.
-  - q: Where is the Account control?
-    a: Account is the profile button at the bottom of the sidebar.
+  - q: Where is My Profile?
+    a: My Profile is the profile button at the bottom of the sidebar.
   - q: Does Projects show work from every workspace?
     a: No. Project list is for the active workspace shown at the top of the sidebar.
   - q: Do I need to create a project to learn the sidebar?
@@ -33,7 +33,7 @@ faq:
 
 Find where to work on your design project from the SpeCurate desktop sidebar.
 If you have access, **Projects** opens **Project list** for the active workspace.
-**Home** opens the starting page, and **Account** opens your account menu.
+**Home** opens the starting page, and **My Profile** opens your account menu.
 
 ### Why and when to use this reference
 
@@ -50,7 +50,7 @@ This reference covers the desktop sidebar for signed-in workspace members.
 
 ## Steps
 
-The workspace switcher shows where you're working. **Home**, **Projects**, and **Account** serve different purposes within the app.
+The workspace switcher shows where you're working. **Home**, **Projects**, and **My Profile** serve different purposes within the app.
 
 ### Desktop sidebar destinations
 
@@ -59,7 +59,7 @@ The workspace switcher shows where you're working. **Home**, **Projects**, and *
 | Workspace switcher | Workspace icon at the top of the sidebar | The **Workspaces** menu marks the active workspace with a check mark. See [Find your workspace](find-your-workspace.md). |
 | **Home** | House icon in the sidebar | The starting page, including **Learn**. See [Take the workspace tour](take-the-workspace-tour.md). |
 | **Projects** | Sidebar navigation | Opens **Project list** for the active workspace if your feature access allows it. |
-| **Account** | Profile button at the bottom of the sidebar | Account controls, separate from the workspace switcher. |
+| **My Profile** | Profile button at the bottom of the sidebar | Account controls, separate from the workspace switcher. |
 
 ![Sidebar with Projects selected below the Home icon](../../assets/onboarding/navigation-projects.png)
 
@@ -86,9 +86,9 @@ If you have access to **Projects**, select it in the sidebar to open **Project l
 
 **Home** is the house icon in the sidebar.
 
-### Where is the Account control?
+### Where is My Profile?
 
-**Account** is the profile button at the bottom of the sidebar.
+**My Profile** is the profile button at the bottom of the sidebar.
 
 ### Does Projects show work from every workspace?
 
@@ -117,13 +117,13 @@ Video needed
 | Claim | Source |
 | --- | --- |
 | **Home** and **Projects** controls, **Projects** selection, and **Project list** heading | Production [Home](https://app.specurate.com/) and [Project list](https://app.specurate.com/projects), [sidebar screenshot](../../assets/onboarding/navigation-projects.png). Deployed [AppShell](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/AppShell.tsx) and [navigation configuration](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/model/navigation-config.ts). |
-| **Account** at the bottom of the sidebar | Observed in the production sidebar. Deployed [SidebarProfileMenu](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/SidebarProfileMenu.tsx). |
+| **My Profile** at the bottom of the sidebar | Observed in the production sidebar. Deployed [SidebarProfileMenu](https://github.com/Fohlio/fohlio-spechub/blob/ff6c7ada837472700d603e8a4436c3d51fed4ded/src/_widgets/app-shell/ui/SidebarProfileMenu.tsx). |
 | **Projects** is a direct link when available; the list is scoped to workspace and project access | Deployed [SidebarNavGroup](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_widgets/app-shell/ui/SidebarNavGroup.tsx) and [English navigation labels](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/navigation.json). Backend [ProjectsController](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.controller.ts) requests the workspace list, and [ProjectsService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts) scopes by the caller's project access. |
 | No-projects entry | Production [Project list](https://app.specurate.com/projects), [empty-state button screenshot](../../assets/onboarding/project-create-entry.png), and deployed [ProjectsListStates](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/project-list/ProjectsListStates.tsx). |
 
-Last verified in prod: 2026-12-15 by Devin.
+Last verified in prod: 2026-12-28 UTC by Devin. Checked **Projects** on a populated list and confirmed **My Profile** on both the sidebar trigger and its menu item.
 
-Self-check: selected **Home**, then **Projects**. Verified that **Project list** opened with **Projects** selected in the sidebar.
+Previous self-check (2026-12-15): selected **Home**, then **Projects**. Verified that **Project list** opened with **Projects** selected in the sidebar.
 
 Human-edited sections: None.
 

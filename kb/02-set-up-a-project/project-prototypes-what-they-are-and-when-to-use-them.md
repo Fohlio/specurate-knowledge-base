@@ -57,6 +57,7 @@ Find saved prototypes in **Standards** under **Project prototypes**. Use the gui
 
 - Standardize a king guest room and its bathroom across properties: [prepare a prototype for a repeat hotel room type](prepare-a-prototype-for-a-repeat-hotel-room-type.md).
 - Reuse the layout from a previous lobby renovation: [start a prototype from an existing project](start-a-project-prototype.md#copy-areas-from-an-existing-project).
+- Reuse an active project's setup rather than picking individual areas: look for **Convert to Project Prototype** in [Project settings](review-project-settings.md#reuse-a-projects-setup). [NEEDS VERIFICATION: confirm the conversion result and what carries over in production.]
 - Review suggested areas for a new type of job: [start a prototype from a Fohlio preset](start-a-project-prototype.md#build-areas-from-scratch-or-review-a-preset).
 
 ## Expected result

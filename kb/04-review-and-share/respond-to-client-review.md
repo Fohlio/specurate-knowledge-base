@@ -46,6 +46,12 @@ An invited recipient opens their proposal link and, if prompted to sign in, uses
 
 ## Steps
 
+### Find a review again
+
+If the recipient's account offers **Portal**, they can open **Portal** from the workspace switcher and select **Client review** to find reviews shared with that account. If **Portal** isn't offered, they can still start from the proposal link in their invitation.
+
+[NEEDS VERIFICATION: check the Portal inbox, its review states, and opening a review in production as an invited test recipient.]
+
 ### What the recipient sees
 
 The document shows the version you sent. The proposal's sections determine which actions the recipient can take.
@@ -116,6 +122,8 @@ Capability review: Guest proposal routes, review finalization and document signi
 Last verified in prod: Not yet verified end to end.
 
 [NEEDS VERIFICATION: Verify invite acceptance and sign-in, live guest review and signing variants, wrong-recipient errors and capture screenshots. Do not open links addressed to real customers.]
+
+Portal inbox: traced to the deployed [Client review inbox change](https://github.com/Fohlio/fohlio-spechub/commit/5d6295e125ea2c943228e85ff44488c0d957589f). The workspace switcher did not offer **Portal** for the production audit account.
 
 Human-edited sections: None.
 

@@ -9,7 +9,7 @@ order: 12
 plans: ["[NEEDS VERIFICATION: plan tiers for each settings section]"]
 roles: [Members with project access (view), Specifications Edit and a writable project (edit Project info)]
 status: In Review
-last_verified: null
+last_verified: '2026-12-28'
 related: [project-setup-hotel-renovation-spaces, project-setup-add-a-location, project-setup-manage-project-fields, project-setup-give-a-team-project-access, specifications-project-specifications-overview]
 prev: project-setup-start-a-project-prototype
 next: specifications-project-specifications-overview
@@ -33,7 +33,7 @@ Check whether your project is ready for the specifications team. **Project setti
 
 Use this reference before handing off a project or when something changes. For a hotel lobby renovation, check that the project points to the right property, that the lobby and reception are listed in **Areas**, and that the team can access the project and find its drawings.
 
-[NEEDS VERIFICATION: the settings route, tabs, and controls were traced in deployed code but have not been walked in production. Project creation in the test workspace was blocked in the previous walkthrough.]
+[NEEDS VERIFICATION: check the settings that need populated project data or different permissions, and verify saves.]
 
 ## Before you start
 
@@ -46,7 +46,7 @@ Open an existing project that you can access. If you don't have one yet, see [Cr
 
 ## Steps
 
-Find **Project settings** in the project section menu. Use the table to look up the tab for the detail you need.
+From the project's **Specs** page, open the project section menu and select **Project settings**. Use the table to look up the detail you need.
 
 ### Project settings tabs
 
@@ -57,6 +57,12 @@ Find **Project settings** in the project section menu. Use the table to look up 
 | Rooms and other spaces | **Areas** | Find the project's area structure. **Add** → **Add Areas** requires edit access and a configured hierarchy. |
 | Who can work on the project | **User access** | Find the people and teams with access to the project. |
 | Project billing or tax details | **Billing & tax** | Find project billing and tax settings. Review these with the person responsible for them. |
+
+### Reuse a project's setup
+
+If you want to start future jobs with the same setup, look for **Convert to Project Prototype** in **Project info**. It creates a separate [project prototype](project-prototypes-what-they-are-and-when-to-use-them.md) and leaves the original project unchanged.
+
+[NEEDS VERIFICATION: confirm the conversion result, what carries over, and the access required in production.]
 
 ## Expected result
 
@@ -107,14 +113,14 @@ Video needed.
 | Settings sections and their order | Deployed [ProjectDetailPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/[id]/settings/_components/ProjectDetailPage.tsx#L515-L550). Code-traced only. |
 | Section labels, Project info groups, read-only messages | Deployed [English settings copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L308-L330) and [Documents copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/projects.json#L859-L865). Code-traced only. |
 | Areas **Add Areas** and load errors | Deployed [English Areas copy](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_shared/i18n/locales/en/areas.json#L1-L20). Code-traced only. |
-| Project creation blocked in production | Production 2026-12-15: `POST /api/v1/workspaces/34/projects` returned 422 `INVALID_SPEC_DISCIPLINE` for `ffe` and `architectural`; the UI shows **Couldn't create project. Please try again.** ([screenshot](../../assets/project-setup/project-create-error.png)). Deployed [ProjectsService](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts#L1665-L1675) rejects keys missing from the segments table ([SegmentRepository](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/segments/repositories/segment.repository.ts#L13-L16)), which [segment.seeder](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/database/seeders/segment.seeder.ts) fills. Inference, not confirmed: production is missing the segment rows. |
+| Previously blocked project creation | Production, 2026-12-15: project creation returned HTTP 422 (`INVALID_SPEC_DISCIPLINE`) for `ffe` and `architectural`. The [spec disciplines fix](https://github.com/Fohlio/fohlio-spechub-backend/commit/8ce572aa0606fe658abb26ad7eb156d0c09ad883) adds the missing reference data; the 2026-12-28 production retry with **FF&E** succeeded. |
 | Project section menu routes to settings; Project info contains the Location picker in Location & schedule | Deployed [ProjectSectionSwitcher](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/ProjectSectionSwitcher.tsx#L43-L94) and [ProjectInfoSection](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/projects/ui/ProjectInfoSection.tsx#L1173-L1196). Code-traced only; the hotel review is illustrative. |
 | Team license and project view-only reasons; settings tab contents | Deployed [ProjectDetailPage](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/settings/_components/ProjectDetailPage.tsx#L420-L439) and [tab contents](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/app/(dashboard)/projects/%5Bid%5D/settings/_components/ProjectDetailPage.tsx#L556-L647). Code-traced only. |
 
-Last verified in prod: not verified.
+| **Project settings**, tab labels, and **Convert to Project Prototype** | Production, 2026-12-28 UTC: opened the project section menu on a newly created test project and checked the settings labels and conversion action without making changes. The [conversion change](https://github.com/Fohlio/fohlio-spechub/commit/2fb70fcf145b323795c53bbad2fd45effc489368) describes the separate prototype. |
 
-Self-check: not done. No project exists to walk.
+Last verified in prod: 2026-12-28 UTC by Devin, for navigation and visible controls only. Blank project creation succeeded after the [spec disciplines fix](https://github.com/Fohlio/fohlio-spechub-backend/commit/8ce572aa0606fe658abb26ad7eb156d0c09ad883). Settings saves, area setup, and conversion were not exercised.
 
 Human-edited sections: None.
 
-Gap classification: NEW in this repo. [NEEDS VERIFICATION: walk every step once project creation works in production, then add screenshots and set last_verified.]
+Gap classification: CHANGED. [NEEDS VERIFICATION: walk and capture the settings beyond the opening page and confirm changes can be saved.]
