@@ -60,7 +60,7 @@ If your workspace enforces licensing, you need Specifications access to find **P
 
 Start at the first check that matches where you're blocked.
 
-1. Get back into SpeCurate. If you can't sign in, [get a new sign-in link](get-a-new-sign-in-link.md). If you reach the password step and want a new password, use **Forgot password?** and [follow the reset guide](reset-your-password.md).
+1. Get back into SpeCurate. If you can't sign in, [get a new sign-in link](get-a-new-sign-in-link.md) and select **Continue** after opening it. If you reach the password step and want a new password, use **Forgot password?** and [follow the reset guide](reset-your-password.md).
 2. [Switch to the workspace](../01-getting-started/find-your-workspace.md) that holds the job if it isn't already active.
 3. [Find the job in **Project list**](../01-getting-started/find-the-project-your-studio-asked-you-to-work-on.md). If it isn't listed, ask the lead to confirm the project name and check your access.
 4. If the project page shows **Couldn’t load this project**, select **Retry**. If it says **This project isn’t available**, [check the workspace and project access](open-an-unavailable-project.md) instead.

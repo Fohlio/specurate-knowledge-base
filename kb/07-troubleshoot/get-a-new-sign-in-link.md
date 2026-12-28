@@ -61,6 +61,7 @@ yet and the sign-in page says access is invite-only, ask your team for an invita
 
 4. Open the sign-in email from this request and follow its link. Don't use a password
    reset email or a sign-in link you've already used.
+5. Finish signing in: on **Sign in to SpeCurate**, select **Continue**.
 
 ## Expected result
 
@@ -139,5 +140,6 @@ Human-edited sections: None.
 
 Gap classification: CHANGED — existing Troubleshooting article rewritten for Designers.
 
-[NEEDS VERIFICATION: Verify the live confirmation and resend paths, email delivery, and
-redemption on a dedicated active account. Confirm plan coverage.]
+The second **Continue** is traced to the deployed [sign-in confirmation change](https://github.com/Fohlio/fohlio-spechub/commit/b4b7d3dc591e7e1c50476985f5a5b41395f4bcb8).
+
+[NEEDS VERIFICATION: verify the live Continue and resend paths, email delivery, and redemption on a dedicated active account. Confirm plan coverage.]

@@ -9,7 +9,7 @@ order: 7
 plans: ["[NEEDS VERIFICATION: AI credit allowances and eligible seat types across plan tiers]"]
 roles: [Account Owner or workspace Admin]
 status: In Review
-last_verified: '2026-12-15'
+last_verified: '2026-12-28'
 related: [admin-review-license-seats, admin-create-a-sandbox, admin-licenses-seats-and-billing-overview, admin-check-seat-coverage]
 prev: admin-review-license-seats
 next: admin-create-a-sandbox
@@ -110,7 +110,7 @@ Video needed
 | Cycle starts on the first calendar day in UTC; workspace usage sums recorded credit charges in that window, and the workspace allotment is calculated from eligible seats. | [Cycle utility](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/assistant-usage/utils/assistant-cycle.util.ts), [workspace usage calculation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/assistant-usage/assistant-usage.service.ts#L454-L499), and [event aggregation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/assistant-usage/repositories/assistant-usage-event.repository.ts#L125-L157). |
 | The workspace summary and member table answer separate questions when usage is present. | [Usage view](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/ai-usage/ui/AiUsageView.tsx#L93-L135), [summary](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/ai-usage/ui/UsageSummary.tsx), and [member table](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/ai-usage/ui/MemberUsageTable.tsx). |
 
-Last verified in prod: 2026-12-15 by Devin (read-only checks).
+Last verified in prod: 2026-12-28 UTC by Devin. Opened **Billing** from **Workspace settings** and saw **No AI credits used this cycle**. No checkout or payment action was taken.
 
 Self-check: Opened Billing as an Admin and verified the empty-state wording. No billing changes were made.
 

@@ -64,7 +64,7 @@ You need a project with specification items and at least one recipient for an on
 
 ## Expected result
 
-The app shows **Version 1 sent** after the first online send, and each recipient gets an email with a link to the proposal. The sections you included determine whether they can make item decisions or sign. To see what they submitted, open **Responses** in **Client review**.
+The app shows **Version 1 sent** after the first online send, and each recipient gets an email with a link to the proposal. The sections you included determine whether they can make item decisions or sign. To find their submission, open **Specifications** → **Reviews** → **Client review**, then open **Responses** for the proposal.
 
 ### Tips and variations
 

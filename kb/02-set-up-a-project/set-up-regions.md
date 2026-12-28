@@ -9,7 +9,7 @@ order: 6
 plans: ["[NEEDS VERIFICATION: which plan tiers include the required Specifications access for Regions & locations]"]
 roles: [Account Owner or workspace Admin with Specifications access]
 status: In Review
-last_verified: '2026-12-15'
+last_verified: '2026-12-28'
 related: [project-setup-team-site-access, project-setup-add-a-location, project-setup-give-a-team-project-access]
 prev: project-setup-repeat-hotel-room-prototype
 next: project-setup-add-a-location
@@ -31,7 +31,7 @@ faq:
 
 ## Summary
 
-Group the sites your team works on under a region in **Settings** → **Regions & locations**.
+Group the sites your team works on under a region. Open **Settings**, then choose **Regions & locations** on **Workspace settings**.
 Set country or state coverage to suggest a region for new locations, or leave coverage blank
 to assign it yourself.
 
@@ -53,7 +53,7 @@ Decide which countries or states the region should cover, if any.
 ## Steps
 
 1. Open workspace controls: select **Settings** in the sidebar.
-2. Open the geography settings: select **Regions & locations**.
+2. Open the geography settings: on **Workspace settings**, select **Regions & locations**.
 3. Find the region list: select **Regions**.
 
    ![Regions & locations page on the Regions tab, listing Global, North America, East coast, West coast, Europe, Middle East, Latin america, and APAC](../../assets/project-setup/regions-list.png)
@@ -140,7 +140,7 @@ Video needed.
 | Optional region coverage supplies location suggestions. The US West example illustrates choosing states within one country and checking the suggested region. | [Region form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-classification/ui/RegionFormModal.tsx) and [location coverage matching](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/model/region-coverage.ts). |
 | Region names and geographic coverage are separate; coverage only suggests, and matching active state-specific regions take priority over country-wide regions. The project gets the assigned location’s active region. | [Region form](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_features/project-classification/ui/RegionFormModal.tsx), [coverage matcher](https://github.com/Fohlio/fohlio-spechub/blob/816565bb19d828c95dc378125af44f0e15656f2d/src/_entities/location/model/region-coverage.ts), and [project validation](https://github.com/Fohlio/fohlio-spechub-backend/blob/f450f4d6761e7377b2edd92c9c3f2b890f7e1cda/src/modules/projects/projects.service.ts#L405-L433). |
 
-Last verified in prod: 2026-12-15 by Devin (list, add form, and edit form only).
+Last verified in prod: 2026-12-28 UTC by Devin. **Settings** opened **Workspace settings**, where **Regions & locations** opened the **Regions** and **Locations** tabs. The direct sidebar entry is no longer offered; see the deployed [navigation change](https://github.com/Fohlio/fohlio-spechub/commit/aba22aaa6d0c35fb9c7e782d361b10f6a34d8d21). No region was changed.
 
 Self-check: opened Regions & locations, the Add region form, and the Edit region form for North America in production, then cancelled each form. No region was added, edited, reordered, or retired.
 
